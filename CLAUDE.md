@@ -113,6 +113,12 @@ one deploy, use it in the next, drop the old one in a third.
 
 ## Deploying: merge, then a release to production
 
+**The hosted service does not deploy from this repository yet.** Its server
+follows the maintainer's private one, so `deploy-vps.yml` is switched off
+here: `PROD_URL` and the `VPS_*` secrets are not set. Do not set them or
+dispatch it unless the owner says production has moved. The rest of this
+section is how a deploy works where it is switched on.
+
 Merging to `main` deploys nothing. docs/self-hosting.md §8 is the full runbook;
 RELEASES.md ("Versioning") holds the rules for what reaches production.
 

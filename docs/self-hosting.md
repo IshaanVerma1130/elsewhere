@@ -713,6 +713,7 @@ One-time wiring, in GitHub → Settings → Secrets and variables → Actions:
 
 | Kind | Name | Value |
 |---|---|---|
+| Environment | `production` | the deploy job runs in it. Limit it to `main` and add yourself as a required reviewer; the three secrets can live in it or on the repository |
 | Secret | `VPS_HOST` | the VPS's IP address |
 | Secret | `VPS_SSH_KEY` | the private half of the CI deploy key |
 | Secret | `VPS_HOST_KEY` | `ssh-keyscan -t ed25519 <vps> \| cut -d' ' -f2,3`, so the host key is pinned and not trusted on first use |

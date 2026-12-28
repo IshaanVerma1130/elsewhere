@@ -92,6 +92,9 @@ jobs:
   deploy:
     needs: [check, image]
     runs-on: ubuntu-latest
+    # Holds the VPS_* secrets, runs only from main and waits for the
+    # maintainer's approval, so a changed workflow alone cannot deploy.
+    environment: production
     timeout-minutes: 30
     permissions:
       contents: read
