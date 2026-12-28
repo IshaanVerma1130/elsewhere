@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "Konto"
+  },
+  "page": {
+    "title": "Konto"
+  },
+  "meters": {
+    "narration": "Vorlesen in diesem Monat",
+    "cloud": "Audio in der Cloud",
+    "books": "Bücher",
+    "noLimit": "Kein Limit",
+    "minutesShort": "{minutes} Min.",
+    "hoursShort": "{hours} Std.",
+    "hoursMinutesShort": "{hours} Std. {minutes} Min.",
+    "minutesSpoken": "{minutes, plural, one {# Minute} other {# Minuten}}",
+    "hoursSpoken": "{hours, plural, one {# Stunde} other {# Stunden}}",
+    "hoursMinutesSpoken": "{hours, plural, one {# Stunde} other {# Stunden}} {minutes, plural, one {# Minute} other {# Minuten}}",
+    "narrationSpoken": "{used} von {limit}",
+    "cloudValue": "{used} / {quota} GB",
+    "cloudSpoken": "{single, select, yes {{used} von {quota} Gigabyte} other {{used} von {quota} Gigabyte}}",
+    "booksSpoken": "{count, plural, one {# Buch} other {# Bücher}}",
+    "booksOfSpoken": "{count} von {limit, plural, one {# Buch} other {# Bücher}}"
+  },
+  "heading": {
+    "free": "Kostenlos",
+    "member": "Mitglied",
+    "freePaused": "{interval, select, year {Kostenlos · Jahresmitgliedschaft pausiert} other {Kostenlos · Monatsmitgliedschaft pausiert}}",
+    "memberPaused": "{interval, select, year {Mitglied · jährlich · pausiert} other {Mitglied · monatlich · pausiert}}",
+    "memberInterval": "{interval, select, year {Mitglied · jährlich} other {Mitglied · monatlich}}"
+  },
+  "standing": {
+    "memberLimits": "Ihr Konto hat die Limits für Mitglieder.",
+    "free": "Sie nutzen den kostenlosen Tarif.",
+    "endsOn": "Ihre Mitgliedschaft endet am {date}. Bis dahin behalten Sie alles.",
+    "pastDue": "Ihre letzte Zahlung ist nicht durchgegangen, deshalb gelten vorerst die kostenlosen Limits. Aktualisieren Sie Ihre Karte, dann gilt die Mitgliedschaft wieder, sobald die Zahlung eingezogen wurde.",
+    "paused": "Ihre Mitgliedschaft ist pausiert. Schreiben Sie an {email}, dann nehmen wir sie wieder auf.",
+    "subscriptionEndedOn": "Ihr Abo endete am {date}. Ihr Konto behält die Limits für Mitglieder.",
+    "subscriptionEnded": "Ihr Abo ist beendet. Ihr Konto behält die Limits für Mitglieder.",
+    "membershipEndedOn": "Ihre Mitgliedschaft endete am {date}. Sie nutzen jetzt den kostenlosen Tarif.",
+    "membershipEnded": "Ihre Mitgliedschaft ist beendet. Sie nutzen jetzt den kostenlosen Tarif.",
+    "renewsFor": "Verlängert sich am {date} für {amount}.",
+    "renews": "Verlängert sich am {date}.",
+    "active": "Ihre Mitgliedschaft ist aktiv."
+  },
+  "freeLimits": "{books, plural, one {# Buch} other {# Bücher}}, {hours} Stunden Vorlesen im Monat und {gb} GB Audio in der Cloud",
+  "upsell": "Mitglieder haben keine Obergrenze für Bücher oder Vorlesen und behalten deutlich mehr ihres Audios in der Cloud.",
+  "become": "Mitglied werden",
+  "becomeAgain": "Wieder Mitglied werden",
+  "paymentMethod": {
+    "title": "Zahlungsmethode",
+    "card": "{brand} endet auf {last4}, gültig bis {expiry}.",
+    "cardExpired": "{brand} endet auf {last4}, abgelaufen am {expiry}.",
+    "updateHint": "Aktualisieren Sie Ihre Karte, damit die nächste Zahlung durchgehen kann.",
+    "none": "Bei uns ist keine Karte gespeichert.",
+    "update": "Karte aktualisieren",
+    "loadFailed": "Ihre Karte und Zahlungen konnten gerade nicht geladen werden. Laden Sie die Seite neu, um es erneut zu versuchen."
+  },
+  "payments": {
+    "title": "Zahlungen",
+    "intro": "Paddle ist unser Wiederverkäufer und schickt jede Quittung an Ihre E-Mail-Adresse. Fragen zu einer Belastung: <mail>{email}</mail> oder siehe <support>Support</support>. Die <refunds>Erstattungsrichtlinie</refunds> regelt, wer eine Erstattung beantragen kann.",
+    "empty": "Noch keine Zahlungen.",
+    "pending": "Ausstehend",
+    "invoice": "Rechnung",
+    "status": {
+      "paid": "Bezahlt",
+      "due": "Fällig",
+      "failed": "Fehlgeschlagen"
+    }
+  },
+  "billing": {
+    "title": "Abrechnung"
+  },
+  "cancel": {
+    "heading": "Kündigen",
+    "endsOn": "Ihre Mitgliedschaft endet am {date}. Bis dahin behalten Sie alles.",
+    "endsOnLastDay": "Ihre Mitgliedschaft endet am letzten Tag, für den Sie bezahlt haben. Bis dahin behalten Sie alles.",
+    "keeping": "Wird beibehalten…",
+    "keep": "Mitgliedschaft behalten",
+    "keepFailed": "Ihre Mitgliedschaft konnte gerade nicht beibehalten werden. Versuchen Sie es gleich noch einmal.",
+    "intro": "Sie können jederzeit kündigen. Sie behalten die Mitgliedschaft bis zum Ende des bezahlten Zeitraums.",
+    "cancel": "Mitgliedschaft kündigen",
+    "title": "Mitgliedschaft kündigen?",
+    "keepUntil": "Sie behalten die Mitgliedschaft bis {date}.",
+    "keepUntilEnd": "Sie behalten die Mitgliedschaft bis zum Ende des bezahlten Zeitraums.",
+    "afterwards": "Danach kehrt Ihr Konto zum kostenlosen Tarif zurück: {limits}. An diesem Tag wird nichts entfernt. Wir schreiben Ihnen vorher per E-Mail, und Sie haben 14 Tage Zeit, um zurückzukehren. Geschieht das nicht, werden zuerst die Bücher entfernt, die über den kostenlosen Tarif hinausgehen, danach das Cloud-Audio der übrigen. Audio, das auf Ihren Geräten für die Bücher gespeichert ist, die Sie behalten, wird nie angerührt.",
+    "export": "Um von Ihnen erstelltes Audio zu behalten, exportieren Sie es zuerst im Audio Studio eines Buches.",
+    "paddleOpen": "Paddle ist in einem anderen Tab geöffnet. Schließen Sie den Vorgang dort ab und kommen Sie dann hierher zurück: Diese Seite aktualisiert sich von selbst.",
+    "paddleOpens": "Paddle öffnet sich in einem neuen Tab. Kommen Sie hierher zurück, wenn Sie fertig sind, dann aktualisiert sich diese Seite von selbst.",
+    "opening": "Wird geöffnet…",
+    "continue": "Weiter zum Kündigen",
+    "openFailed": "Die Kündigungsseite konnte gerade nicht geöffnet werden. Versuchen Sie es gleich noch einmal."
+  },
+  "changePlan": {
+    "failed": "Das konnte gerade nicht ermittelt werden. Versuchen Sie es gleich noch einmal.",
+    "switchFailed": "Ihr Tarif konnte nicht gewechselt werden. Versuchen Sie es gleich noch einmal.",
+    "confirmFailed": "Der Wechsel konnte nicht bestätigt werden. Laden Sie die Seite neu, um zu sehen, welchen Tarif Sie haben.",
+    "introYearly": "Sie zahlen einmal im Jahr. Sie können zur monatlichen Abrechnung wechseln.",
+    "introMonthly": "Sie zahlen jeden Monat. Bei jährlicher Zahlung sparen Sie über das Jahr.",
+    "switchToYearly": "Zu jährlich wechseln",
+    "switchToMonthly": "Zu monatlich wechseln",
+    "titleYearly": "Zu jährlich wechseln?",
+    "titleMonthly": "Zu monatlich wechseln?",
+    "loading": "Die Differenz wird berechnet…",
+    "done": "{plan, select, year {Fertig. Ihr Tarif wird auf jährlich umgestellt; diese Seite aktualisiert sich gleich.} other {Fertig. Ihr Tarif wird auf monatlich umgestellt; diese Seite aktualisiert sich gleich.}}",
+    "charged": "Heute werden {amount} berechnet.",
+    "credited": "{amount} werden Ihrem Konto gutgeschrieben.",
+    "nothingCharged": "Heute wird nichts berechnet.",
+    "unusedCredited": "Die ungenutzte Zeit Ihres aktuellen Tarifs wird zuerst gutgeschrieben, damit Sie nicht doppelt dafür zahlen.",
+    "creditNote": "Die Gutschrift wird auf Ihre nächsten Zahlungen angerechnet; sie wird nicht auf Ihre Karte erstattet.",
+    "nextBills": "{plan, select, year {Ihr Jahrestarif wird das nächste Mal am {date} abgerechnet.} other {Ihr Monatstarif wird das nächste Mal am {date} abgerechnet.}}",
+    "limitsUnchanged": "Ihre Limits für Mitglieder ändern sich nicht. Wird Ihre Karte abgelehnt, ändert sich nichts.",
+    "switching": "Wird gewechselt…",
+    "close": "Schließen",
+    "notNow": "Nicht jetzt"
+  },
+  "portal": {
+    "opening": "Wird geöffnet…",
+    "failed": "Das konnte gerade nicht geöffnet werden. Versuchen Sie es gleich noch einmal."
+  },
+  "refund": {
+    "rateLimited": "Sie haben gerade mehrere Anfragen gesendet. Versuchen Sie es in ein paar Minuten noch einmal.",
+    "failed": "Ihre Anfrage konnte nicht gesendet werden. Versuchen Sie es gleich noch einmal.",
+    "request": "Erstattung beantragen",
+    "sent": "Gesendet. Wir antworten an {email}. An Ihrem Konto hat sich noch nichts geändert.",
+    "intro": "Sie können innerhalb von <b>14 Tagen nach Ihrer ersten Zahlung</b> anfragen. Wird sie genehmigt, endet die Mitgliedschaft sofort, und Ihr Konto kehrt zu den kostenlosen Limits zurück. Lesen Sie zuerst die <link>Erstattungsrichtlinie</link>, wenn Sie unsicher sind.",
+    "reasonLabel": "Gibt es etwas, das wir wissen sollten? (optional)",
+    "sending": "Wird gesendet…",
+    "send": "Anfrage senden",
+    "close": "Schließen",
+    "notNow": "Nicht jetzt"
+  },
+  "session": {
+    "title": "Sitzung",
+    "body": "Audio, das auf diesem Gerät erzeugt wurde, bleibt nach dem Abmelden in diesem Browser. Sie erreichen es wieder, wenn Sie sich im selben Browser erneut anmelden."
+  }
+}

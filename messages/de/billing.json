@@ -1,0 +1,37 @@
+{
+  "paymentFailed": {
+    "message": "Ihre letzte Zahlung ist nicht durchgegangen, deshalb gilt für Ihr Konto vorerst der kostenlose Tarif. Aktualisieren Sie Ihre Karte, dann gilt die Mitgliedschaft wieder, sobald die Zahlung eingezogen wurde. Während Paddle erneut versucht abzubuchen, wird nichts entfernt.",
+    "updateCard": "Karte aktualisieren"
+  },
+  "welcome": {
+    "signedOut": "<link>Melden Sie sich erneut an</link>, um Ihre Mitgliedschaft zu sehen.",
+    "member": "Willkommen – Ihr Regal hat jetzt kein Limit mehr. Ihren Tarif, Ihre Karte und Ihre Rechnungen finden Sie unter <link>Mitgliedschaft und Abrechnung</link>.",
+    "slow": "Ihre Mitgliedschaft wird noch bestätigt. Diese Seite wird aktualisiert.",
+    "waiting": "Danke. Wir bestätigen Ihre Mitgliedschaft bei Paddle – diese Seite wird aktualisiert."
+  },
+  "limit": {
+    "allowanceHours": "{hours, plural, one {# Stunde} other {# Stunden}}",
+    "allowanceMinutes": "{minutes, plural, one {# Minute} other {# Minuten}}",
+    "stopped": {
+      "books": "{count, plural, one {Ihr Regal hat im kostenlosen Tarif Platz für # Buch.} other {Ihr Regal hat im kostenlosen Tarif Platz für # Bücher.}}",
+      "booksFull": "Ihr Regal ist voll.",
+      "hours": "Sie haben Ihr Vorlesekontingent für diesen Monat ({allowance}) aufgebraucht.",
+      "hoursUsed": "Sie haben die Vorlesestunden für diesen Monat aufgebraucht.",
+      "cloud": "Ihr Kontingent von {quota} Audio in der Cloud ist voll.",
+      "cloudFull": "Ihr Audio in der Cloud ist voll."
+    },
+    "forward": {
+      "books": "Löschen Sie ein fertiges Buch, um ein weiteres hinzuzufügen.",
+      "hours": "Ihre Stunden werden am {date} zurückgesetzt. Alles, was bisher erzeugt wurde, ist gespeichert.",
+      "hoursFirst": "Ihre Stunden werden am 1. zurückgesetzt. Alles, was bisher erzeugt wurde, ist gespeichert.",
+      "cloud": "Machen Sie unter <link>Konto</link> Platz frei oder behalten Sie das Audio dieses Buches auf diesem Gerät."
+    },
+    "title": "Sie haben ein Limit erreicht",
+    "offer": {
+      "cloud": "Mitglieder erhalten 20 GB. $6/Monat oder $60/Jahr.",
+      "unlimited": "Mitglieder haben kein Limit. $6/Monat oder $60/Jahr.",
+      "become": "Mitglied werden",
+      "notNow": "Nicht jetzt"
+    }
+  }
+}

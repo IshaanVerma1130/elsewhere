@@ -1,0 +1,20 @@
+node_modules
+.next
+.next-verify
+.git
+docs
+*.md
+# NOT a convenience: `output: 'standalone'` writes a byte-identical copy
+# of .env into the build output (.next/standalone/.env), carrying
+# AUTH_SECRET, ENCRYPTION_KEY, AUTH_GOOGLE_SECRET and GEMINI_API_KEY.
+# That output is what the runtime stage copies, so dropping this line
+# bakes every one of those secrets into the shipped image at /app/.env.
+# The app reads them from docker-compose's env_file at runtime instead.
+# NEXT_PUBLIC_* cannot be read at runtime — it is inlined at build time —
+# so it is passed as a build ARG. See the Dockerfile.
+.env*
+public/vendor
+
+# The operator's private notes, and browser automation output
+private
+.playwright-mcp

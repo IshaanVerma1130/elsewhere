@@ -1,0 +1,13 @@
+{
+  "upgrade": {
+    "done": "Formato actualizado. El libro ahora se lee tal como se configuró, y tu audio y tus notas siguen donde estaban.",
+    "intro": "Este libro se añadió antes de que {brand} guardara la composición tipográfica propia de cada libro. Elige su archivo de nuevo para incorporarla; no cambia nada salvo que el texto del archivo sea el mismo que el de este libro.",
+    "reading": "Leyendo el archivo · <n>{percent}%</n>",
+    "button": "Actualizar formato"
+  },
+  "page": {
+    "opening": "Abriendo el libro…",
+    "unnarratable": "Los cómics se leen, pero no tienen lectura en voz alta: sus páginas no contienen palabras que convertir en audio.",
+    "pdfNote": "La lectura en voz alta de PDF es nueva. Su texto se toma de la página, así que un título o un encabezado de página puede acabar leído junto con el texto."
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "footer": {
+    "label": "Legal",
+    "terms": "Términos",
+    "privacy": "Privacidad",
+    "refunds": "Reembolsos",
+    "copyright": "Derechos de autor",
+    "support": "Soporte"
+  },
+  "page": {
+    "eyebrow": "Legal",
+    "updated": "Última actualización: {date}",
+    "navLabel": "Páginas legales",
+    "binding": "El texto de esta página está en inglés, y la versión en inglés es la que tiene validez."
+  },
+  "terms": {
+    "title": "Condiciones del servicio",
+    "navLabel": "Condiciones del servicio",
+    "meta": {
+      "title": "Términos"
+    },
+    "headings": {
+      "whatServiceDoes": "Qué hace el servicio",
+      "yourAccount": "Tu cuenta",
+      "whatYouMay": "Lo que puedes subir: lee esta sección",
+      "whatYouMay2": "Lo que no puedes hacer",
+      "limits": "Límites",
+      "billing": "Facturación",
+      "yourContentStays": "Tu contenido sigue siendo tuyo",
+      "whereYourAudio": "Dónde vive tu audio",
+      "voiceCredits": "Créditos de las voces",
+      "availability": "Disponibilidad",
+      "endingIt": "Cómo terminar",
+      "disclaimersLiability": "Exenciones de responsabilidad",
+      "governingLaw": "Ley aplicable",
+      "changes": "Cambios",
+      "contact": "Contacto"
+    }
+  },
+  "privacy": {
+    "title": "Privacidad",
+    "navLabel": "Política de privacidad",
+    "meta": {
+      "title": "Privacidad"
+    },
+    "headings": {
+      "whoResponsible": "Quién es responsable",
+      "whatStoredOur": "Qué se guarda en nuestro servidor",
+      "whereYourNarration": "Dónde vive el audio de tu lectura en voz alta",
+      "whatWeDo": "Lo que no hacemos",
+      "cookies": "Cookies",
+      "whoElseCan": "Quién más puede verlo",
+      "howLongIt": "Cuánto tiempo se conserva",
+      "yourRightsOver": "Tus derechos sobre tus datos",
+      "security": "Seguridad",
+      "children": "Menores",
+      "changes": "Cambios"
+    }
+  },
+  "refunds": {
+    "title": "Política de reembolsos",
+    "navLabel": "Política de reembolsos",
+    "meta": {
+      "title": "Reembolsos"
+    },
+    "headings": {
+      "refundsRequest": "Reembolsos a petición",
+      "whatHappensYour": "Qué pasa con tu cuenta",
+      "billingQuestions": "Preguntas sobre facturación"
+    }
+  },
+  "dmca": {
+    "title": "Derechos de autor",
+    "navLabel": "Derechos de autor y DMCA",
+    "meta": {
+      "title": "Derechos de autor"
+    },
+    "headings": {
+      "designatedAgent": "Agente designado",
+      "whatNoticeMust": "Qué debe contener una notificación",
+      "whatWeDo": "Qué hacemos",
+      "counterNotification": "Contranotificación",
+      "repeatInfringers": "Infractores reincidentes",
+      "trademarkOtherComplaints": "Marcas y otras reclamaciones"
+    }
+  }
+}

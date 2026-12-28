@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "Preise",
+    "description": "Ein kostenloser Tarif mit Platz für fünf Bücher und Mitglied für unbegrenzte Bücher und Vorlesen."
+  },
+  "title": "Preise",
+  "lead": "Das Vorlesen läuft auf Ihrem eigenen Gerät, deshalb kostet es uns wenig. Sie bezahlen für Platz.",
+  "invalidCode": "Dieser Code ist nicht mehr gültig.",
+  "billing": "Abrechnung",
+  "monthly": "Monatlich",
+  "yearly": "Jährlich",
+  "comingSoon": "Demnächst",
+  "free": {
+    "name": "Kostenlos",
+    "always": "Immer",
+    "start": "Lesen beginnen",
+    "items": {
+      "books": "5 Bücher im Regal",
+      "narration": "20 Stunden Vorlesen im Monat",
+      "cloud": "1 GB Audio in der Cloud",
+      "voices": "Jede Stimme, jedes Format"
+    }
+  },
+  "member": {
+    "name": "Mitglied",
+    "was": "Früher ",
+    "now": "Jetzt ",
+    "perYear": " / Jahr",
+    "perMonth": " / Monat",
+    "billedYearly": "Jährlich abgerechnet. Zwei Monate gratis.",
+    "become": "Mitglied werden",
+    "items": {
+      "books": "Unbegrenzt viele Bücher",
+      "narration": "Unbegrenztes Vorlesen",
+      "cloud": "20 GB Audio in der Cloud",
+      "room": "Immer Platz für Ihre nächsten Bücher"
+    }
+  },
+  "note": {
+    "usd": "Preise in US-Dollar.",
+    "terms": "Steuern werden an der Kasse berechnet. Jederzeit kündbar.",
+    "refunds": "Erstattungsrichtlinie"
+  },
+  "promo": {
+    "labelPercent": "Verwenden Sie den Code {code} für {percent}% Rabatt",
+    "labelFlat": "Verwenden Sie den Code {code} für {amount} Rabatt",
+    "appliesFirstPayment": "Gilt für Ihre erste Zahlung.",
+    "appliesForever": "Gilt, solange Sie Mitglied sind.",
+    "appliesFirst": {
+      "month": "Gilt für {count, plural, one {Ihren ersten Monat} other {Ihre ersten # Monate}}.",
+      "year": "Gilt für {count, plural, one {Ihr erstes Jahr} other {Ihre ersten # Jahre}}."
+    },
+    "then": {
+      "month": "Danach <b>{price}</b> pro Monat.",
+      "year": "Danach <b>{price}</b> pro Jahr."
+    },
+    "renewsAt": {
+      "month": "Verlängert sich zu <b>{price}</b> pro Monat.",
+      "year": "Verlängert sich zu <b>{price}</b> pro Jahr."
+    },
+    "renewsDiscounted": "Verlängert sich zum ermäßigten Preis."
+  },
+  "alreadyMember": "Sie sind bereits Mitglied, es gibt also nichts zu kaufen. Willkommen zurück.",
+  "yourPlan": "Ihr Tarif",
+  "checkoutFailed": "Die Kasse konnte nicht geöffnet werden. Versuchen Sie es gleich noch einmal.",
+  "manageBilling": "Abrechnung verwalten"
+}

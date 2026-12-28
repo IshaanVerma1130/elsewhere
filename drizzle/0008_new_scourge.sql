@@ -1,0 +1,1 @@
+ALTER TABLE "chapters" ADD COLUMN "front_matter" boolean DEFAULT false NOT NULL;

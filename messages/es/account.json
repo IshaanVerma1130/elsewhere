@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "Cuenta"
+  },
+  "page": {
+    "title": "Cuenta"
+  },
+  "meters": {
+    "narration": "Lectura en voz alta de este mes",
+    "cloud": "Audio en la nube",
+    "books": "Libros",
+    "noLimit": "Sin límite",
+    "minutesShort": "{minutes}m",
+    "hoursShort": "{hours}h",
+    "hoursMinutesShort": "{hours}h {minutes}m",
+    "minutesSpoken": "{minutes, plural, one {# minuto} other {# minutos}}",
+    "hoursSpoken": "{hours, plural, one {# hora} other {# horas}}",
+    "hoursMinutesSpoken": "{hours, plural, one {# hora} other {# horas}} {minutes, plural, one {# minuto} other {# minutos}}",
+    "narrationSpoken": "{used} de {limit}",
+    "cloudValue": "{used} / {quota} GB",
+    "cloudSpoken": "{single, select, yes {{used} de {quota} gigabyte} other {{used} de {quota} gigabytes}}",
+    "booksSpoken": "{count, plural, one {# libro} other {# libros}}",
+    "booksOfSpoken": "{count} de {limit, plural, one {# libro} other {# libros}}"
+  },
+  "heading": {
+    "free": "Gratis",
+    "member": "Miembro",
+    "freePaused": "{interval, select, year {Gratis · membresía anual en pausa} other {Gratis · membresía mensual en pausa}}",
+    "memberPaused": "{interval, select, year {Miembro · anual · en pausa} other {Miembro · mensual · en pausa}}",
+    "memberInterval": "{interval, select, year {Miembro · anual} other {Miembro · mensual}}"
+  },
+  "standing": {
+    "memberLimits": "Tu cuenta tiene los límites de Miembro.",
+    "free": "Estás en el plan Gratis.",
+    "endsOn": "Tu membresía termina el {date}. Hasta entonces conservas todo.",
+    "pastDue": "Tu último pago no se completó, así que por ahora tienes los límites del plan Gratis. Actualiza tu tarjeta y Miembro volverá cuando se cobre el pago.",
+    "paused": "Tu membresía está en pausa. Escribe a {email} y la reanudaremos.",
+    "subscriptionEndedOn": "Tu suscripción terminó el {date}. Tu cuenta conserva los límites de Miembro.",
+    "subscriptionEnded": "Tu suscripción terminó. Tu cuenta conserva los límites de Miembro.",
+    "membershipEndedOn": "Tu membresía terminó el {date}. Estás en el plan Gratis.",
+    "membershipEnded": "Tu membresía terminó. Estás en el plan Gratis.",
+    "renewsFor": "Se renueva el {date} por {amount}.",
+    "renews": "Se renueva el {date}.",
+    "active": "Tu membresía está activa."
+  },
+  "freeLimits": "{books, plural, one {# libro} other {# libros}}, {hours} horas de lectura en voz alta al mes y {gb} GB de audio en la nube",
+  "upsell": "Miembro no tiene límite de libros ni de lectura en voz alta, y guarda en la nube mucho más de tu audio.",
+  "become": "Hazte miembro",
+  "becomeAgain": "Vuelve a hacerte miembro",
+  "paymentMethod": {
+    "title": "Método de pago",
+    "card": "{brand} terminada en {last4}, caduca el {expiry}.",
+    "cardExpired": "{brand} terminada en {last4}, caducó el {expiry}.",
+    "updateHint": "Actualiza tu tarjeta para que pueda completarse el siguiente pago.",
+    "none": "No tenemos ninguna tarjeta guardada.",
+    "update": "Actualizar tarjeta",
+    "loadFailed": "No se pudieron cargar tu tarjeta y tus pagos en este momento. Actualiza la página para intentarlo de nuevo."
+  },
+  "payments": {
+    "title": "Pagos",
+    "intro": "Paddle es nuestro revendedor y envía cada recibo a tu correo. Si tienes dudas sobre un cargo: <mail>{email}</mail>, o consulta <support>Soporte</support>. La <refunds>política de reembolsos</refunds> indica quién puede pedir un reembolso.",
+    "empty": "Todavía no hay pagos.",
+    "pending": "Pendiente",
+    "invoice": "Factura",
+    "status": {
+      "paid": "Pagado",
+      "due": "Por pagar",
+      "failed": "Fallido"
+    }
+  },
+  "billing": {
+    "title": "Facturación"
+  },
+  "cancel": {
+    "heading": "Cancelar",
+    "endsOn": "Tu membresía termina el {date}. Hasta entonces conservas todo.",
+    "endsOnLastDay": "Tu membresía termina el último día que pagaste. Hasta entonces conservas todo.",
+    "keeping": "Conservando…",
+    "keep": "Conservar mi membresía",
+    "keepFailed": "No se pudo conservar tu membresía en este momento. Inténtalo de nuevo en un momento.",
+    "intro": "Puedes cancelar en cualquier momento. Sigues siendo Miembro hasta el final del periodo que has pagado.",
+    "cancel": "Cancelar membresía",
+    "title": "¿Cancelar tu membresía?",
+    "keepUntil": "Conservas Miembro hasta el {date}.",
+    "keepUntilEnd": "Conservas Miembro hasta el final del periodo que has pagado.",
+    "afterwards": "Después, tu cuenta vuelve al plan Gratis: {limits}. Ese día no se elimina nada. Te escribimos por correo antes de eliminar cualquier cosa, y tienes 14 días para volver antes. Si no lo haces, se eliminan los libros que superen lo que incluye Gratis, y después el audio en la nube del resto. El audio guardado en tus dispositivos de los libros que conservas nunca se toca.",
+    "export": "Para conservar el audio que has creado, expórtalo antes desde el Estudio de audio de un libro.",
+    "paddleOpen": "Paddle está abierto en otra pestaña. Termina allí y vuelve aquí: esta página se actualiza sola.",
+    "paddleOpens": "Paddle se abre en una pestaña nueva. Vuelve aquí cuando termines y esta página se actualizará sola.",
+    "opening": "Abriendo…",
+    "continue": "Continuar para cancelar",
+    "openFailed": "No se pudo abrir la página de cancelación en este momento. Inténtalo de nuevo en un momento."
+  },
+  "changePlan": {
+    "failed": "No se pudo calcular en este momento. Inténtalo de nuevo en un momento.",
+    "switchFailed": "No se pudo cambiar tu plan. Inténtalo de nuevo en un momento.",
+    "confirmFailed": "No se pudo confirmar el cambio. Actualiza la página para ver en qué plan estás.",
+    "introYearly": "Pagas una vez al año. Puedes pasar a facturación mensual.",
+    "introMonthly": "Pagas cada mes. Pagar al año cuesta menos en total.",
+    "switchToYearly": "Cambiar a anual",
+    "switchToMonthly": "Cambiar a mensual",
+    "titleYearly": "¿Cambiar a anual?",
+    "titleMonthly": "¿Cambiar a mensual?",
+    "loading": "Calculando la diferencia…",
+    "done": "{plan, select, year {Listo. Tu plan está cambiando a anual; esta página se actualizará en un momento.} other {Listo. Tu plan está cambiando a mensual; esta página se actualizará en un momento.}}",
+    "charged": "Hoy se te cobran {amount}.",
+    "credited": "Se abonan {amount} en tu cuenta.",
+    "nothingCharged": "Hoy no se cobra nada.",
+    "unusedCredited": "El tiempo no usado de tu plan actual se abona primero, así que no pagas dos veces por él.",
+    "creditNote": "El abono se aplica a tus próximos pagos; no se devuelve a tu tarjeta.",
+    "nextBills": "{plan, select, year {Tu plan anual se cobrará el {date}.} other {Tu plan mensual se cobrará el {date}.}}",
+    "limitsUnchanged": "Tus límites de Miembro no cambian. Si tu tarjeta es rechazada, no cambia nada.",
+    "switching": "Cambiando…",
+    "close": "Cerrar",
+    "notNow": "Ahora no"
+  },
+  "portal": {
+    "opening": "Abriendo…",
+    "failed": "No se pudo abrir en este momento. Inténtalo de nuevo en un momento."
+  },
+  "refund": {
+    "rateLimited": "Has enviado varias solicitudes hace poco. Inténtalo de nuevo en unos minutos.",
+    "failed": "No se pudo enviar tu solicitud. Inténtalo de nuevo en un momento.",
+    "request": "Solicitar un reembolso",
+    "sent": "Enviado. Te responderemos en {email}. Todavía no ha cambiado nada en tu cuenta.",
+    "intro": "Puedes pedirlo en <b>los 14 días posteriores a tu primer pago</b>. Si se aprueba, Miembro termina al instante y tu cuenta vuelve a los límites del plan Gratis. Lee primero la <link>política de reembolsos</link> si tienes dudas.",
+    "reasonLabel": "¿Hay algo que debamos saber? (opcional)",
+    "sending": "Enviando…",
+    "send": "Enviar solicitud",
+    "close": "Cerrar",
+    "notNow": "Ahora no"
+  },
+  "session": {
+    "title": "Sesión",
+    "body": "El audio generado en este dispositivo se queda en este navegador después de cerrar sesión. Vuelve a estar disponible cuando inicies sesión de nuevo en el mismo navegador."
+  }
+}

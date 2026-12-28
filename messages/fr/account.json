@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "Compte"
+  },
+  "page": {
+    "title": "Compte"
+  },
+  "meters": {
+    "narration": "Lecture à voix haute ce mois-ci",
+    "cloud": "Audio dans le cloud",
+    "books": "Livres",
+    "noLimit": "Sans limite",
+    "minutesShort": "{minutes} min",
+    "hoursShort": "{hours} h",
+    "hoursMinutesShort": "{hours} h {minutes} min",
+    "minutesSpoken": "{minutes, plural, one {# minute} other {# minutes}}",
+    "hoursSpoken": "{hours, plural, one {# heure} other {# heures}}",
+    "hoursMinutesSpoken": "{hours, plural, one {# heure} other {# heures}} {minutes, plural, one {# minute} other {# minutes}}",
+    "narrationSpoken": "{used} sur {limit}",
+    "cloudValue": "{used} / {quota} Go",
+    "cloudSpoken": "{single, select, yes {{used} sur {quota} gigaoctet} other {{used} sur {quota} gigaoctets}}",
+    "booksSpoken": "{count, plural, one {# livre} other {# livres}}",
+    "booksOfSpoken": "{count} sur {limit, plural, one {# livre} other {# livres}}"
+  },
+  "heading": {
+    "free": "Gratuite",
+    "member": "Membre",
+    "freePaused": "{interval, select, year {Gratuite · adhésion annuelle suspendue} other {Gratuite · adhésion mensuelle suspendue}}",
+    "memberPaused": "{interval, select, year {Membre · annuel · suspendu} other {Membre · mensuel · suspendu}}",
+    "memberInterval": "{interval, select, year {Membre · annuel} other {Membre · mensuel}}"
+  },
+  "standing": {
+    "memberLimits": "Votre compte bénéficie des limites de la formule Membre.",
+    "free": "Vous êtes sur la formule Gratuite.",
+    "endsOn": "Votre adhésion prend fin le {date}. D’ici là, vous conservez tout.",
+    "pastDue": "Votre dernier paiement n’a pas abouti : vous êtes donc pour l’instant sous les limites de la formule Gratuite. Mettez à jour votre carte : la formule Membre reprend dès que le paiement est encaissé.",
+    "paused": "Votre adhésion est suspendue. Écrivez à {email} et nous la reprendrons.",
+    "subscriptionEndedOn": "Votre abonnement a pris fin le {date}. Votre compte conserve les limites de la formule Membre.",
+    "subscriptionEnded": "Votre abonnement a pris fin. Votre compte conserve les limites de la formule Membre.",
+    "membershipEndedOn": "Votre adhésion a pris fin le {date}. Vous êtes sur la formule Gratuite.",
+    "membershipEnded": "Votre adhésion a pris fin. Vous êtes sur la formule Gratuite.",
+    "renewsFor": "Se renouvelle le {date} pour {amount}.",
+    "renews": "Se renouvelle le {date}.",
+    "active": "Votre adhésion est active."
+  },
+  "freeLimits": "{books, plural, one {# livre} other {# livres}}, {hours} heures de lecture à voix haute par mois et {gb} Go d’audio dans le cloud",
+  "upsell": "Membre n’a pas de plafond de livres ni de lecture à voix haute, et conserve beaucoup plus de votre audio dans le cloud.",
+  "become": "Devenir membre",
+  "becomeAgain": "Redevenir membre",
+  "paymentMethod": {
+    "title": "Moyen de paiement",
+    "card": "{brand} se terminant par {last4}, expire le {expiry}.",
+    "cardExpired": "{brand} se terminant par {last4}, a expiré le {expiry}.",
+    "updateHint": "Mettez à jour votre carte pour que le prochain paiement puisse passer.",
+    "none": "Aucune carte n’est enregistrée chez nous.",
+    "update": "Mettre à jour la carte",
+    "loadFailed": "Votre carte et vos paiements n’ont pas pu se charger pour l’instant. Actualisez la page pour réessayer."
+  },
+  "payments": {
+    "title": "Paiements",
+    "intro": "Paddle est notre revendeur et envoie chaque reçu à votre adresse e-mail. Pour une question sur un débit : <mail>{email}</mail>, ou consultez <support>Assistance</support>. La <refunds>politique de remboursement</refunds> indique qui peut demander un remboursement.",
+    "empty": "Pas encore de paiements.",
+    "pending": "En attente",
+    "invoice": "Facture",
+    "status": {
+      "paid": "Payé",
+      "due": "Dû",
+      "failed": "Échoué"
+    }
+  },
+  "billing": {
+    "title": "Facturation"
+  },
+  "cancel": {
+    "heading": "Résiliation",
+    "endsOn": "Votre adhésion prend fin le {date}. D’ici là, vous conservez tout.",
+    "endsOnLastDay": "Votre adhésion prend fin le dernier jour que vous avez payé. D’ici là, vous conservez tout.",
+    "keeping": "Conservation…",
+    "keep": "Garder mon adhésion",
+    "keepFailed": "Impossible de conserver votre adhésion pour l’instant. Réessayez dans un instant.",
+    "intro": "Vous pouvez résilier à tout moment. Vous restez membre jusqu’à la fin de la période que vous avez payée.",
+    "cancel": "Résilier l’adhésion",
+    "title": "Résilier votre adhésion ?",
+    "keepUntil": "Vous restez membre jusqu’au {date}.",
+    "keepUntilEnd": "Vous restez membre jusqu’à la fin de la période que vous avez payée.",
+    "afterwards": "Ensuite, votre compte revient à la formule Gratuite : {limits}. Rien n’est supprimé ce jour-là. Nous vous écrivons avant toute suppression, et vous avez 14 jours pour revenir d’abord. Si vous ne le faites pas, les livres au-delà de ce que la formule Gratuite permet de conserver, puis l’audio dans le cloud du reste, sont supprimés. L’audio enregistré sur vos appareils pour les livres que vous gardez n’est jamais touché.",
+    "export": "Pour conserver l’audio que vous avez généré, exportez-le d’abord depuis le studio audio d’un livre.",
+    "paddleOpen": "Paddle est ouvert dans un autre onglet. Terminez-y, puis revenez ici : cette page se met à jour toute seule.",
+    "paddleOpens": "Paddle s’ouvre dans un nouvel onglet. Revenez ici une fois terminé, et cette page se mettra à jour toute seule.",
+    "opening": "Ouverture…",
+    "continue": "Continuer la résiliation",
+    "openFailed": "Impossible d’ouvrir la page de résiliation pour l’instant. Réessayez dans un instant."
+  },
+  "changePlan": {
+    "failed": "Impossible de traiter cela pour l’instant. Réessayez dans un instant.",
+    "switchFailed": "Impossible de changer votre formule. Réessayez dans un instant.",
+    "confirmFailed": "Impossible de confirmer le changement. Actualisez la page pour voir la formule que vous avez.",
+    "introYearly": "Vous payez une fois par an. Vous pouvez passer à la facturation mensuelle.",
+    "introMonthly": "Vous payez chaque mois. Payer à l’année revient moins cher sur l’année.",
+    "switchToYearly": "Passer à l’annuel",
+    "switchToMonthly": "Passer au mensuel",
+    "titleYearly": "Passer à l’annuel ?",
+    "titleMonthly": "Passer au mensuel ?",
+    "loading": "Calcul de la différence…",
+    "done": "{plan, select, year {C’est fait. Votre formule passe à l’annuel ; cette page se met à jour dans un instant.} other {C’est fait. Votre formule passe au mensuel ; cette page se met à jour dans un instant.}}",
+    "charged": "Vous êtes débité de {amount} aujourd’hui.",
+    "credited": "{amount} est crédité sur votre compte.",
+    "nothingCharged": "Rien n’est débité aujourd’hui.",
+    "unusedCredited": "Le temps non utilisé de votre formule actuelle est d’abord crédité, pour que vous ne payiez pas deux fois.",
+    "creditNote": "Le crédit est appliqué à vos prochains paiements ; il n’est pas remboursé sur votre carte.",
+    "nextBills": "{plan, select, year {Votre formule annuelle sera facturée le {date}.} other {Votre formule mensuelle sera facturée le {date}.}}",
+    "limitsUnchanged": "Les limites de votre formule Membre ne changent pas. Si votre carte est refusée, rien ne change.",
+    "switching": "Changement…",
+    "close": "Fermer",
+    "notNow": "Pas maintenant"
+  },
+  "portal": {
+    "opening": "Ouverture…",
+    "failed": "Impossible d’ouvrir cela pour l’instant. Réessayez dans un instant."
+  },
+  "refund": {
+    "rateLimited": "Vous avez envoyé plusieurs demandes à l’instant. Réessayez dans quelques minutes.",
+    "failed": "Impossible d’envoyer votre demande. Réessayez dans un instant.",
+    "request": "Demander un remboursement",
+    "sent": "Envoyé. Nous répondrons à {email}. Rien n’a encore changé sur votre compte.",
+    "intro": "Vous pouvez en faire la demande dans les <b>14 jours suivant votre premier paiement</b>. Si elle est acceptée, l’adhésion prend fin immédiatement et votre compte revient aux limites de la formule Gratuite. Lisez d’abord la <link>politique de remboursement</link> si vous avez un doute.",
+    "reasonLabel": "Un point à nous signaler ? (facultatif)",
+    "sending": "Envoi…",
+    "send": "Envoyer la demande",
+    "close": "Fermer",
+    "notNow": "Pas maintenant"
+  },
+  "session": {
+    "title": "Session",
+    "body": "L’audio généré sur cet appareil reste dans ce navigateur après votre déconnexion. Il sera de nouveau accessible lorsque vous vous reconnecterez dans le même navigateur."
+  }
+}

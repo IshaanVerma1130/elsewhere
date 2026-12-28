@@ -1,0 +1,68 @@
+{
+  "band": {
+    "aria": "Stockage dans le cloud : {stored} stocké, {reserved} réservé, {free} libre sur {quota}",
+    "legend": "Stocké {stored} · Réservé {reserved} · Libre {free}",
+    "of": "sur {quota}",
+    "needs": "Besoin de {needed} · {free} libre. Libérez {short} pour le déplacer. <link>Voir ce qui occupe de la place</link>"
+  },
+  "home": {
+    "legend": "Où vit l’audio de ce livre",
+    "cloud": "Cloud",
+    "device": "Cet appareil"
+  },
+  "roll": {
+    "passage": "Passage {number}"
+  },
+  "transfer": {
+    "block": {
+      "noReservation": "Rien n’est réservé pour le téléversement pour l’instant.",
+      "noHome": "Ce livre n’a nulle part où conserver de nouvel audio pour l’instant.",
+      "wrongDevice": "Cet appareil n’est pas celui qui détient la réservation.",
+      "reservationExceeded": "Ce livre a dépassé l’espace qui lui est réservé.",
+      "incomplete": "Certains passages n’ont pas atteint le serveur et ne sont plus dans ce navigateur pour être renvoyés.",
+      "generic": "Ce déplacement s’est arrêté. Réessayez dans un instant."
+    },
+    "doneUp": "Dans le cloud. Se lit sur tout appareil où vous vous connectez.",
+    "doneDown": "Sur cet appareil. Se lit seulement ici.",
+    "resuming": "{count, plural, one {Reprise · # passage restant} other {Reprise · # passages restants}}",
+    "headingDown": "Déplacement vers cet appareil",
+    "headingCloud": "Déplacement vers le cloud",
+    "headingUp": "Téléversement",
+    "bytesOf": "{done} sur {total}",
+    "progressBytes": "{heading} · {done} sur {total}",
+    "progressBytesEta": "{heading} · {done} sur {total} · environ {minutes} min restantes",
+    "progressPassages": "{heading} · {count, plural, one {# passage envoyé} other {# passages envoyés}}",
+    "waiting": "En attente d’une connexion",
+    "freeUp": "Libérer de la place",
+    "keepingHere": "Conservation ici…",
+    "keepOnDevice": "Garder sur cet appareil",
+    "cancelUp": "Annuler · le livre reste sur cet appareil",
+    "cancelDown": "Annuler · le livre reste dans le cloud",
+    "dismiss": "Fermer"
+  },
+  "backup": {
+    "waitStop": "Arrêtez d’abord de générer l’audio.",
+    "waitTransfer": "Attendez la fin du transfert en cours.",
+    "noAudio": "Ce navigateur n’a pas encore d’audio pour ce livre.",
+    "makeFailed": "La sauvegarde n’a pas pu être créée.",
+    "claimBusy": "L’audio est restauré dans ce navigateur, mais le livre est en cours de déplacement ou de génération ailleurs, donc ce navigateur ne peut pas en devenir le lieu principal. Revendiquez-le une fois cela terminé.",
+    "claimFailed": "L’audio est restauré dans ce navigateur, mais il n’a pas pu être défini comme lieu principal de ce livre. Revendiquez-le à nouveau.",
+    "cannotStore": "Ce navigateur ne peut pas stocker d’audio.",
+    "notBackup": "Ce fichier n’est pas une sauvegarde audio.",
+    "checkFailed": "Impossible de vérifier ce livre avant la restauration. Rien n’a été écrit.",
+    "wrongBook": "Cette sauvegarde concerne « {title} », pas ce livre.",
+    "noMatch": "Rien dans cette sauvegarde ne correspond aux passages de ce livre.",
+    "heldFailed": "Impossible de vérifier ce que ce navigateur possède déjà. Rien n’a été écrit.",
+    "stoppedPartway": "La restauration s’est arrêtée en cours de route. Ce qui a déjà été écrit reste ; réessayez pour la terminer.",
+    "collecting": "Collecte · {done} sur {total}",
+    "save": "Enregistrer une sauvegarde",
+    "restore": "Restaurer depuis une sauvegarde",
+    "note": "Ce livre uniquement, ce compte uniquement. Elle ne restaure pas un livre que vous avez supprimé.",
+    "confirmNamed": "Ce navigateur devient le lieu principal du livre ; {device} n’y est plus utilisé.",
+    "confirmUnnamed": "Ce navigateur devient le lieu principal du livre ; l’autre navigateur n’y est plus utilisé.",
+    "chooseFile": "Choisir un fichier de sauvegarde…",
+    "neverMind": "Annuler",
+    "restoring": "Restauration · {done} sur {total}",
+    "claimHome": "Définir ce navigateur comme lieu principal"
+  }
+}

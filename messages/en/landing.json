@@ -1,0 +1,1090 @@
+{
+  "v5": {
+    "accents": {
+      "US": "US",
+      "UK": "UK",
+      "femaleHigh": "female · high",
+      "femaleLow": "female · low",
+      "maleMid": "male · mid"
+    },
+    "book": {
+      "labels": {
+        "lit": "An open book, the sentence being spoken lit and its current word underlined",
+        "maths": "An open textbook with the quadratic formula set in full",
+        "code": "An open book with a Python function and a small table, set as printed",
+        "notes": "An open book with a sentence highlighted and a note written beside it"
+      },
+      "pause": "Pause the sample narration",
+      "play": "Play the sample narration"
+    },
+    "voices": {
+      "group": "Voice samples",
+      "play": "Play a sample of {name}, {accent} voice",
+      "stop": "Stop a sample of {name}, {accent} voice"
+    },
+    "member": {
+      "billingPeriod": "Billing period",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "title": "Member",
+      "priceMonthly": "{price}<small> a month</small>",
+      "priceYearly": "{price}<small> a year</small>",
+      "subMonthly": "Or {price} a year: two months free",
+      "subYearly": "Two months free, against {price} a month",
+      "payMonthly": "Pay monthly",
+      "payYearly": "Pay yearly",
+      "comingSoon": "Coming soon"
+    },
+    "pricing": {
+      "title": "Free until your shelf outgrows it.",
+      "lead": "Free holds five books and twenty hours of narration a month. Member lifts both limits.",
+      "fine": "See the <link>refund policy</link>. Prices in US dollars. Values may vary by location.",
+      "free": {
+        "title": "Free",
+        "price": "$0",
+        "sub": "To try it on a book you love",
+        "start": "Start free",
+        "f1": "5 books on your shelf",
+        "f2": "20 hours of narration a month",
+        "f3": "1 GB of audio in the cloud",
+        "f4": "Every voice and format, and M4B export"
+      },
+      "member": {
+        "f1": "Unlimited books",
+        "f2": "Unlimited narration",
+        "f3": "20 GB of audio in the cloud",
+        "f4": "The same voices, formats and export"
+      }
+    },
+    "shelves": {
+      "title": "Free books, by subject.",
+      "lead": "Project Gutenberg's own reading lists, from animals and crime to wars and science. Open one and add a book to your Library.",
+      "all": "See every reading list"
+    },
+    "faq": {
+      "title": "Questions and answers.",
+      "lead": "Formats, narration in the browser, offline playback and privacy."
+    },
+    "closing": {
+      "line": "Add an EPUB, or start with a free classic, and press play.",
+      "title": "Open a book you already own.",
+      "start": "Start reading free",
+      "sample": "Or hear a sample first, no sign-in",
+      "chips": {
+        "free": "Free plan",
+        "noCard": "No card needed",
+        "onDevice": "Narrated on your own device"
+      }
+    },
+    "header": {
+      "links": {
+        "why": "Why",
+        "features": "Features",
+        "how": "How it works",
+        "store": "Store",
+        "pricing": "Pricing",
+        "faq": "FAQ",
+        "changelog": "Changelog"
+      },
+      "nav": "Landing page",
+      "toPaper": "Switch to the Paper ground",
+      "toInk": "Switch to the Ink ground",
+      "paper": "Paper",
+      "ink": "Ink",
+      "signIn": "Sign in",
+      "start": "Start free",
+      "theme": "Theme"
+    },
+    "chapters": {
+      "hero": {
+        "title": "Read the books you own. Hear them. Keep the audiobook.",
+        "lead": "Add a DRM-free EPUB you already own. Elsewhere reads it to you in your browser, and the page follows the voice word by word. When it is done, export it as one M4B audiobook with chapters.",
+        "start": "Start reading free",
+        "how": "See how it works",
+        "fine": "Reading, narrating and listening all work on any device, phone and tablet included."
+      },
+      "limits": {
+        "title": "What Elsewhere is not.",
+        "items": {
+          "drm": "It opens DRM-free books only. A book bought from the Kindle store will not open.",
+          "voices": "Voices in languages other than English read numbers and abbreviations as written.",
+          "ai": "The voice is an AI voice, not a human narrator.",
+          "connection": "The app itself needs a connection. An exported M4B plays offline."
+        },
+        "faq": "More in the questions below."
+      },
+      "why": {
+        "title": "Your books have no narrator.",
+        "body": "An EPUB is a finished book with nobody to read it. If an audiobook was ever recorded, you buy the book a second time to hear it. And many read-aloud tools skip the equations.",
+        "answer": "Elsewhere reads the file you already have, in a voice made on your own device, and keeps the page in step with it."
+      },
+      "maths": {
+        "title": "Equations are read in order.",
+        "body": "A formula in a book is spoken as the sentence it is, in its place in the text, while the page keeps pace.",
+        "spoken": "“x equals minus b, plus or minus the square root of b squared minus four a c, all over two a.”",
+        "footer": "A sample reading of the formula on the page."
+      },
+      "code": {
+        "title": "Code and tables keep their shape.",
+        "body": "A block of code is set as printed, in a block of its own. A table stays a table. Tap a figure to look at it closely, then go straight back to your sentence."
+      },
+      "export": {
+        "title": "Keep it as an audiobook.",
+        "body": "When a book has been narrated, you can <epub>turn the EPUB into an audiobook</epub> you keep: one M4B file with chapter markers. It opens in any audiobook app and plays offline. Export is on every plan.",
+        "chapter": "Chapter {n}",
+        "footer": "A sample of the chapter list an audiobook app shows."
+      },
+      "voices": {
+        "title": "Hear a voice before you begin.",
+        "body": "75 voices in 24 languages are made on your own device: 25 in English, American and British, male and female, and 50 more in 23 other languages. Play three of them here; each voice keeps its own audio, so you can switch back without losing it."
+      },
+      "notes": {
+        "title": "Notes that follow you.",
+        "body": "Mark a line and write beside it. Your highlights, notes and exact place are kept with your account, so they are there on every device you sign in on.",
+        "marksLabel": "Five highlight colours, an underline and a note",
+        "marks": "Five colours, an underline, or a note."
+      },
+      "rest": {
+        "title": "Also in the reader.",
+        "boundClassic": "A bound classic",
+        "index": {
+          "formats": {
+            "term": "Formats",
+            "text": "EPUB, MOBI, AZW3, FB2 and PDF, and CBZ or CBR comics, which are read and not narrated."
+          },
+          "freeBooks": {
+            "term": "Free books",
+            "text": "Project Gutenberg, inside the app. Add one and listen within a minute."
+          },
+          "place": {
+            "term": "Your place",
+            "text": "The exact sentence, on your laptop, your iPad and your phone."
+          },
+          "views": {
+            "term": "Three views",
+            "text": "Scroll anywhere, turn one page at a time, or open a two-page spread on a larger screen."
+          }
+        }
+      }
+    },
+    "how": {
+      "title": "From file to audiobook in four moves.",
+      "lead": "Start with a free classic, or a DRM-free file of your own.",
+      "steps": {
+        "add": {
+          "title": "Add a book",
+          "text": "Pick a free classic from the Store, or drop in an EPUB of your own.",
+          "tag": "Library"
+        },
+        "voice": {
+          "title": "Choose a voice",
+          "text": "Listen to a sample, decide where the audio is kept, and press Start.",
+          "tag": "Audio Studio"
+        },
+        "make": {
+          "title": "Let it narrate",
+          "text": "Audio is made in your browser. You can listen after about a minute while the rest is still being made. The ten graphics-card voices take a little longer the first time, while their 400 MB model downloads.",
+          "tag": "Voice generation"
+        },
+        "read": {
+          "title": "Read along",
+          "text": "Press play. The sentence being spoken is lit, the word is underlined, and the page does not move.",
+          "tag": "Reader"
+        }
+      },
+      "scenes": {
+        "addToLibrary": "Add to Library",
+        "drop": "Or drop your own EPUB here.",
+        "chooseVoice": "Choose a voice",
+        "whereKept": "Where the audio is kept",
+        "onDevice": "On this device",
+        "onDeviceNote": "Free · plays only in this browser",
+        "inAccount": "In my account",
+        "inAccountNote": "Listen on any device",
+        "start": "Start",
+        "making": "Making audio",
+        "progress": "38 percent of the audio made",
+        "fact": "Starts from the beginning of the book, so you can listen in about a minute. Keep this tab open while it works.",
+        "ready": "Ready"
+      }
+    },
+    "platforms": {
+      "title": "On the screen you already have.",
+      "lead": "Phone, tablet or laptop: the same reader, the same narration, and your place follows you.",
+      "laptopTitle": "The sample book open in the reader on a laptop",
+      "tabletTitle": "The sample book open in the reader on a tablet",
+      "phoneTitle": "The sample book open in the reader on a phone",
+      "laptop": "Laptop",
+      "tablet": "Tablet",
+      "phone": "Phone",
+      "systems": "Systems",
+      "browsers": "Browsers",
+      "note": "Best in Chrome and Safari, where you can also install it to your home screen or desktop. Narration is made in the browser on the device itself."
+    }
+  },
+  "meta": {
+    "title": "{brand} · Turn a DRM-free EPUB into a read-along audiobook",
+    "description": "Add a DRM-free EPUB you own and read along as the page follows an AI voice word by word. Export the finished book as one M4B audiobook with chapters.",
+    "ogDescription": "Read along with a DRM-free EPUB you own: the page follows the voice word by word. Export the finished book as one M4B audiobook with chapters.",
+    "twitterDescription": "Read the books you own, hear them read along, and export one M4B audiobook with chapters. DRM-free books only."
+  },
+  "faq": {
+    "eyebrow": "Clear answers",
+    "title": "Frequently asked questions",
+    "items": {
+      "i01": {
+        "q": "Can I read EPUB online for free?",
+        "a": "Yes, there is a free plan. Sign in with Google and open an EPUB in your browser, with nothing to install. Each free account holds up to five books and has a monthly narration allowance, and Member is $6 a month. The Store needs no account to browse."
+      },
+      "i02": {
+        "q": "How do I turn an ebook into an audiobook?",
+        "a": "Add a DRM-free ebook, pick one of 75 neural voices in the Audio Studio, and start. Narration is made in your own browser, you can listen as it is made, and you can export the finished book as one M4B audiobook with chapter markers."
+      },
+      "i03": {
+        "q": "Which books can I read?",
+        "a": "Any DRM-free EPUB, MOBI, AZW3 or FB2 ebook, a PDF or a CBZ or CBR comic. Comics are read, not narrated. The Store has Project Gutenberg’s free public-domain books."
+      },
+      "i04": {
+        "q": "Can I read MOBI, AZW3 or FB2 files?",
+        "a": "Yes. MOBI, AZW3 (and AZW), FB2 (and FBZ) files open the same way an EPUB does, as long as they are DRM-free."
+      },
+      "i05": {
+        "q": "Can I read PDFs and comics?",
+        "a": "Yes. A PDF reads like an ebook, from the text on its pages. CBZ and CBR comics open as images and are not narrated."
+      },
+      "i06": {
+        "q": "Will my Kindle or Amazon books work?",
+        "a": "No. Kindle books are locked with Amazon DRM, and this app opens only DRM-free files. If a store offers a DRM-free download of the same book, that file will work. The guide to <guide>finding DRM-free ebooks</guide> says where to look."
+      },
+      "i07": {
+        "q": "Which voices and languages are there?",
+        "a": "There are 75 neural voices in 24 languages. English has 25, with US and UK accents, male and female. The other 50 speak Bulgarian, Bengali, Catalan, Czech, German, Greek, Spanish, Estonian, Finnish, French, Hungarian, Italian, Kazakh, Nepali, Dutch, Norwegian, Polish, Portuguese, Romanian, Russian, Slovak, Swedish and Ukrainian. The app recognises the language of your book and offers the voices for it. Ten of the English voices run on a computer’s graphics card and need a browser with WebGPU (Chrome, Edge or Safari 26 or later); every other voice runs on any device. In languages other than English, numbers and abbreviations are read as written."
+      },
+      "i08": {
+        "q": "Which browsers can generate the narration?",
+        "a": "Narration is made in your own browser, so it needs a recent browser, and it runs on your own device so the screen stays smooth while it works: on the processor for most voices, and on the graphics card for ten English voices. Reading and listening work in any modern browser."
+      },
+      "i09": {
+        "q": "Do I need to install anything?",
+        "a": "No. It runs in the browser. The first time you make narration, the browser downloads the voice you chose, usually about 63 MB; the ten graphics-card voices share one 400 MB download. You can also add the app to your home screen or desktop."
+      },
+      "i10": {
+        "q": "How long does narration take to make?",
+        "a": "It depends on your device, the voice and the length of the book. Once a few passages are done, the Audio Studio estimates the time left from that run’s own pace, and you can listen to everything made so far while it works."
+      },
+      "i11": {
+        "q": "Does it work offline?",
+        "a": "No, the app itself needs a connection, both to open your library and to play audio kept on the server. A book exported as one M4B plays offline in any audiobook player and in VLC."
+      },
+      "i12": {
+        "q": "Where are my books, notes and audio stored?",
+        "a": "The voice is made on your device. Your book’s text, highlights, notes and place are stored with your account, so they follow you to every device you sign in on; the original file is not kept. Each book’s audio is in one place: on the server (the default when it fits, up to 1 GB per account on Free) or on one named browser and device."
+      },
+      "i13": {
+        "q": "Is my data private?",
+        "a": "Your account holds the text of your books, your highlights and notes, your place, and any audio you keep on the server. We run no advertising or analytics trackers and do not sell your data or use your books to train any model. From Settings you can export your account, book text, place and highlights, or delete your account; audio is not in that export, and audio kept in a browser stays on that device."
+      },
+      "i14": {
+        "q": "Can I listen on my phone, in the car or on another device?",
+        "a": "Yes. Audio kept on the server plays on any device you sign in on, and audio kept on one browser plays only there. To move a book, or to play it in a car, export it as one M4B with chapter markers. Phones and cars that show media info display the book and chapter on the lock screen or dashboard, and their play, skip and chapter buttons work."
+      },
+      "i16": {
+        "q": "Why does the free plan include narration?",
+        "a": "The voice runs on your own device, not on our servers, so it has no per-character voice cost on our side. The free plan includes 20 hours of narration a month, about two novels, and generating a book again in another voice uses those hours too."
+      },
+      "i17": {
+        "q": "How is Elsewhere different from Speechify, ElevenReader or Kindle?",
+        "a": "Elsewhere makes the voice on your device and exports a finished book as one M4B that plays offline in any audiobook app. ElevenReader’s offline downloads, on Ultra, cannot be exported from the app, and Speechify’s offline reading uses its on-device iPhone voices. Kindle’s Assistive Reader does not list your own documents. ElevenReader lists 1,000+ voices in 32 languages and Speechify 1,000+ in 60+ languages on Premium, against 75 voices in 24 languages here. Whether the others read formulas aloud is not confirmed. The comparison at listenelsewhere.com/#compare gives a source for each claim, as of November 2026."
+      }
+    }
+  },
+  "formatPage": {
+    "sample": "Hear the sample, no account",
+    "own": "Start with your own book",
+    "support": "What you get",
+    "status": {
+      "yes": "Yes",
+      "no": "Not available"
+    },
+    "questions": "Questions",
+    "related": "Related",
+    "also": "Also",
+    "store": "Browse the free Store",
+    "bandTitle": "Read it. Hear it. Keep it.",
+    "bandText": "Add a book you own and let it read to you. The free plan needs no card.",
+    "bandStart": "Start reading free"
+  },
+  "compare": {
+    "title": "How it compares.",
+    "lead": "Beside five apps people already read and listen with, row by row, with the source for each claim.",
+    "previous": "Previous app",
+    "next": "Next app",
+    "pager": " · {n} of {total} · swipe or tap",
+    "tableScrollable": "Comparison table, scrollable",
+    "table": "Comparison table",
+    "caption": "{brand} compared with {others} and {last}, as of {date}",
+    "asOfLine": "Prices and features as of {date}",
+    "sourcesLink": "sources",
+    "notConfirmed": "Not confirmed",
+    "asOf": "November 2026",
+    "marks": {
+      "yes": "Yes",
+      "partial": "Partly",
+      "no": "No"
+    },
+    "sources": {
+      "eleven-pricing": "ElevenReader: pricing",
+      "eleven-app": "ElevenReader: App Store listing",
+      "eleven-docs": "ElevenLabs help: what ElevenReader is",
+      "speechify-pricing": "Speechify: pricing",
+      "speechify-app": "Speechify: App Store listing",
+      "speechify-epub": "Speechify blog: reading EPUBs",
+      "speechify-ondevice": "Speechify news: on-device iOS voices",
+      "kindle-app": "Kindle: App Store listing",
+      "kindle-ku": "Amazon news: what Kindle Unlimited is",
+      "kindle-send": "Amazon help: Send to Kindle file types",
+      "kindle-assistive": "Amazon help: Assistive Reader in Kindle apps",
+      "audible-immersion": "Audible help: Immersion Reading",
+      "apple-books-app": "Apple Books: App Store listing",
+      "apple-import": "Apple Books guide: import books and PDFs",
+      "apple-sync": "iPhone guide: books on other Apple devices",
+      "apple-narration": "Apple Books for Authors: digital narration",
+      "readest-site": "Readest: home page",
+      "readest-pricing": "Readest: pricing",
+      "readest-listen": "Readest docs: Listen (TTS)",
+      "readest-app": "Readest: App Store listing",
+      "readest-github": "Readest: source code",
+      "title": "Sources"
+    },
+    "rows": {
+      "price": {
+        "heading": "Price",
+        "cells": {
+          "audiobook": {
+            "note": "Free plan: 5 books and 20 hours of narration a month. Member $6/mo, or $60 a year (two months free)."
+          },
+          "elevenreader": {
+            "note": "Free plan. Ultra $11/mo billed monthly, or $8.25/mo billed yearly; the App Store also lists Plus at $10/mo.",
+            "brief": "Free plan. Ultra $8.25/mo, billed yearly."
+          },
+          "speechify": {
+            "note": "Free plan. Premium $29/mo billed monthly; yearly billing saves 60%.",
+            "brief": "Free plan. Premium $29/mo; yearly saves 60%."
+          },
+          "kindle": {
+            "note": "Free app. Kindle Unlimited $11.99/mo.",
+            "brief": "Free app. Kindle Unlimited $11.99/mo."
+          },
+          "applebooks": {
+            "note": "Free app, no subscription needed.",
+            "brief": "Free app."
+          },
+          "readest": {
+            "note": "Free plan. Plus from $4.99/mo and Pro $9.99/mo, billed monthly; yearly saves 16%.",
+            "brief": "Free plan. Plus from $4.99/mo."
+          }
+        }
+      },
+      "books": {
+        "heading": "How many books",
+        "cells": {
+          "audiobook": {
+            "note": "Free: 5 books at a time. Member: unlimited."
+          },
+          "readest": {
+            "note": "No book count given; 500 MB of cloud storage free, 5 GB on Plus, 20 GB on Pro.",
+            "brief": "No count given; 500 MB of cloud storage free."
+          }
+        }
+      },
+      "listening": {
+        "heading": "How much listening",
+        "cells": {
+          "audiobook": {
+            "note": "Free: 20 hours of narration a month (about two novels) and 1 GB of audio kept in the cloud. Member: unlimited narration and 20 GB.",
+            "brief": "Free: 20 hours a month. Member: unlimited."
+          },
+          "elevenreader": {
+            "note": "Free: 10 hours of audio a month. Ultra: 150 hours of offline downloads a month.",
+            "brief": "Free: 10 hours a month."
+          },
+          "speechify": {
+            "note": "Free: 10 basic voices at up to 1.5×. No hourly cap is stated.",
+            "brief": "Free: 10 basic voices, up to 1.5×."
+          },
+          "readest": {
+            "note": "Free read-aloud hours are capped (the amount is not given); unlimited on Plus.",
+            "brief": "Free hours capped; unlimited on Plus."
+          }
+        }
+      },
+      "own-audio": {
+        "heading": "Makes audio from your own books",
+        "cells": {
+          "audiobook": {
+            "note": "Narration for the books you add, made on your device. Comics are read, not narrated."
+          },
+          "elevenreader": {
+            "note": "Reads an uploaded EPUB, PDF or document aloud.",
+            "brief": "Reads an uploaded EPUB or PDF."
+          },
+          "speechify": {
+            "note": "Reads EPUBs, PDFs, documents and web pages aloud.",
+            "brief": "Reads EPUBs, PDFs and documents."
+          },
+          "kindle": {
+            "note": "Assistive Reader lists store titles, loans and partner sources; your own documents are not listed.",
+            "brief": "Lists store titles, loans and partner sources; not your own documents."
+          },
+          "readest": {
+            "note": "Reads any book aloud, with Edge TTS, your device’s voices or its own Readest Voice.",
+            "brief": "Reads any book aloud."
+          }
+        }
+      },
+      "voices": {
+        "heading": "Voices",
+        "cells": {
+          "audiobook": {
+            "note": "{count} voices in {languages} languages, made on your device."
+          },
+          "elevenreader": {
+            "note": "1,000+ voices, in 32 languages."
+          },
+          "speechify": {
+            "note": "1,000+ voices in 60+ languages on Premium; 10 on the free plan.",
+            "brief": "1,000+ voices in 60+ languages on Premium."
+          },
+          "kindle": {
+            "note": "Your device’s own voices in Assistive Reader, or Audible narrators on titles that have narration.",
+            "brief": "Your device’s voices, or Audible narrators."
+          },
+          "applebooks": {
+            "note": "The narrators of the audiobooks it sells, some made with Apple’s digital narration.",
+            "brief": "Narrators of the audiobooks it sells."
+          },
+          "readest": {
+            "note": "Edge TTS, your device’s voices, and Readest Voice on Plus.",
+            "brief": "Edge TTS, device voices, Readest Voice."
+          }
+        }
+      },
+      "formats": {
+        "heading": "Formats",
+        "cells": {
+          "audiobook": {
+            "note": "EPUB, MOBI, AZW3, FB2, CBZ/CBR and PDF"
+          },
+          "elevenreader": {
+            "note": "EPUB, PDF, documents and web articles."
+          },
+          "speechify": {
+            "note": "EPUB, PDF, documents, web pages and photos of pages.",
+            "brief": "EPUB, PDF, documents, web pages."
+          },
+          "kindle": {
+            "note": "Send to Kindle takes EPUB, PDF, TXT, RTF, HTML and images.",
+            "brief": "EPUB, PDF, TXT, RTF, HTML via Send to Kindle."
+          },
+          "applebooks": {
+            "note": "Many EPUBs and PDFs you import, and MP3 audiobooks.",
+            "brief": "EPUB, PDF and MP3 audiobooks."
+          },
+          "readest": {
+            "note": "EPUB, PDF, MOBI, AZW3, FB2, CBZ, TXT and Markdown."
+          }
+        }
+      },
+      "read-along": {
+        "heading": "Read along as it speaks",
+        "cells": {
+          "audiobook": {
+            "note": "The spoken sentence is lit and the word underlined, and the page does not move."
+          },
+          "elevenreader": {
+            "note": "Highlights the text as it reads."
+          },
+          "speechify": {
+            "note": "Highlights word by word."
+          },
+          "kindle": {
+            "note": "On Kindle-store and loaned titles read by Assistive Reader, and in Immersion Reading when you own both the Kindle and Audible editions.",
+            "brief": "Kindle-store and loaned titles, or with both Kindle and Audible editions."
+          },
+          "readest": {
+            "note": "By word or by sentence, highlighted or underlined.",
+            "brief": "By word or sentence."
+          }
+        }
+      },
+      "offline": {
+        "heading": "Offline, and a file you keep",
+        "cells": {
+          "audiobook": {
+            "note": "One M4B audiobook with chapter markers, for any audiobook app. It plays offline."
+          },
+          "elevenreader": {
+            "note": "Offline downloads on Ultra, kept up to 60 days; audio cannot be exported from the app.",
+            "brief": "Offline on Ultra; no audio export."
+          },
+          "speechify": {
+            "note": "Offline with its on-device iPhone voices.",
+            "brief": "Offline with on-device iPhone voices."
+          },
+          "readest": {
+            "note": "Read-aloud audio downloads chapter by chapter for offline listening, on Plus or a $19.99 one-time unlock.",
+            "brief": "Offline downloads on Plus or a $19.99 unlock."
+          }
+        }
+      },
+      "marks": {
+        "heading": "Highlights and notes",
+        "cells": {
+          "audiobook": {
+            "note": "Five highlight colours, an underline and notes, kept with your place on every device."
+          },
+          "applebooks": {
+            "note": "Your place, highlights and notes sync across Apple devices.",
+            "brief": "Synced across Apple devices."
+          }
+        }
+      },
+      "spoken-maths": {
+        "heading": "Reads formulas aloud",
+        "cells": {
+          "audiobook": {
+            "note": "A formula is spoken as the sentence it is, in its place in the text."
+          }
+        }
+      },
+      "free-books": {
+        "heading": "Free books built in",
+        "cells": {
+          "audiobook": {
+            "note": "Project Gutenberg’s public-domain books inside the app: add one and listen within a minute."
+          }
+        }
+      },
+      "runs": {
+        "heading": "Where it runs",
+        "cells": {
+          "audiobook": {
+            "note": "In any modern browser on a phone, tablet or computer, Safari included, and it installs to the home screen. Your place follows you across devices."
+          },
+          "elevenreader": {
+            "note": "iPhone, iPad, Android and the web."
+          },
+          "speechify": {
+            "note": "iPhone, iPad, Android, Mac, Windows, the web, and Chrome and Edge extensions.",
+            "brief": "Phones, Mac, Windows, the web."
+          },
+          "kindle": {
+            "note": "Kindle e-readers, and apps for iOS, Android, Mac, PC and the web.",
+            "brief": "Kindle e-readers, phones, desktop, web."
+          },
+          "applebooks": {
+            "note": "iPhone, iPad, Mac, Apple Watch and Vision Pro.",
+            "brief": "Apple devices."
+          },
+          "readest": {
+            "note": "macOS, Windows, Linux, Android, iOS and the web.",
+            "brief": "Desktop, phones and the web."
+          }
+        }
+      }
+    }
+  },
+  "notes": {
+    "title": "Notes",
+    "ref": "Note {n}",
+    "back": "Back to reference {n}",
+    "free": "There is a free plan, and Member is $6 a month. A free account holds up to 5 books and has 20 hours of narration a month (about two novels); up to 1 GB of narration is kept in our cloud storage.",
+    "comics": "Comics are read, not narrated.",
+    "voices": "75 voices in 24 languages. English has 25, with US and UK accents.",
+    "making": "Making narration needs a recent browser, Safari included. Listening works in any modern browser.",
+    "drm": "Only DRM-free files open. Books bought in the Kindle store are locked to Amazon and will not. See <guide>where DRM-free ebooks come from</guide>.",
+    "compare": "Competitor prices and features as of {date}, read on each vendor's own pages. See the <link>sources</link> under the comparison."
+  },
+  "shelf": {
+    "curated": "Classics to start with",
+    "mostRead": "Most read this month"
+  },
+  "hero": {
+    "title": "Read the books you own. Hear them. Keep the audiobook.",
+    "lead": "The voice runs on your own device, and there is a free plan.<free></free> Read EPUB, MOBI, PDF and comics<comics></comics> in your browser, with that voice following the text word by word.",
+    "start": "Start reading",
+    "browse": "Browse free books",
+    "captionPlain": "Sample narration, made ahead of time. Your own books are narrated on your device.",
+    "captionVoice": "Sample narration in {name}, one of the {count} voices, made ahead of time. Your own books are narrated on your device.",
+    "fallback": "Open a book and it reads like a page, not a file: your typeface, your margins, your ground. Make its narration on your own device,<making></making> then press play and the voice reads it to you, underlining each word as it goes."
+  },
+  "heroStage": {
+    "theme": "Reader theme",
+    "pause": "Pause demo",
+    "stage": "The sample book, reading itself aloud"
+  },
+  "spec": {
+    "label": "Formats and features",
+    "epub": "EPUB",
+    "mobi": "MOBI",
+    "azw3": "AZW3",
+    "fb2": "FB2",
+    "pdf": "PDF",
+    "comics": "Comics (CBZ · CBR)<comics></comics>",
+    "marks": "Highlights & notes",
+    "sync": "Notes & place sync across devices",
+    "mp3": "Export M4B",
+    "voices": "75 voices in 24 languages<voices></voices>"
+  },
+  "nav": {
+    "features": "Features",
+    "store": "Store",
+    "compare": "Compare"
+  },
+  "footerCta": {
+    "title": "Ready to read the books you already own?",
+    "lead": "Add one today and start reading. Listen along whenever you like.",
+    "start": "Start with your own book"
+  },
+  "formats": {
+    "title": "Have a particular file?"
+  },
+  "features": {
+    "start": "Start reading",
+    "freeStore": {
+      "title": "Thousands of free classics",
+      "line1": "The Store lists the public-domain books of Project Gutenberg, with the most read this month up front. Add one to your Library and it opens in the reader like any other book.",
+      "line2": "Project Gutenberg’s books are free to read and keep, and they work with every voice.",
+      "browse": "Browse the Store"
+    },
+    "asPrinted": {
+      "title": "Footnotes, maths and tables, as printed",
+      "line1": "Notes open beside their marker, so you never lose your place going to the back of the book.",
+      "line2": "Formulas are drawn as maths from the book’s own MathML.",
+      "line3": "Tables stay tables, and are not read aloud.",
+      "example": "Example page with a footnote, a formula and a table"
+    },
+    "takeItAnywhere": {
+      "title": "Take it anywhere",
+      "line1": "Export a book as one M4B audiobook with real chapter markers. Audiobook players and VLC show the chapters. On phones and in cars, the lock screen shows the book and chapter, and its buttons work.",
+      "line2": "Your place, highlights and notes follow you to every device you sign in on.",
+      "exportLabel": "The Studio's export buttons, shown for the sample book",
+      "chapters": "Chapters in the M4B",
+      "to": " to "
+    },
+    "everyFormat": {
+      "title": "Every format you own",
+      "line": "EPUB, MOBI, AZW3 and FB2 ebooks, PDFs and comics, all in the browser. DRM-free files only.<drm></drm>",
+      "opens": "Opens",
+      "hint": "Each label is a format the reader opens. The books are only for show."
+    },
+    "makeItYours": {
+      "title": "Make the page yours",
+      "line": "Six themes: Paper, Warm, Ink, Newsprint, Night and Lamplight. Four typefaces, your own type size, line spacing and margins, and Pages, a two-page spread, on a wider screen.",
+      "stage": "The reader's Aa panel restyling a sample page"
+    },
+    "highlightsNotes": {
+      "title": "Highlight, take notes, export them",
+      "line1": "Five colours, or an underline, on any passage, and a note on whatever you marked.",
+      "line2": "Your highlights and notes follow you to every device you read on.",
+      "line3": "Export them as PDF or Markdown whenever you like.",
+      "example": "Example page being highlighted and noted",
+      "exportAs": "Export your notes as"
+    },
+    "onEveryScreen": {
+      "title": "On every screen",
+      "line": "The same reader on your phone and your laptop: one column on a phone, two-page spreads on a wide screen. Your place and notes follow you.",
+      "laptopTitle": "The sample book in the reader on a laptop, in Pages",
+      "laptopCaption": "On a laptop: Pages, a two-page spread.",
+      "phoneTitle": "The sample book in the reader on a phone, reading itself aloud",
+      "phoneCaption": "On a phone: one column, reading itself aloud with the sound off.",
+      "try": "Try the sample yourself →"
+    }
+  },
+  "formatPages": {
+    "epub-online": {
+      "title": "Read EPUB online",
+      "description": "Open a DRM-free EPUB in your browser. Your highlights, notes and place follow you across devices, and you can listen along as it is narrated.",
+      "h1": "Read EPUB files in your browser",
+      "lede": "Add a DRM-free EPUB, read it on any device you sign in on, and keep your highlights, notes and place. When you want to listen, the same book can be narrated and followed word by word.",
+      "support": {
+        "s01": "Read in the browser",
+        "s02": "Highlights and notes",
+        "s03": "Narration with read-along"
+      },
+      "sections": {
+        "s01": {
+          "heading": "The book as it was printed",
+          "body": {
+            "p01": "The reader keeps the book’s own formatting. Footnotes, tables and maths are drawn inside the page, while the theme, typeface, size and spacing stay yours. There are six reading themes, built for long sessions rather than inverted from one another."
+          }
+        },
+        "s02": {
+          "heading": "Notes and your place travel with you",
+          "body": {
+            "p01": "Highlight a passage or attach a note to it. Your place is saved as you read, so opening the book on another device picks up where you stopped. You can export your highlights from Settings."
+          }
+        },
+        "s03": {
+          "heading": "Listen when you want to",
+          "body": {
+            "p01": "Any EPUB can be narrated by one of 75 neural voices in 24 languages, made in your own browser, with the spoken sentence lit and the spoken word underlined. You can read, listen, or do both."
+          }
+        },
+        "s04": {
+          "heading": "What it will not open",
+          "body": {
+            "p01": "Only DRM-free EPUBs open. A book from the Kindle store is locked to Amazon and will not. The Store has Project Gutenberg’s free public-domain books, ready to read with no file needed."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Is it free to read EPUB here?",
+          "a": "Yes, with a free plan and nothing to install. Sign in with Google and add a book. There is a free plan, and Member is $6 a month. A free account holds up to five books and has 20 hours of narration a month (about two novels)."
+        },
+        "f02": {
+          "q": "Is my EPUB file stored on your server?",
+          "a": "Your book is opened in your browser and the file itself is not kept. Its text, your highlights and notes, and your place are stored with your account, so they are on every device you sign in on."
+        },
+        "f03": {
+          "q": "Can I read without making an account?",
+          "a": "You can try the reader on a sample book and browse the free Store without an account. Adding your own book needs a Google sign-in."
+        },
+        "f04": {
+          "q": "Will my Kindle or Amazon books open?",
+          "a": "No. Books bought in the Kindle store are locked with Amazon DRM, and this app opens only DRM-free files. If a store sells a DRM-free download of the same book, that file will work."
+        }
+      }
+    },
+    "mobi-online": {
+      "title": "Read MOBI files online",
+      "description": "Open a DRM-free MOBI ebook in your browser, with highlights, notes and your place on every device. Listen along with on-device narration.",
+      "h1": "Read MOBI files in your browser",
+      "lede": "Add a DRM-free MOBI and it reads the same way an EPUB does, with highlights, notes, your place on every device, and optional narration.",
+      "support": {
+        "s01": "Read in the browser",
+        "s02": "Highlights and notes",
+        "s03": "Narration with read-along"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Opens like any other book",
+          "body": {
+            "p01": "There is nothing to convert. A MOBI is opened in your browser, read, and shown in the same reader as every other format, so your theme, type size and highlights behave the same."
+          }
+        },
+        "s02": {
+          "heading": "The Kindle catch",
+          "body": {
+            "p01": "Books bought in the Kindle store are locked with Amazon DRM, and those will not open here. DRM-free files will, such as books you bought without DRM or free books you downloaded."
+          }
+        },
+        "s03": {
+          "heading": "Read it, or hear it",
+          "body": {
+            "p01": "A MOBI can be narrated by one of 75 neural voices in 24 languages, made on your own device, with the text following the voice word by word."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Can I read MOBI files online for free?",
+          "a": "Yes, today. Sign in with Google and add a DRM-free MOBI. There is a free plan, and Member is $6 a month. A free account holds up to five books and has 20 hours of narration a month (about two novels)."
+        },
+        "f02": {
+          "q": "Will my Kindle or Amazon books open?",
+          "a": "No. Books bought in the Kindle store are locked with Amazon DRM, and this app opens only DRM-free files. If a store sells a DRM-free download of the same book, that file will work."
+        },
+        "f03": {
+          "q": "Does it open AZW files too?",
+          "a": "Yes. MOBI, AZW3 and AZW files open the same way, as long as they are DRM-free."
+        }
+      }
+    },
+    "azw3-online": {
+      "title": "Read AZW3 files online",
+      "description": "Open a DRM-free AZW3 or AZW ebook in your browser, with highlights, notes and your place on every device. Listen along with on-device narration.",
+      "h1": "Read AZW3 files in your browser",
+      "lede": "A DRM-free AZW3 or AZW opens here in the browser, with no conversion step, and reads like any other book.",
+      "support": {
+        "s01": "Read in the browser",
+        "s02": "Highlights and notes",
+        "s03": "Narration with read-along"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Read it without converting it",
+          "body": {
+            "p01": "Add the file and read it. The reader draws the book with its own formatting and lets you choose the theme, typeface and size, the same as for an EPUB."
+          }
+        },
+        "s02": {
+          "heading": "Only if it is DRM-free",
+          "body": {
+            "p01": "Books bought in the Kindle store are locked to Amazon, and an AZW3 from there will not open. A DRM-free AZW3, from a store that sells without DRM or a book you have the rights to, will."
+          }
+        },
+        "s03": {
+          "heading": "Narrated on your device",
+          "body": {
+            "p01": "An AZW3 can be narrated too. The voice is made in your own browser, so narration has no per-character voice cost on our side, and you can start listening before the whole book is done."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Can I open an AZW3 from my Kindle?",
+          "a": "Only if it is DRM-free. Books bought in the Kindle store are locked with Amazon DRM and will not open."
+        },
+        "f02": {
+          "q": "Do I need to convert AZW3 to EPUB first?",
+          "a": "No. AZW3 and AZW files open directly."
+        },
+        "f03": {
+          "q": "Is it free?",
+          "a": "There is a free plan, and Member is $6 a month. A free account holds up to five books and has 20 hours of narration a month (about two novels)."
+        }
+      }
+    },
+    "fb2-online": {
+      "title": "Read FB2 files online",
+      "description": "Open a DRM-free FB2 or FBZ ebook in your browser, with highlights, notes and your place on every device. Listen along with on-device narration.",
+      "h1": "Read FB2 files in your browser",
+      "lede": "Add a DRM-free FB2 or FBZ and it reads like any other book, with your place saved on every device you sign in on.",
+      "support": {
+        "s01": "Read in the browser",
+        "s02": "Highlights and notes",
+        "s03": "Narration with read-along"
+      },
+      "sections": {
+        "s01": {
+          "heading": "FB2 and FBZ, opened directly",
+          "body": {
+            "p01": "FB2 and its zipped form, FBZ, open without conversion. The book appears in the same reader as an EPUB, with your own theme, type size, highlights and notes."
+          }
+        },
+        "s02": {
+          "heading": "Your place on every device",
+          "body": {
+            "p01": "Your place is saved as you read, so you can start on a laptop and pick up on a phone."
+          }
+        },
+        "s03": {
+          "heading": "Listen along",
+          "body": {
+            "p01": "An FB2 can be narrated by one of 75 neural voices in 24 languages, made in your own browser. The app offers the voices that match the book’s language."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Can I read FB2 online for free?",
+          "a": "Yes, today. Sign in with Google and add a DRM-free FB2 or FBZ. There is a free plan, and Member is $6 a month. A free account holds up to five books and has 20 hours of narration a month (about two novels)."
+        },
+        "f02": {
+          "q": "Will it narrate a book in another language?",
+          "a": "Yes, in 24 languages: the app recognises the book’s language and offers the voices for it. In a language other than English, numbers and abbreviations are read as written. A book in a language with no voice can still be read."
+        },
+        "f03": {
+          "q": "Does it work on a phone?",
+          "a": "Reading works on any modern browser, phones included. Making narration needs a recent browser."
+        }
+      }
+    },
+    "pdf-online": {
+      "title": "Read PDF books online",
+      "description": "Read a PDF as a book in your browser, with reflowing text, a reading theme and your place saved.",
+      "h1": "Read PDFs as books in your browser",
+      "lede": "For PDFs that are mostly text. The reader pulls the text out and sets it as paragraphs, so it reflows to your screen instead of making you pinch and pan.",
+      "support": {
+        "s01": "Read in the browser",
+        "s02": "Narration with read-along"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Text first",
+          "body": {
+            "p01": "Text is collected from the PDF and grouped into paragraphs, then shown in the same reader as an ebook. That suits novels, essays and papers more than forms, slides or pages with complicated layouts."
+          }
+        },
+        "s02": {
+          "heading": "Scans are the limit",
+          "body": {
+            "p01": "A scanned PDF is a picture of a page with no text in it. When a PDF has too little text to read, the app says so plainly instead of making an empty book."
+          }
+        },
+        "s03": {
+          "heading": "Busy layouts are the limit",
+          "body": {
+            "p01": "Expect rough edges on busy layouts. An EPUB of the same book will usually read better if you have one, because it was written as text rather than laid out as pages."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Can I read a scanned PDF?",
+          "a": "No. A scanned PDF has no text to read. The app tells you when a PDF has too little text."
+        },
+        "f02": {
+          "q": "Can a PDF be narrated?",
+          "a": "Yes. It is narrated from the text pulled out of the PDF, so how well it reads depends on how cleanly that text comes out."
+        },
+        "f03": {
+          "q": "Is it free?",
+          "a": "There is a free plan, and Member is $6 a month. A free account holds up to five books and has 20 hours of narration a month (about two novels)."
+        }
+      }
+    },
+    "cbz-comics-online": {
+      "title": "Read CBZ and CBR comics online",
+      "description": "Open DRM-free CBZ and CBR comic archives in your browser and read them on any device. Comics are read, not narrated.",
+      "h1": "Read CBZ and CBR comics in your browser",
+      "lede": "Add a CBZ or CBR comic archive and read it in the browser, on whichever device you sign in on. Comics are shown as the images they are.",
+      "support": {
+        "s01": "Read in the browser",
+        "s02": "Narration"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Pages as images",
+          "body": {
+            "p01": "A CBZ or CBR is a bundle of page images, and the reader shows them as they are. Nothing is converted to text."
+          }
+        },
+        "s02": {
+          "heading": "One shelf for everything",
+          "body": {
+            "p01": "Comics sit in the same library as your ebooks, so you can keep them in one place and open them on a laptop, tablet or phone."
+          }
+        },
+        "s03": {
+          "heading": "No narration",
+          "body": {
+            "p01": "Narration needs text, and a comic is images, so comics are read and not narrated. For ebooks, narration is available in EPUB, MOBI, AZW3, FB2 and PDF."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Can I read CBR as well as CBZ?",
+          "a": "Yes. CBZ and CBR comics open as images."
+        },
+        "f02": {
+          "q": "Is it free?",
+          "a": "There is a free plan, and Member is $6 a month. A free account holds up to five books and has 20 hours of narration a month (about two novels)."
+        },
+        "f03": {
+          "q": "Do comics need to be DRM-free?",
+          "a": "Yes. Only DRM-free files open."
+        }
+      }
+    },
+    "epub-to-audiobook": {
+      "title": "Turn an EPUB into an audiobook",
+      "description": "Narrate any DRM-free ebook with one of 75 neural voices in 24 languages, made on your own device. Read along word by word, and export one M4B with chapter markers.",
+      "h1": "Turn an EPUB into an audiobook",
+      "lede": "Add a DRM-free ebook, pick a voice, and start. The narration is made in your own browser, not on our servers, and you can begin listening before the whole book is finished.",
+      "support": {
+        "s01": "Read in the browser",
+        "s02": "Narration with read-along",
+        "s03": "Export as one M4B"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Made on your device, not ours",
+          "body": {
+            "p01": "The voice runs in your browser, on your device’s processor, which is why narration has no per-character voice cost on our side (ten English voices use the graphics card instead). The first time, the browser downloads the voice you chose, usually about 63 MB; the ten graphics-card voices share one 400 MB download."
+          }
+        },
+        "s02": {
+          "heading": "Listen while it is made",
+          "body": {
+            "p01": "Narration starts from the first passage, so you can listen to everything made so far while the rest is still working. Once a few passages are done, the Audio Studio estimates the time left from that run’s own pace."
+          }
+        },
+        "s03": {
+          "heading": "Take the audio with you",
+          "body": {
+            "p01": "Export a finished book as one M4B with chapter markers. It plays in audiobook players and in VLC, including offline. Audio kept on our server plays on any device you sign in on."
+          }
+        },
+        "s04": {
+          "heading": "What you need",
+          "body": {
+            "p01": "Making narration needs a recent browser, Safari included. Listening to narration that is already made works in any modern browser. The 75 voices cover 24 languages, including English with US and UK accents; the ten graphics-card voices need a browser with WebGPU (Chrome, Edge or Safari 26 or later). The book must be DRM-free."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "How long does narration take to make?",
+          "a": "It depends on your device, the voice and the length of the book. Once a few passages are done, the Audio Studio estimates the time left, and you can listen to what is made while it works."
+        },
+        "f02": {
+          "q": "Why is narration free?",
+          "a": "The voice runs on your own device rather than on our servers, so narration has no per-character voice cost on our side. There is a free plan, and Member is $6 a month. A free account holds up to five books and has 20 hours of narration a month (about two novels)."
+        },
+        "f03": {
+          "q": "Can I listen on my phone or in the car?",
+          "a": "Yes. Audio stored on the server plays on any device you sign in on, and an exported M4B plays in audiobook players. On phones and in cars that show media info, the lock screen and dashboard show the book and chapter."
+        },
+        "f04": {
+          "q": "Will my Kindle or Amazon books open?",
+          "a": "No. Books bought in the Kindle store are locked with Amazon DRM, and this app opens only DRM-free files. If a store sells a DRM-free download of the same book, that file will work."
+        }
+      }
+    },
+    "read-aloud-ebooks": {
+      "title": "Read-aloud ebooks with word highlighting",
+      "description": "Hear any DRM-free ebook read aloud while each spoken word is underlined in the text. Change the speed without changing the pitch.",
+      "h1": "Ebooks that read aloud and follow along",
+      "lede": "Press play and the voice reads while the page keeps up. The sentence being spoken is lit, the word being spoken is underlined, and the book does not move.",
+      "support": {
+        "s01": "Read in the browser",
+        "s02": "Word-by-word read-along",
+        "s03": "Highlights and notes"
+      },
+      "sections": {
+        "s01": {
+          "heading": "The text and the voice stay together",
+          "body": {
+            "p01": "The highlight is painted over the book’s own formatting, so nothing reflows as it moves. Your place is saved either way, whether you read it or listened to it."
+          }
+        },
+        "s02": {
+          "heading": "Your pace",
+          "body": {
+            "p01": "Change the speed and the pitch stays the same. Pause whenever you like and resume where you left off."
+          }
+        },
+        "s03": {
+          "heading": "Any book you own",
+          "body": {
+            "p01": "Read-along works with DRM-free EPUB, MOBI, AZW3 and FB2 ebooks, and with PDFs. The Store has Project Gutenberg’s free books to try it on."
+          }
+        },
+        "s04": {
+          "heading": "Voices and limits",
+          "body": {
+            "p01": "There are 75 neural voices in 24 languages, and the app offers the ones that match the book’s language. Making narration needs a recent browser, Safari included. Listening to narration that is already made works in any modern browser."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Can I try it without an account?",
+          "a": "Yes. The sample book plays with read-along and needs no account and no upload."
+        },
+        "f02": {
+          "q": "Are the voices human?",
+          "a": "No. They are neural text-to-speech voices that run in your browser. There is no human narrator."
+        },
+        "f03": {
+          "q": "Is it free?",
+          "a": "There is a free plan, and Member is $6 a month. A free account holds up to five books and has 20 hours of narration a month (about two novels)."
+        }
+      }
+    }
+  }
+}

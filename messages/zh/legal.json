@@ -1,0 +1,87 @@
+{
+  "footer": {
+    "label": "法律信息",
+    "terms": "服务条款",
+    "privacy": "隐私",
+    "refunds": "退款",
+    "copyright": "版权",
+    "support": "支持"
+  },
+  "page": {
+    "eyebrow": "法律信息",
+    "updated": "最后更新：{date}",
+    "navLabel": "法律页面",
+    "binding": "本页正文为英文，英文版本具有约束力。"
+  },
+  "terms": {
+    "title": "服务条款",
+    "navLabel": "服务条款",
+    "meta": {
+      "title": "服务条款"
+    },
+    "headings": {
+      "whatServiceDoes": "本服务的功能",
+      "yourAccount": "你的账户",
+      "whatYouMay": "你可以上传的内容 — 请务必阅读",
+      "whatYouMay2": "你不可以做的事",
+      "limits": "限额",
+      "billing": "账单",
+      "yourContentStays": "你的内容归你所有",
+      "whereYourAudio": "你的音频存放在哪里",
+      "voiceCredits": "声音致谢",
+      "availability": "可用性",
+      "endingIt": "终止服务",
+      "disclaimersLiability": "免责声明与责任",
+      "governingLaw": "适用法律",
+      "changes": "变更",
+      "contact": "联系方式"
+    }
+  },
+  "privacy": {
+    "title": "隐私",
+    "navLabel": "隐私政策",
+    "meta": {
+      "title": "隐私"
+    },
+    "headings": {
+      "whoResponsible": "由谁负责",
+      "whatStoredOur": "服务器上存储的内容",
+      "whereYourNarration": "你的朗读音频存放在哪里",
+      "whatWeDo": "我们不做的事",
+      "cookies": "Cookie",
+      "whoElseCan": "还有谁能看到这些内容",
+      "howLongIt": "保存期限",
+      "yourRightsOver": "你对个人数据的权利",
+      "security": "安全",
+      "children": "儿童",
+      "changes": "变更"
+    }
+  },
+  "refunds": {
+    "title": "退款政策",
+    "navLabel": "退款政策",
+    "meta": {
+      "title": "退款"
+    },
+    "headings": {
+      "refundsRequest": "申请退款",
+      "whatHappensYour": "你的账户会发生什么",
+      "billingQuestions": "账单问题"
+    }
+  },
+  "dmca": {
+    "title": "版权",
+    "navLabel": "版权与 DMCA",
+    "meta": {
+      "title": "版权"
+    },
+    "headings": {
+      "designatedAgent": "指定代理人",
+      "whatNoticeMust": "通知必须包含的内容",
+      "whatWeDo": "我们的处理方式",
+      "counterNotification": "反通知",
+      "repeatInfringers": "重复侵权者",
+      "trademarkOtherComplaints": "商标及其他投诉"
+    }
+  }
+}

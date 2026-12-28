@@ -1,0 +1,1 @@
+ALTER TABLE "audio_renditions" ADD COLUMN "word_timings" jsonb;

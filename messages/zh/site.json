@@ -1,0 +1,73 @@
+{
+  "try": {
+    "meta": {
+      "title": "试听：边听边读，无需账户",
+      "description": "在示例书籍中按下播放，在你的浏览器中体验神经网络朗读如何逐词跟随文字。无需账户，也无需上传。"
+    },
+    "eyebrow": "可以播放的示例",
+    "title": "亲自听听看",
+    "lead": "按下播放。朗读会跟随文字，文字也会跟随朗读。这就是你自己的书在这里的样子。",
+    "add": "添加你自己的书",
+    "pricing": "查看定价",
+    "noSample": {
+      "title": "尚未安装示例",
+      "text": "本服务器上还没有示例书籍。请<link>登录</link>，并改为添加你自己的 EPUB。"
+    }
+  },
+  "shell": {
+    "links": {
+      "try": "试听",
+      "formats": "格式",
+      "pricing": "定价",
+      "changelog": "更新日志"
+    },
+    "home": "{brand}，首页",
+    "site": "网站",
+    "library": "打开你的书库",
+    "signIn": "登录",
+    "start": "免费开始",
+    "theme": "主题"
+  },
+  "menu": {
+    "open": "打开菜单",
+    "close": "关闭菜单",
+    "label": "菜单"
+  },
+  "theme": {
+    "toPaper": "切换到纸张主题",
+    "toInk": "切换到墨色主题",
+    "paper": "纸张",
+    "ink": "墨色"
+  },
+  "footer": {
+    "tag": "读它，听它，留住它。",
+    "site": "网站",
+    "version": "版本 {version}",
+    "groups": {
+      "compare": "对比",
+      "guides": "指南",
+      "product": "产品",
+      "read": "在线阅读",
+      "listen": "收听",
+      "resources": "资源",
+      "legal": "法律信息",
+      "follow": "关注"
+    },
+    "links": {
+      "home": "在线电子书阅读器",
+      "try": "试听边读示例",
+      "compare": "Elsewhere 与其他产品的对比",
+      "pricing": "定价",
+      "signin": "使用 Google 登录",
+      "store": "免费的公共领域经典",
+      "faq": "常见问题",
+      "changelog": "更新日志",
+      "llms": "面向 AI 助手",
+      "sitemap": "网站地图",
+      "terms": "服务条款",
+      "privacy": "隐私政策",
+      "refunds": "退款政策",
+      "dmca": "版权与 DMCA"
+    }
+  }
+}

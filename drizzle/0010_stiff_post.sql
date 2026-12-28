@@ -1,0 +1,1 @@
+ALTER TABLE "chapters" ADD COLUMN "matter" text DEFAULT 'body' NOT NULL;

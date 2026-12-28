@@ -1,0 +1,87 @@
+{
+  "footer": {
+    "label": "Mentions légales",
+    "terms": "Conditions",
+    "privacy": "Confidentialité",
+    "refunds": "Remboursements",
+    "copyright": "Droits d’auteur",
+    "support": "Assistance"
+  },
+  "page": {
+    "eyebrow": "Mentions légales",
+    "updated": "Dernière mise à jour : {date}",
+    "navLabel": "Pages juridiques",
+    "binding": "Le texte de cette page est en anglais, et c’est la version anglaise qui fait foi."
+  },
+  "terms": {
+    "title": "Conditions d’utilisation",
+    "navLabel": "Conditions d’utilisation",
+    "meta": {
+      "title": "Conditions"
+    },
+    "headings": {
+      "whatServiceDoes": "Ce que fait le service",
+      "yourAccount": "Votre compte",
+      "whatYouMay": "Ce que vous pouvez téléverser — à lire attentivement",
+      "whatYouMay2": "Ce qui vous est interdit",
+      "limits": "Limites",
+      "billing": "Facturation",
+      "yourContentStays": "Votre contenu vous appartient",
+      "whereYourAudio": "Où vit votre audio",
+      "voiceCredits": "Crédits des voix",
+      "availability": "Disponibilité",
+      "endingIt": "Mettre fin au service",
+      "disclaimersLiability": "Clauses de non-responsabilité et responsabilité",
+      "governingLaw": "Droit applicable",
+      "changes": "Modifications",
+      "contact": "Contact"
+    }
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "navLabel": "Politique de confidentialité",
+    "meta": {
+      "title": "Confidentialité"
+    },
+    "headings": {
+      "whoResponsible": "Qui est responsable",
+      "whatStoredOur": "Ce qui est stocké sur notre serveur",
+      "whereYourNarration": "Où vit l’audio de votre lecture à voix haute",
+      "whatWeDo": "Ce que nous ne faisons pas",
+      "cookies": "Cookies",
+      "whoElseCan": "Qui d’autre peut le voir",
+      "howLongIt": "Durée de conservation",
+      "yourRightsOver": "Vos droits sur vos données",
+      "security": "Sécurité",
+      "children": "Enfants",
+      "changes": "Modifications"
+    }
+  },
+  "refunds": {
+    "title": "Politique de remboursement",
+    "navLabel": "Politique de remboursement",
+    "meta": {
+      "title": "Remboursements"
+    },
+    "headings": {
+      "refundsRequest": "Remboursements sur demande",
+      "whatHappensYour": "Ce qui arrive à votre compte",
+      "billingQuestions": "Questions de facturation"
+    }
+  },
+  "dmca": {
+    "title": "Droits d’auteur",
+    "navLabel": "Droits d’auteur et DMCA",
+    "meta": {
+      "title": "Droits d’auteur"
+    },
+    "headings": {
+      "designatedAgent": "Agent désigné",
+      "whatNoticeMust": "Ce que doit contenir une notification",
+      "whatWeDo": "Ce que nous faisons",
+      "counterNotification": "Contre-notification",
+      "repeatInfringers": "Contrefacteurs récidivistes",
+      "trademarkOtherComplaints": "Marques et autres réclamations"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "paymentFailed": {
+    "message": "你最近一次付款未能成功，因此你的账户目前使用免费方案的限额。请更新银行卡，付款成功后会员资格会恢复。Paddle 重试期间，不会删除任何内容。",
+    "updateCard": "更新银行卡"
+  },
+  "welcome": {
+    "signedOut": "<link>重新登录</link>以查看你的会员资格。",
+    "member": "欢迎！你的书架现在没有上限了。你的方案、银行卡和发票都在<link>会员与账单</link>中。",
+    "slow": "你的会员资格仍在确认中。本页面会自动更新。",
+    "waiting": "谢谢。我们正在与 Paddle 确认你的会员资格，本页面会自动更新。"
+  },
+  "limit": {
+    "allowanceHours": "{hours, plural, other {# 小时}}",
+    "allowanceMinutes": "{minutes, plural, other {# 分钟}}",
+    "stopped": {
+      "books": "{count, plural, other {免费方案下，你的书架可容纳 # 本书。}}",
+      "booksFull": "你的书架已满。",
+      "hours": "你本月的 {allowance} 朗读额度已用完。",
+      "hoursUsed": "你本月的朗读时长已用完。",
+      "cloud": "你的 {quota} 云端音频空间已满。",
+      "cloudFull": "你的云端音频空间已满。"
+    },
+    "forward": {
+      "books": "删除一本已读完的书，即可再添加一本。",
+      "hours": "你的时长将于 {date} 重置。目前已生成的内容都已保存。",
+      "hoursFirst": "你的时长将于每月 1 日重置。目前已生成的内容都已保存。",
+      "cloud": "请在<link>账户</link>中释放空间，或将本书的音频保留在此设备上。"
+    },
+    "title": "你已达到限额",
+    "offer": {
+      "cloud": "会员可获得 20 GB。每月 $6，或每年 $60。",
+      "unlimited": "会员没有限额。每月 $6，或每年 $60。",
+      "become": "成为会员",
+      "notNow": "暂不"
+    }
+  }
+}

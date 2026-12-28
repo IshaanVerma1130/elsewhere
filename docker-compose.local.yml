@@ -1,0 +1,24 @@
+# For trying the Gutendex service on a development machine:
+#
+#   docker compose -f docker-compose.yml -f docker-compose.local.yml \
+#     up -d --build gutendex-db gutendex gutendex-catalog
+#
+# Never use this file on the VPS: it publishes a port the production
+# service deliberately does not have. It frees port 5432 (a host Postgres
+# usually owns it, with the app's dev and test databases) and lets you
+# reach Gutendex from the host, on loopback only, for curl and for the
+# app's GUTENDEX_URL=http://localhost:8081.
+services:
+  postgres:
+    ports: !reset []
+  # Only so compose can load the file without a .env: this override is for
+  # starting postgres and gutendex, not the app (run the app with npm).
+  app:
+    env_file: !reset []
+  gutendex:
+    ports:
+      - "127.0.0.1:${GUTENDEX_LOCAL_PORT:-8081}:8000"
+  # The Store's index, for GUTENDEX_DATABASE_URL=postgres://gutendex:gutendex@localhost:5433/gutendex.
+  gutendex-db:
+    ports:
+      - "127.0.0.1:${GUTENDEX_DB_LOCAL_PORT:-5433}:5432"

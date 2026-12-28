@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>TTS benchmark</title>
+<style>
+  body { font: 14px/1.4 system-ui; margin: 24px; max-width: 980px }
+  table { border-collapse: collapse; margin-top: 12px } td, th { border: 1px solid #ccc; padding: 4px 8px; text-align: right }
+  td:first-child, th:first-child { text-align: left } pre { background: #f4f4f4; padding: 8px; white-space: pre-wrap }
+</style>
+<h1>TTS benchmark (in browser)</h1>
+<p>Piper through the app's own worker; Supertonic 3 on onnxruntime-web, WASM (CPU) and WebGPU. Add <code>?auto=1</code> to run on load and download the results.</p>
+<button id="run">Run</button>
+<pre id="env"></pre>
+<table id="tbl"><thead><tr><th>engine</th><th>text</th><th>load s</th><th>cold s</th><th>warm s (median)</th><th>audio s</th><th>RTF</th></tr></thead><tbody></tbody></table>
+<pre id="log"></pre>
+<script type="module" src="./main.js"></script>

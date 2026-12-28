@@ -1,0 +1,68 @@
+{
+  "band": {
+    "aria": "Almacenamiento en la nube: {stored} guardados, {reserved} reservados, {free} libres de {quota}",
+    "legend": "Guardado {stored} · Reservado {reserved} · Libre {free}",
+    "of": "de {quota}",
+    "needs": "Necesita {needed} · {free} libres. Libera {short} para moverlo. <link>Ver qué ocupa espacio</link>"
+  },
+  "home": {
+    "legend": "Dónde vive el audio de este libro",
+    "cloud": "Nube",
+    "device": "Este dispositivo"
+  },
+  "roll": {
+    "passage": "Pasaje {number}"
+  },
+  "transfer": {
+    "block": {
+      "noReservation": "Ahora mismo no hay nada reservado para subir.",
+      "noHome": "Este libro no tiene dónde guardar audio nuevo en este momento.",
+      "wrongDevice": "Este dispositivo no es el que tiene la reserva.",
+      "reservationExceeded": "Este libro ha superado el espacio reservado para él.",
+      "incomplete": "Algunos pasajes no llegaron al servidor y ya no están en este navegador para reenviarlos.",
+      "generic": "Este traslado se ha detenido. Inténtalo de nuevo en un momento."
+    },
+    "doneUp": "En la nube. Se reproduce en cualquier dispositivo en el que inicies sesión.",
+    "doneDown": "En este dispositivo. Se reproduce solo aquí.",
+    "resuming": "{count, plural, one {Reanudando · queda # pasaje} other {Reanudando · quedan # pasajes}}",
+    "headingDown": "Moviendo a este dispositivo",
+    "headingCloud": "Moviendo a la nube",
+    "headingUp": "Subiendo",
+    "bytesOf": "{done} de {total}",
+    "progressBytes": "{heading} · {done} de {total}",
+    "progressBytesEta": "{heading} · {done} de {total} · faltan unos {minutes} min",
+    "progressPassages": "{heading} · {count, plural, one {# pasaje enviado} other {# pasajes enviados}}",
+    "waiting": "Esperando una conexión",
+    "freeUp": "Liberar espacio",
+    "keepingHere": "Conservándolo aquí…",
+    "keepOnDevice": "Conservarlo en este dispositivo",
+    "cancelUp": "Cancelar · el libro se queda en este dispositivo",
+    "cancelDown": "Cancelar · el libro se queda en la nube",
+    "dismiss": "Descartar"
+  },
+  "backup": {
+    "waitStop": "Primero detén la creación de audio.",
+    "waitTransfer": "Espera a que termine el traslado actual.",
+    "noAudio": "Este navegador todavía no tiene audio de este libro.",
+    "makeFailed": "No se pudo crear la copia de seguridad.",
+    "claimBusy": "El audio se restauró en este navegador, pero el libro se está moviendo o creando en otro lugar, así que este navegador no pudo convertirse en su hogar. Reclámalo cuando termine.",
+    "claimFailed": "El audio se restauró en este navegador, pero no se pudo establecer como el lugar de este libro. Reclámalo de nuevo.",
+    "cannotStore": "Este navegador no puede guardar audio.",
+    "notBackup": "Este archivo no es una copia de seguridad de audio.",
+    "checkFailed": "No se pudo revisar este libro antes de restaurarlo. No se escribió nada.",
+    "wrongBook": "Esta copia de seguridad es de “{title}”, no de este libro.",
+    "noMatch": "Nada de esta copia de seguridad coincide con los pasajes de este libro.",
+    "heldFailed": "No se pudo revisar lo que ya tiene este navegador. No se escribió nada.",
+    "stoppedPartway": "La restauración se detuvo a medias. Lo que ya se escribió se conserva; inténtalo de nuevo para terminarla.",
+    "collecting": "Reuniendo · {done} de {total}",
+    "save": "Guardar una copia de seguridad",
+    "restore": "Restaurar desde una copia de seguridad",
+    "note": "Solo este libro, solo esta cuenta. No devuelve un libro que hayas eliminado.",
+    "confirmNamed": "Este navegador pasa a ser el lugar del libro; {device} deja de usarse para él.",
+    "confirmUnnamed": "Este navegador pasa a ser el lugar del libro; el otro navegador deja de usarse para él.",
+    "chooseFile": "Elige un archivo de copia de seguridad…",
+    "neverMind": "Cancelar",
+    "restoring": "Restaurando · {done} de {total}",
+    "claimHome": "Reclamar este navegador como lugar del libro"
+  }
+}

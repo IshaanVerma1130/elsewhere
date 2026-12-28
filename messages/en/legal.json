@@ -1,0 +1,87 @@
+{
+  "footer": {
+    "label": "Legal",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "refunds": "Refunds",
+    "copyright": "Copyright",
+    "support": "Support"
+  },
+  "page": {
+    "eyebrow": "Legal",
+    "updated": "Last updated {date}",
+    "navLabel": "Legal pages",
+    "binding": "The text of this page is in English, and the English text is the binding version."
+  },
+  "terms": {
+    "title": "Terms of service",
+    "navLabel": "Terms of service",
+    "meta": {
+      "title": "Terms"
+    },
+    "headings": {
+      "whatServiceDoes": "What the service does",
+      "yourAccount": "Your account",
+      "whatYouMay": "What you may upload — read this one",
+      "whatYouMay2": "What you may not do",
+      "limits": "Limits",
+      "billing": "Billing",
+      "yourContentStays": "Your content stays yours",
+      "whereYourAudio": "Where your audio lives",
+      "voiceCredits": "Voice credits",
+      "availability": "Availability",
+      "endingIt": "Ending it",
+      "disclaimersLiability": "Disclaimers and liability",
+      "governingLaw": "Governing law",
+      "changes": "Changes",
+      "contact": "Contact"
+    }
+  },
+  "privacy": {
+    "title": "Privacy",
+    "navLabel": "Privacy policy",
+    "meta": {
+      "title": "Privacy"
+    },
+    "headings": {
+      "whoResponsible": "Who is responsible",
+      "whatStoredOur": "What is stored on our server",
+      "whereYourNarration": "Where your narration audio lives",
+      "whatWeDo": "What we do not do",
+      "cookies": "Cookies",
+      "whoElseCan": "Who else can see it",
+      "howLongIt": "How long it is kept",
+      "yourRightsOver": "Your rights over your data",
+      "security": "Security",
+      "children": "Children",
+      "changes": "Changes"
+    }
+  },
+  "refunds": {
+    "title": "Refund policy",
+    "navLabel": "Refund policy",
+    "meta": {
+      "title": "Refunds"
+    },
+    "headings": {
+      "refundsRequest": "Refunds on request",
+      "whatHappensYour": "What happens to your account",
+      "billingQuestions": "Billing questions"
+    }
+  },
+  "dmca": {
+    "title": "Copyright",
+    "navLabel": "Copyright and DMCA",
+    "meta": {
+      "title": "Copyright"
+    },
+    "headings": {
+      "designatedAgent": "Designated agent",
+      "whatNoticeMust": "What a notice must contain",
+      "whatWeDo": "What we do",
+      "counterNotification": "Counter-notification",
+      "repeatInfringers": "Repeat infringers",
+      "trademarkOtherComplaints": "Trademark and other complaints"
+    }
+  }
+}

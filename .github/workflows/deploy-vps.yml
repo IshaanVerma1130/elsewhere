@@ -1,0 +1,126 @@
+name: Deploy to production
+
+# The run list shows who shipped what, and why, without opening the run.
+run-name: Deploy ${{ inputs.ref }} to production${{ inputs.notes && format(' - {0}', inputs.notes) || '' }}
+
+on:
+  # Manual only. Merging to main used to deploy at once, which swapped the
+  # container under whoever was listening at that moment. Now a merge only
+  # lands the code (the Pi runs it), and production runs a release: a
+  # vX.Y.Z tag, nothing else. Actions -> "Deploy to production" -> Run
+  # workflow, or
+  #   gh workflow run deploy-vps.yml -f ref=v5.1.0 -f notes="…"
+  # The same button is the way back: pick any earlier release tag. A
+  # migration is not undone; the dump deploy.sh took is. RELEASES.md says
+  # when a tag may be cut.
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Release tag to deploy, e.g. v5.1.0 (a tag on main or on a release/* branch)
+        required: true
+      notes:
+        description: What this deploy ships (shown in the run list)
+        required: false
+
+# One deploy at a time. A second dispatch waits for the running one rather
+# than racing it on the same checkout and containers.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  # Before anything is built: the box refuses a commit that is not on main
+  # too, but only after the ssh round trip and with a message buried in its
+  # log. Saying so here names the problem in the run summary.
+  check:
+    # Off until PROD_URL (Settings -> Secrets and variables -> Actions ->
+    # Variables) names the live site, e.g. https://your-domain.com. That
+    # variable is also what the smoke test hits.
+    if: vars.PROD_URL != ''
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.sha.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+          # Full history, so the main-ancestry check can see main.
+          fetch-depth: 0
+      - id: sha
+        env:
+          REF: ${{ inputs.ref }}
+        run: |
+          # Production runs releases. A branch name or a bare sha would ship
+          # whatever main held at that moment, which is how unsoaked work
+          # reached production before.
+          if ! printf '%s' "$REF" | grep -Eq '^v[0-9]+\.[0-9]+\.[0-9]+$' \
+            || ! git show-ref --verify --quiet "refs/tags/$REF"; then
+            echo "::error::'$REF' is not a release tag (vX.Y.Z); production deploys releases only. See RELEASES.md, 'Cutting a release'."
+            exit 1
+          fi
+          sha=$(git rev-parse HEAD)
+          # main, or a release/* branch: the way to ship one fix on top of
+          # what production runs while main holds work that is not ready.
+          ok=
+          for r in origin/main $(git for-each-ref --format='%(refname:short)' refs/remotes/origin/release/); do
+            if git merge-base --is-ancestor "$sha" "$r"; then ok=1; fi
+          done
+          if [ -z "$ok" ]; then
+            echo "::error::$sha is not on main or a release/* branch; production deploys only those"
+            exit 1
+          fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "deploying $(git log --oneline -1)" >> "$GITHUB_STEP_SUMMARY"
+
+  # Built here, never on the box: a `next build` beside the running app
+  # made readers wait up to 28s (image.yml).
+  image:
+    needs: check
+    uses: ./.github/workflows/image.yml
+    permissions:
+      contents: read
+      packages: write
+    with:
+      ref: ${{ needs.check.outputs.sha }}
+      arch: amd64
+      runs-on: '"ubuntu-latest"'
+      sentry-dsn: ${{ vars.NEXT_PUBLIC_SENTRY_DSN }}
+
+  deploy:
+    needs: [check, image]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: read
+    steps:
+      # The deploy key can only run /usr/local/bin/audiobook-deploy, which
+      # takes a commit sha and refuses anything not on main. The host key is
+      # pinned from a secret rather than trusted on first use.
+      - name: Deploy over ssh
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          VPS_HOST_KEY: ${{ secrets.VPS_HOST_KEY }}
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s %s\n' "$VPS_HOST" "$VPS_HOST_KEY" > ~/.ssh/known_hosts
+          # This run's token on stdin lets the box pull the image once;
+          # it expires with the run, so the box keeps no registry login.
+          printf '%s' "$GHCR_TOKEN" | ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes \
+            -o ServerAliveInterval=30 "deploy@$VPS_HOST" "${{ needs.check.outputs.sha }}"
+
+      # Through Cloudflare, from outside: proves DNS, TLS, Caddy and the app
+      # all answer, which the box's own loopback health check cannot.
+      - name: Smoke test
+        env:
+          PROD_URL: ${{ vars.PROD_URL }}
+        run: |
+          curl -fsS --retry 6 --retry-delay 10 --retry-all-errors \
+            "$PROD_URL/api/health"

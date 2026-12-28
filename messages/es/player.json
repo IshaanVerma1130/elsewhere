@@ -1,0 +1,89 @@
+{
+  "speed": {
+    "label": "Velocidad de reproducción",
+    "custom": "Personalizada",
+    "customValue": "Personalizada ({speed})",
+    "slower": "Más lenta",
+    "faster": "Más rápida",
+    "done": "Listo"
+  },
+  "scrubber": {
+    "seek": "Buscar",
+    "valueText": "{at} de {length} en este capítulo"
+  },
+  "audition": {
+    "preview": "Vista previa",
+    "stop": "Detener",
+    "previewVoice": "Vista previa de {voiceName}",
+    "stopSample": "Detener la muestra",
+    "hearSample": "Escuchar una muestra de {voiceName}"
+  },
+  "voice": {
+    "label": "Voz",
+    "groups": {
+      "gpuVoices": "Voces de GPU · Supertonic",
+      "premium": "Premium · solo para escuchar",
+      "retired": "Retiradas · solo escuchar",
+      "severalSpeakers": "{accent} · varias voces",
+      "voices": "Voces"
+    },
+    "compute": {
+      "cpu": "Se genera en tu procesador",
+      "gpu": "Se genera en tu tarjeta gráfica"
+    }
+  },
+  "finish": {
+    "title": "Terminado",
+    "narrationLength": "Duración de la lectura en voz alta",
+    "voice": "Voz",
+    "marks": "Marcas",
+    "finished": "Terminado",
+    "backToLibrary": "Volver a la biblioteca",
+    "exportM4b": "Exportar M4B",
+    "downloadNotes": "Descargar notas"
+  },
+  "sleep": {
+    "minutesShort": "{minutes}m",
+    "endOfChapter": "Final del capítulo",
+    "on": "Temporizador de apagado activado",
+    "set": "Poner un temporizador de apagado",
+    "stopsAtChapter": "Se detiene al final de este capítulo",
+    "stopsIn": "Se detiene en {time}",
+    "idle": "Apagado",
+    "menu": "Temporizador de apagado",
+    "heading": "Dejar de reproducir",
+    "inMinutes": "{minutes, plural, one {Dentro de # minuto} other {Dentro de # minutos}}",
+    "turnOff": "Desactivar"
+  },
+  "nowPlaying": "Reproduciendo ahora",
+  "bar": {
+    "making": "Creando audio · {percent}%",
+    "minutesLeft": "quedan {minutes} min",
+    "blocked": "Otra pestaña de esta aplicación necesita terminar de actualizarse. Ciérrala y luego recarga.",
+    "unavailable": "Este navegador no puede guardar audio. Prueba en una ventana normal o permite que este sitio guarde datos.",
+    "checking": "Comprobando si hay audio en este navegador",
+    "listenToBook": "Escuchar este libro",
+    "noAudio": "Todavía no hay audio para esta voz.",
+    "listenWithSound": "Escuchar con sonido",
+    "listen": "Escuchar",
+    "pause": "Pausar",
+    "play": "Reproducir",
+    "pauseTip": "Pausar · Space",
+    "playTip": "Reproducir · Space",
+    "player": "Reproductor",
+    "closeControls": "Cerrar los controles del reproductor",
+    "chapterOf": "Capítulo {number} de {total}",
+    "previousChapter": "Capítulo anterior",
+    "previousChapterTip": "Capítulo anterior · [",
+    "previousSentence": "Frase anterior",
+    "previousSentenceTip": "Frase anterior · ←",
+    "nextSentence": "Frase siguiente",
+    "nextSentenceUnmade": "Frase siguiente (todavía no creada)",
+    "nextSentenceTip": "Frase siguiente · →",
+    "notMadeYet": "Todavía no creado",
+    "nextChapter": "Capítulo siguiente",
+    "nextChapterTip": "Capítulo siguiente · ]",
+    "audioSettings": "Ajustes de audio",
+    "showControls": "Mostrar los controles del reproductor"
+  }
+}

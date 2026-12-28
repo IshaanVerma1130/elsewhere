@@ -1,0 +1,13 @@
+{
+  "upgrade": {
+    "done": "Formatting upgraded. The book now reads as it was set, and your audio and notes are where they were.",
+    "intro": "This book was added before {brand} kept a book’s own typesetting. Choose its file again to bring that in; nothing changes unless the file’s text is the same as this book’s.",
+    "reading": "Reading the file · <n>{percent}%</n>",
+    "button": "Upgrade formatting"
+  },
+  "page": {
+    "opening": "Opening the book…",
+    "unnarratable": "Comics are read, not narrated: there are no words in its pages to turn into audio.",
+    "pdfNote": "PDF narration is new. Its text is read off the page, so a heading or a running header can end up spoken with the prose."
+  }
+}

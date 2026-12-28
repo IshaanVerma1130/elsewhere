@@ -1,0 +1,1 @@
+ALTER TABLE "user_settings" ADD COLUMN "reader_default_view" text;

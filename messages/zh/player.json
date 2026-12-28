@@ -1,0 +1,89 @@
+{
+  "speed": {
+    "label": "播放速度",
+    "custom": "自定义",
+    "customValue": "自定义（{speed}）",
+    "slower": "减速",
+    "faster": "加速",
+    "done": "完成"
+  },
+  "scrubber": {
+    "seek": "定位",
+    "valueText": "本章中的 {at}，共 {length}"
+  },
+  "audition": {
+    "preview": "试听",
+    "stop": "停止",
+    "previewVoice": "试听 {voiceName}",
+    "stopSample": "停止示例",
+    "hearSample": "试听 {voiceName} 的示例"
+  },
+  "voice": {
+    "label": "声音",
+    "groups": {
+      "gpuVoices": "GPU 声音 · Supertonic",
+      "premium": "高级 · 仅可收听",
+      "retired": "已停用 · 仅可收听",
+      "severalSpeakers": "{accent} · 多位朗读者",
+      "voices": "声音"
+    },
+    "compute": {
+      "cpu": "在你的处理器上生成",
+      "gpu": "在你的显卡上生成"
+    }
+  },
+  "finish": {
+    "title": "已完成",
+    "narrationLength": "朗读时长",
+    "voice": "声音",
+    "marks": "标记",
+    "finished": "已完成",
+    "backToLibrary": "返回书库",
+    "exportM4b": "导出 M4B",
+    "downloadNotes": "下载笔记"
+  },
+  "sleep": {
+    "minutesShort": "{minutes} 分钟",
+    "endOfChapter": "本章结束时",
+    "on": "睡眠定时器已开启",
+    "set": "设置睡眠定时器",
+    "stopsAtChapter": "在本章结束时停止",
+    "stopsIn": "将在 {time} 后停止",
+    "idle": "睡眠",
+    "menu": "睡眠定时器",
+    "heading": "停止播放",
+    "inMinutes": "{minutes, plural, other {# 分钟后}}",
+    "turnOff": "关闭"
+  },
+  "nowPlaying": "正在播放",
+  "bar": {
+    "making": "正在生成音频 · {percent}%",
+    "minutesLeft": "剩余 {minutes} 分钟",
+    "blocked": "本应用的另一个标签页需要先完成更新。请关闭它，然后重新加载。",
+    "unavailable": "此浏览器无法存储音频。请尝试普通窗口，或允许本站点存储数据。",
+    "checking": "正在检查此浏览器中的音频",
+    "listenToBook": "收听本书",
+    "noAudio": "此声音还没有音频。",
+    "listenWithSound": "开启声音收听",
+    "listen": "收听",
+    "pause": "暂停",
+    "play": "播放",
+    "pauseTip": "暂停 · Space",
+    "playTip": "播放 · Space",
+    "player": "播放器",
+    "closeControls": "关闭播放器控制栏",
+    "chapterOf": "第 {number} 章，共 {total} 章",
+    "previousChapter": "上一章",
+    "previousChapterTip": "上一章 · [",
+    "previousSentence": "上一句",
+    "previousSentenceTip": "上一句 · ←",
+    "nextSentence": "下一句",
+    "nextSentenceUnmade": "下一句（尚未生成）",
+    "nextSentenceTip": "下一句 · →",
+    "notMadeYet": "尚未生成",
+    "nextChapter": "下一章",
+    "nextChapterTip": "下一章 · ]",
+    "audioSettings": "音频设置",
+    "showControls": "显示播放器控制栏"
+  }
+}

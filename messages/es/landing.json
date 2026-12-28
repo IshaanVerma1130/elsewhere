@@ -1,0 +1,1090 @@
+{
+  "v5": {
+    "accents": {
+      "US": "EE. UU.",
+      "UK": "Reino Unido",
+      "femaleHigh": "mujer · agudo",
+      "femaleLow": "mujer · grave",
+      "maleMid": "hombre · medio"
+    },
+    "book": {
+      "labels": {
+        "lit": "Un libro abierto, con la frase que se lee iluminada y su palabra actual subrayada",
+        "maths": "Un libro de texto abierto con la fórmula cuadrática completa",
+        "code": "Un libro abierto con una función de Python y una tabla pequeña, tal como se imprimen",
+        "notes": "Un libro abierto con una frase subrayada y una nota escrita al lado"
+      },
+      "pause": "Pausa la muestra de lectura en voz alta",
+      "play": "Reproduce la muestra de lectura en voz alta"
+    },
+    "voices": {
+      "group": "Muestras de voces",
+      "play": "Reproduce una muestra de {name}, con acento {accent}",
+      "stop": "Detén la muestra de {name}, con acento {accent}"
+    },
+    "member": {
+      "billingPeriod": "Periodo de facturación",
+      "monthly": "Mensual",
+      "yearly": "Anual",
+      "title": "Miembro",
+      "priceMonthly": "{price}<small> al mes</small>",
+      "priceYearly": "{price}<small> al año</small>",
+      "subMonthly": "O {price} al año: dos meses gratis",
+      "subYearly": "Dos meses gratis, frente a {price} al mes",
+      "payMonthly": "Pago mensual",
+      "payYearly": "Pago anual",
+      "comingSoon": "Próximamente"
+    },
+    "pricing": {
+      "title": "Gratis hasta que tu estante se quede pequeño.",
+      "lead": "El plan gratuito admite cinco libros y veinte horas de lectura en voz alta al mes. Miembro amplía ambos límites.",
+      "fine": "Consulta la <link>política de reembolso</link>. Precios en dólares estadounidenses. Los valores pueden variar según la ubicación.",
+      "free": {
+        "title": "Gratis",
+        "price": "$0",
+        "sub": "Para probarlo con un libro que te encante",
+        "start": "Empieza gratis",
+        "f1": "5 libros en tu estante",
+        "f2": "20 horas de lectura en voz alta al mes",
+        "f3": "1 GB de audio en la nube",
+        "f4": "Todas las voces y formatos, y exportación a M4B"
+      },
+      "member": {
+        "f1": "Libros ilimitados",
+        "f2": "Lectura en voz alta ilimitada",
+        "f3": "20 GB de audio en la nube",
+        "f4": "Las mismas voces, formatos y exportación"
+      }
+    },
+    "shelves": {
+      "title": "Libros gratis, por tema.",
+      "lead": "Las listas de lectura de Project Gutenberg, de animales y crimen a guerras y ciencia. Abre una y añade un libro a tu biblioteca.",
+      "all": "Ver todas las listas de lectura"
+    },
+    "faq": {
+      "title": "Preguntas y respuestas.",
+      "lead": "Formatos, lectura en voz alta en el navegador, reproducción sin conexión y privacidad."
+    },
+    "closing": {
+      "line": "Añade un EPUB, o empieza con un clásico gratuito, y pulsa reproducir.",
+      "title": "Abre un libro que ya tengas.",
+      "start": "Empieza a leer gratis",
+      "sample": "O escucha antes una muestra, sin iniciar sesión",
+      "chips": {
+        "free": "Plan gratuito",
+        "noCard": "No hace falta tarjeta",
+        "onDevice": "Leído en voz alta en tu propio dispositivo"
+      }
+    },
+    "header": {
+      "links": {
+        "why": "Por qué",
+        "features": "Funciones",
+        "how": "Cómo funciona",
+        "store": "Tienda",
+        "pricing": "Precios",
+        "faq": "Preguntas",
+        "changelog": "Novedades"
+      },
+      "nav": "Página de inicio",
+      "toPaper": "Cambiar al fondo Papel",
+      "toInk": "Cambiar al fondo Tinta",
+      "paper": "Papel",
+      "ink": "Tinta",
+      "signIn": "Iniciar sesión",
+      "start": "Empieza gratis",
+      "theme": "Tema"
+    },
+    "chapters": {
+      "hero": {
+        "title": "Lee los libros que ya tienes. Escúchalos. Quédate con el audiolibro.",
+        "lead": "Añade un EPUB sin DRM que ya tengas. Elsewhere te lo lee en tu navegador, y la página sigue a la voz palabra a palabra. Cuando termine, expórtalo como un único audiolibro M4B con capítulos.",
+        "start": "Empieza a leer gratis",
+        "how": "Mira cómo funciona",
+        "fine": "Leer, escuchar y la lectura en voz alta funcionan en cualquier dispositivo, incluidos el teléfono y la tableta."
+      },
+      "limits": {
+        "title": "Lo que Elsewhere no es.",
+        "items": {
+          "drm": "Solo abre libros sin DRM. Un libro comprado en la tienda de Kindle no se abrirá.",
+          "voices": "Las voces de idiomas distintos del inglés leen los números y las abreviaturas tal como están escritos.",
+          "ai": "La voz es una voz de IA, no un narrador humano.",
+          "connection": "La propia app necesita conexión. Un M4B exportado se reproduce sin conexión."
+        },
+        "faq": "Más respuestas en las preguntas de más abajo."
+      },
+      "why": {
+        "title": "Tus libros no tienen narrador.",
+        "body": "Un EPUB es un libro terminado sin nadie que lo lea. Si alguna vez se grabó un audiolibro, tienes que comprar el libro otra vez para escucharlo. Y muchas herramientas de lectura en voz alta se saltan las ecuaciones.",
+        "answer": "Elsewhere lee el archivo que ya tienes, con una voz generada en tu propio dispositivo, y mantiene la página al mismo ritmo."
+      },
+      "maths": {
+        "title": "Las ecuaciones se leen en orden.",
+        "body": "Una fórmula del libro se pronuncia como la frase que es, en su lugar dentro del texto, mientras la página sigue el ritmo.",
+        "spoken": "“x es igual a menos b, más o menos la raíz cuadrada de b al cuadrado menos cuatro a c, todo entre dos a.”",
+        "footer": "Una lectura de muestra de la fórmula de la página."
+      },
+      "code": {
+        "title": "El código y las tablas conservan su forma.",
+        "body": "Un bloque de código se muestra tal como se imprime, en un bloque propio. Una tabla sigue siendo una tabla. Toca una figura para verla de cerca y vuelve enseguida a tu frase."
+      },
+      "export": {
+        "title": "Quédatelo como audiolibro.",
+        "body": "Cuando un libro ya está narrado, puedes <epub>convertir el EPUB en un audiolibro</epub> que conservas: un único archivo M4B con marcadores de capítulo. Se abre en cualquier app de audiolibros y se reproduce sin conexión. Exportar está incluido en todos los planes.",
+        "chapter": "Capítulo {n}",
+        "footer": "Un ejemplo de la lista de capítulos que muestra una app de audiolibros."
+      },
+      "voices": {
+        "title": "Escucha una voz antes de empezar.",
+        "body": "75 voces en 24 idiomas se generan en tu propio dispositivo: 25 en inglés, estadounidense y británico, masculinas y femeninas, y 50 más en otros 23 idiomas. Escucha tres aquí; cada voz conserva su propio audio, así que puedes volver atrás sin perder nada."
+      },
+      "notes": {
+        "title": "Notas que te acompañan.",
+        "body": "Marca una línea y escribe junto a ella. Tus subrayados, notas y el lugar exacto se guardan con tu cuenta, así que están en todos los dispositivos en los que inicies sesión.",
+        "marksLabel": "Cinco colores de subrayado, una línea y una nota",
+        "marks": "Cinco colores, una línea o una nota."
+      },
+      "rest": {
+        "title": "También en el lector.",
+        "boundClassic": "Un clásico encuadernado",
+        "index": {
+          "formats": {
+            "term": "Formatos",
+            "text": "EPUB, MOBI, AZW3, FB2 y PDF, y cómics CBZ o CBR, que se leen y no tienen lectura en voz alta."
+          },
+          "freeBooks": {
+            "term": "Libros gratuitos",
+            "text": "Project Gutenberg, dentro de la app. Añade uno y escúchalo en menos de un minuto."
+          },
+          "place": {
+            "term": "Tu lugar",
+            "text": "La frase exacta, en tu portátil, tu iPad y tu teléfono."
+          },
+          "views": {
+            "term": "Tres vistas",
+            "text": "Desplázate por donde quieras, pasa una página cada vez o abre una doble página en una pantalla grande."
+          }
+        }
+      }
+    },
+    "how": {
+      "title": "De archivo a audiolibro en cuatro pasos.",
+      "lead": "Empieza con un clásico gratuito, o con un archivo propio sin DRM.",
+      "steps": {
+        "add": {
+          "title": "Añade un libro",
+          "text": "Elige un clásico gratuito de la Tienda o arrastra aquí un EPUB propio.",
+          "tag": "Biblioteca"
+        },
+        "voice": {
+          "title": "Elige una voz",
+          "text": "Escucha una muestra, decide dónde se guarda el audio y pulsa Empezar.",
+          "tag": "Estudio de audio"
+        },
+        "make": {
+          "title": "Deja que lo lea en voz alta",
+          "text": "El audio se genera en tu navegador. Puedes escucharlo al cabo de un minuto aproximadamente, mientras se genera el resto. Las diez voces de tarjeta gráfica tardan un poco más la primera vez, mientras se descarga su modelo de 400 MB.",
+          "tag": "Generación de voz"
+        },
+        "read": {
+          "title": "Lee siguiendo el texto",
+          "text": "Pulsa reproducir. La frase que se pronuncia se ilumina, la palabra se subraya y la página no se mueve.",
+          "tag": "Lector"
+        }
+      },
+      "scenes": {
+        "addToLibrary": "Añadir a la biblioteca",
+        "drop": "O arrastra aquí tu propio EPUB.",
+        "chooseVoice": "Elige una voz",
+        "whereKept": "Dónde se guarda el audio",
+        "onDevice": "En este dispositivo",
+        "onDeviceNote": "Gratis · solo se reproduce en este navegador",
+        "inAccount": "En mi cuenta",
+        "inAccountNote": "Escúchalo en cualquier dispositivo",
+        "start": "Empezar",
+        "making": "Generando audio",
+        "progress": "38% del audio generado",
+        "fact": "Empieza por el principio del libro, así que puedes escuchar en un minuto aproximadamente. Mantén esta pestaña abierta mientras trabaja.",
+        "ready": "Listo"
+      }
+    },
+    "platforms": {
+      "title": "En la pantalla que ya tienes.",
+      "lead": "Teléfono, tableta u ordenador portátil: el mismo lector, la misma lectura en voz alta, y tu lugar te acompaña.",
+      "laptopTitle": "El libro de muestra abierto en el lector de un portátil",
+      "tabletTitle": "El libro de muestra abierto en el lector de una tableta",
+      "phoneTitle": "El libro de muestra abierto en el lector de un teléfono",
+      "laptop": "Portátil",
+      "tablet": "Tableta",
+      "phone": "Teléfono",
+      "systems": "Sistemas",
+      "browsers": "Navegadores",
+      "note": "Mejor en Chrome y Safari, donde además puedes instalarlo en la pantalla de inicio o en el escritorio. La lectura en voz alta se genera en el navegador del propio dispositivo."
+    }
+  },
+  "meta": {
+    "title": "{brand} · Un EPUB sin DRM como audiolibro para leer y escuchar",
+    "description": "Añade un EPUB sin DRM que ya tengas y lee mientras la página sigue a una voz de IA palabra a palabra. Exporta el libro terminado como un único audiolibro M4B con capítulos.",
+    "ogDescription": "Lee un EPUB sin DRM que ya tengas: la página sigue a la voz palabra a palabra. Exporta el libro terminado como un único audiolibro M4B con capítulos.",
+    "twitterDescription": "Lee los libros que ya tienes, escúchalos con seguimiento y exporta un audiolibro M4B con capítulos. Solo libros sin DRM."
+  },
+  "faq": {
+    "eyebrow": "Respuestas claras",
+    "title": "Preguntas frecuentes",
+    "items": {
+      "i01": {
+        "q": "¿Puedo leer EPUB en línea gratis?",
+        "a": "Sí, hay un plan gratuito. Inicia sesión con Google y abre un EPUB en tu navegador, sin instalar nada. Cada cuenta gratuita admite hasta cinco libros y tiene una cuota mensual de lectura en voz alta, y Miembro cuesta $6 al mes. La Tienda no necesita cuenta para explorarla."
+      },
+      "i02": {
+        "q": "¿Cómo convierto un ebook en un audiolibro?",
+        "a": "Añade un ebook sin DRM, elige una de las 75 voces neuronales del Estudio de audio y empieza. La lectura en voz alta se genera en tu propio navegador, puedes escucharla mientras se genera y puedes exportar el libro terminado como un único audiolibro M4B con marcadores de capítulo."
+      },
+      "i03": {
+        "q": "¿Qué libros puedo leer?",
+        "a": "Cualquier ebook EPUB, MOBI, AZW3 o FB2 sin DRM, un PDF o un cómic CBZ o CBR. Los cómics se leen, pero no tienen lectura en voz alta. La Tienda tiene los libros de dominio público gratuitos de Project Gutenberg."
+      },
+      "i04": {
+        "q": "¿Puedo leer archivos MOBI, AZW3 o FB2?",
+        "a": "Sí. Los archivos MOBI, AZW3 (y AZW), FB2 (y FBZ) se abren igual que un EPUB, siempre que no tengan DRM."
+      },
+      "i05": {
+        "q": "¿Puedo leer PDF y cómics?",
+        "a": "Sí. Un PDF se lee como un ebook, a partir del texto de sus páginas. Los cómics CBZ y CBR se abren como imágenes y no tienen lectura en voz alta."
+      },
+      "i06": {
+        "q": "¿Funcionarán mis libros de Kindle o de Amazon?",
+        "a": "No. Los libros de Kindle están bloqueados con el DRM de Amazon, y esta app solo abre archivos sin DRM. Si una tienda ofrece una descarga sin DRM del mismo libro, ese archivo funcionará. La guía para <guide>encontrar ebooks sin DRM</guide> te dice dónde buscar."
+      },
+      "i07": {
+        "q": "¿Qué voces e idiomas hay?",
+        "a": "Hay 75 voces neuronales en 24 idiomas. El inglés tiene 25, con acentos estadounidense y británico, masculinas y femeninas. Las otras 50 hablan búlgaro, bengalí, catalán, checo, alemán, griego, español, estonio, finés, francés, húngaro, italiano, kazajo, nepalí, neerlandés, noruego, polaco, portugués, rumano, ruso, eslovaco, sueco y ucraniano. La app reconoce el idioma de tu libro y ofrece las voces que le corresponden. Diez de las voces en inglés funcionan con la tarjeta gráfica de un ordenador y necesitan un navegador con WebGPU (Chrome, Edge o Safari 26 o posterior); todas las demás funcionan en cualquier dispositivo. En los idiomas distintos del inglés, los números y las abreviaturas se leen tal como están escritos."
+      },
+      "i08": {
+        "q": "¿Qué navegadores pueden generar la lectura en voz alta?",
+        "a": "La lectura en voz alta se genera en tu propio navegador, así que necesita un navegador reciente, y se ejecuta en tu propio dispositivo para que la pantalla siga fluida mientras trabaja: en el procesador para la mayoría de las voces y en la tarjeta gráfica para diez voces en inglés. Leer y escuchar funcionan en cualquier navegador moderno."
+      },
+      "i09": {
+        "q": "¿Tengo que instalar algo?",
+        "a": "No. Funciona en el navegador. La primera vez que generes una lectura en voz alta, el navegador descarga la voz que elegiste, normalmente de unos 63 MB; las diez voces de tarjeta gráfica comparten una única descarga de 400 MB. También puedes añadir la app a la pantalla de inicio o al escritorio."
+      },
+      "i10": {
+        "q": "¿Cuánto tarda en generarse la lectura en voz alta?",
+        "a": "Depende de tu dispositivo, de la voz y de la extensión del libro. Cuando hayan terminado unos pocos pasajes, el Estudio de audio calcula el tiempo restante según el ritmo de esa generación, y puedes escuchar todo lo generado hasta ese momento mientras trabaja."
+      },
+      "i11": {
+        "q": "¿Funciona sin conexión?",
+        "a": "No, la propia app necesita conexión, tanto para abrir tu biblioteca como para reproducir el audio guardado en el servidor. Un libro exportado como un solo M4B se reproduce sin conexión en cualquier reproductor de audiolibros y en VLC."
+      },
+      "i12": {
+        "q": "¿Dónde se guardan mis libros, notas y audio?",
+        "a": "La voz se genera en tu dispositivo. El texto de tu libro, tus subrayados, tus notas y tu lugar se guardan con tu cuenta, así que te siguen a todos los dispositivos en los que inicies sesión; el archivo original no se conserva. El audio de cada libro está en un solo lugar: en el servidor (la opción predeterminada cuando cabe, hasta 1 GB por cuenta en el plan gratuito) o en un navegador y dispositivo concretos."
+      },
+      "i13": {
+        "q": "¿Mis datos son privados?",
+        "a": "Tu cuenta guarda el texto de tus libros, tus subrayados y notas, tu lugar y el audio que conserves en el servidor. No usamos publicidad ni rastreadores analíticos, no vendemos tus datos y no usamos tus libros para entrenar ningún modelo. Desde Ajustes puedes exportar tu cuenta, el texto de tus libros, tu lugar y tus subrayados, o eliminar tu cuenta; el audio no está incluido en esa exportación, y el audio guardado en un navegador permanece en ese dispositivo."
+      },
+      "i14": {
+        "q": "¿Puedo escuchar en el teléfono, en el coche o en otro dispositivo?",
+        "a": "Sí. El audio guardado en el servidor se reproduce en cualquier dispositivo en el que inicies sesión, y el audio guardado en un solo navegador solo se reproduce allí. Para trasladar un libro o escucharlo en el coche, expórtalo como un solo M4B con marcadores de capítulo. Los teléfonos y coches que muestran información multimedia enseñan el libro y el capítulo en la pantalla de bloqueo o el salpicadero, y sus botones de reproducción, saltar y capítulo funcionan."
+      },
+      "i16": {
+        "q": "¿Por qué el plan gratuito incluye la lectura en voz alta?",
+        "a": "La voz se ejecuta en tu propio dispositivo, no en nuestros servidores, así que no tiene coste por carácter para nosotros. El plan gratuito incluye 20 horas de lectura en voz alta al mes, unas dos novelas; generar de nuevo un libro con otra voz también consume esas horas."
+      },
+      "i17": {
+        "q": "¿En qué se diferencia Elsewhere de Speechify, ElevenReader o Kindle?",
+        "a": "Elsewhere genera la voz en tu dispositivo y exporta un libro terminado como un solo M4B, que se reproduce sin conexión en cualquier app de audiolibros. Las descargas sin conexión de ElevenReader, en Ultra, no se pueden exportar desde la app, y la lectura sin conexión de Speechify usa sus voces del iPhone en el dispositivo. El Assistive Reader de Kindle no muestra tus propios documentos. ElevenReader ofrece más de 1,000 voces en 32 idiomas y Speechify más de 1,000 voces en más de 60 idiomas en Premium, frente a 75 voces en 24 idiomas aquí. Si las demás leen fórmulas en voz alta no está confirmado. La comparación en listenelsewhere.com/#compare da una fuente para cada afirmación, a noviembre de 2026."
+      }
+    }
+  },
+  "formatPage": {
+    "sample": "Escucha la muestra, sin cuenta",
+    "own": "Empieza con tu propio libro",
+    "support": "Qué obtienes",
+    "status": {
+      "yes": "Sí",
+      "no": "No disponible"
+    },
+    "questions": "Preguntas",
+    "related": "Relacionados",
+    "also": "También",
+    "store": "Explora la Tienda gratuita",
+    "bandTitle": "Léelo. Escúchalo. Consérvalo.",
+    "bandText": "Añade un libro que sea tuyo y deja que te lo lea. El plan gratuito no necesita tarjeta.",
+    "bandStart": "Empieza a leer gratis"
+  },
+  "compare": {
+    "title": "Cómo se compara.",
+    "lead": "Junto a cinco aplicaciones que la gente ya usa para leer y escuchar, fila a fila, con la fuente de cada afirmación.",
+    "previous": "Aplicación anterior",
+    "next": "Aplicación siguiente",
+    "pager": " · {n} de {total} · desliza o toca",
+    "tableScrollable": "Tabla de comparación, con desplazamiento",
+    "table": "Tabla de comparación",
+    "caption": "{brand} comparado con {others} y {last}, a fecha de {date}",
+    "asOfLine": "Precios y funciones a fecha de {date}",
+    "sourcesLink": "fuentes",
+    "notConfirmed": "No confirmado",
+    "asOf": "noviembre de 2026",
+    "marks": {
+      "yes": "Sí",
+      "partial": "Parcialmente",
+      "no": "No"
+    },
+    "sources": {
+      "eleven-pricing": "ElevenReader: precios",
+      "eleven-app": "ElevenReader: ficha en App Store",
+      "eleven-docs": "Ayuda de ElevenLabs: qué es ElevenReader",
+      "speechify-pricing": "Speechify: precios",
+      "speechify-app": "Speechify: ficha en App Store",
+      "speechify-epub": "Blog de Speechify: lectura de EPUB",
+      "speechify-ondevice": "Noticias de Speechify: voces de iOS en el dispositivo",
+      "kindle-app": "Kindle: ficha en App Store",
+      "kindle-ku": "Noticias de Amazon: qué es Kindle Unlimited",
+      "kindle-send": "Ayuda de Amazon: tipos de archivo para Send to Kindle",
+      "kindle-assistive": "Ayuda de Amazon: Assistive Reader en las apps de Kindle",
+      "audible-immersion": "Ayuda de Audible: Immersion Reading",
+      "apple-books-app": "Apple Books: ficha en App Store",
+      "apple-import": "Guía de Apple Books: importar libros y PDF",
+      "apple-sync": "Guía del iPhone: libros en otros dispositivos Apple",
+      "apple-narration": "Apple Books for Authors: narración digital",
+      "readest-site": "Readest: página de inicio",
+      "readest-pricing": "Readest: precios",
+      "readest-listen": "Documentación de Readest: Listen (TTS)",
+      "readest-app": "Readest: ficha en App Store",
+      "readest-github": "Readest: código fuente",
+      "title": "Fuentes"
+    },
+    "rows": {
+      "price": {
+        "heading": "Precio",
+        "cells": {
+          "audiobook": {
+            "note": "Plan gratuito: 5 libros y 20 horas de lectura en voz alta al mes. Miembro $6/mes, o $60 al año (dos meses gratis)."
+          },
+          "elevenreader": {
+            "note": "Plan gratuito. Ultra $11/mes con facturación mensual, o $8.25/mes con facturación anual; la App Store también lista Plus a $10/mes.",
+            "brief": "Plan gratuito. Ultra $8.25/mes, con facturación anual."
+          },
+          "speechify": {
+            "note": "Plan gratuito. Premium $29/mes con facturación mensual; la facturación anual ahorra un 60%.",
+            "brief": "Plan gratuito. Premium $29/mes; el pago anual ahorra un 60%."
+          },
+          "kindle": {
+            "note": "App gratuita. Kindle Unlimited $11.99/mes.",
+            "brief": "App gratuita. Kindle Unlimited $11.99/mes."
+          },
+          "applebooks": {
+            "note": "App gratuita, sin necesidad de suscripción.",
+            "brief": "App gratuita."
+          },
+          "readest": {
+            "note": "Plan gratuito. Plus desde $4.99/mes y Pro $9.99/mes, con facturación mensual; el pago anual ahorra un 16%.",
+            "brief": "Plan gratuito. Plus desde $4.99/mes."
+          }
+        }
+      },
+      "books": {
+        "heading": "Cuántos libros",
+        "cells": {
+          "audiobook": {
+            "note": "Gratuito: 5 libros a la vez. Miembro: ilimitado."
+          },
+          "readest": {
+            "note": "No se indica un número de libros; 500 MB de almacenamiento en la nube gratis, 5 GB en Plus y 20 GB en Pro.",
+            "brief": "Sin número indicado; 500 MB de almacenamiento en la nube gratis."
+          }
+        }
+      },
+      "listening": {
+        "heading": "Cuánta escucha",
+        "cells": {
+          "audiobook": {
+            "note": "Gratuito: 20 horas de lectura en voz alta al mes (unas dos novelas) y 1 GB de audio guardado en la nube. Miembro: lectura en voz alta ilimitada y 20 GB.",
+            "brief": "Gratuito: 20 horas al mes. Miembro: ilimitado."
+          },
+          "elevenreader": {
+            "note": "Gratuito: 10 horas de audio al mes. Ultra: 150 horas de descargas sin conexión al mes.",
+            "brief": "Gratuito: 10 horas al mes."
+          },
+          "speechify": {
+            "note": "Gratuito: 10 voces básicas hasta 1.5×. No se indica un límite de horas.",
+            "brief": "Gratuito: 10 voces básicas, hasta 1.5×."
+          },
+          "readest": {
+            "note": "Las horas gratuitas de lectura en voz alta tienen límite (no se indica la cantidad); sin límite en Plus.",
+            "brief": "Horas gratuitas limitadas; sin límite en Plus."
+          }
+        }
+      },
+      "own-audio": {
+        "heading": "Genera audio de tus propios libros",
+        "cells": {
+          "audiobook": {
+            "note": "Lectura en voz alta de los libros que añadas, generada en tu dispositivo. Los cómics se leen, pero no tienen lectura en voz alta."
+          },
+          "elevenreader": {
+            "note": "Lee en voz alta un EPUB, PDF o documento que subas.",
+            "brief": "Lee en voz alta un EPUB o PDF que subas."
+          },
+          "speechify": {
+            "note": "Lee en voz alta EPUB, PDF, documentos y páginas web.",
+            "brief": "Lee en voz alta EPUB, PDF y documentos."
+          },
+          "kindle": {
+            "note": "Assistive Reader muestra títulos de la tienda, préstamos y fuentes asociadas; tus propios documentos no aparecen.",
+            "brief": "Muestra títulos de la tienda, préstamos y fuentes asociadas; no tus propios documentos."
+          },
+          "readest": {
+            "note": "Lee en voz alta cualquier libro, con Edge TTS, las voces de tu dispositivo o su propia Readest Voice.",
+            "brief": "Lee en voz alta cualquier libro."
+          }
+        }
+      },
+      "voices": {
+        "heading": "Voces",
+        "cells": {
+          "audiobook": {
+            "note": "{count} voces en {languages} idiomas, generadas en tu dispositivo."
+          },
+          "elevenreader": {
+            "note": "Más de 1,000 voces, en 32 idiomas."
+          },
+          "speechify": {
+            "note": "Más de 1,000 voces en más de 60 idiomas en Premium; 10 en el plan gratuito.",
+            "brief": "Más de 1,000 voces en más de 60 idiomas en Premium."
+          },
+          "kindle": {
+            "note": "Las voces de tu dispositivo en Assistive Reader, o narradores de Audible en títulos que tienen narración.",
+            "brief": "Las voces de tu dispositivo, o narradores de Audible."
+          },
+          "applebooks": {
+            "note": "Los narradores de los audiolibros que vende, algunos hechos con la narración digital de Apple.",
+            "brief": "Narradores de los audiolibros que vende."
+          },
+          "readest": {
+            "note": "Edge TTS, las voces de tu dispositivo y Readest Voice en Plus.",
+            "brief": "Edge TTS, voces del dispositivo, Readest Voice."
+          }
+        }
+      },
+      "formats": {
+        "heading": "Formatos",
+        "cells": {
+          "audiobook": {
+            "note": "EPUB, MOBI, AZW3, FB2, CBZ/CBR y PDF"
+          },
+          "elevenreader": {
+            "note": "EPUB, PDF, documentos y artículos web."
+          },
+          "speechify": {
+            "note": "EPUB, PDF, documentos, páginas web y fotos de páginas.",
+            "brief": "EPUB, PDF, documentos, páginas web."
+          },
+          "kindle": {
+            "note": "Send to Kindle admite EPUB, PDF, TXT, RTF, HTML e imágenes.",
+            "brief": "EPUB, PDF, TXT, RTF, HTML mediante Send to Kindle."
+          },
+          "applebooks": {
+            "note": "Muchos EPUB y PDF que importes, y audiolibros MP3.",
+            "brief": "EPUB, PDF y audiolibros MP3."
+          },
+          "readest": {
+            "note": "EPUB, PDF, MOBI, AZW3, FB2, CBZ, TXT y Markdown."
+          }
+        }
+      },
+      "read-along": {
+        "heading": "Sigue el texto mientras habla",
+        "cells": {
+          "audiobook": {
+            "note": "La frase que se pronuncia se ilumina y la palabra se subraya, y la página no se mueve."
+          },
+          "elevenreader": {
+            "note": "Resalta el texto mientras lee."
+          },
+          "speechify": {
+            "note": "Resalta palabra por palabra."
+          },
+          "kindle": {
+            "note": "En títulos de la tienda de Kindle y en préstamos leídos por Assistive Reader, y en Immersion Reading cuando tienes las ediciones de Kindle y de Audible.",
+            "brief": "Títulos de la tienda de Kindle y préstamos, o con ediciones de Kindle y Audible."
+          },
+          "readest": {
+            "note": "Por palabra o por frase, resaltadas o subrayadas.",
+            "brief": "Por palabra o frase."
+          }
+        }
+      },
+      "offline": {
+        "heading": "Sin conexión, y un archivo que guardas",
+        "cells": {
+          "audiobook": {
+            "note": "Un audiolibro M4B con marcadores de capítulo, para cualquier app de audiolibros. Se reproduce sin conexión."
+          },
+          "elevenreader": {
+            "note": "Descargas sin conexión en Ultra, guardadas hasta 60 días; el audio no se puede exportar desde la app.",
+            "brief": "Sin conexión en Ultra; sin exportación de audio."
+          },
+          "speechify": {
+            "note": "Sin conexión con sus voces del iPhone en el dispositivo.",
+            "brief": "Sin conexión con voces del iPhone en el dispositivo."
+          },
+          "readest": {
+            "note": "Las descargas de audio de lectura en voz alta se hacen capítulo a capítulo para escuchar sin conexión, en Plus o con un desbloqueo único de $19.99.",
+            "brief": "Descargas sin conexión en Plus o con un desbloqueo de $19.99."
+          }
+        }
+      },
+      "marks": {
+        "heading": "Subrayados y notas",
+        "cells": {
+          "audiobook": {
+            "note": "Cinco colores de subrayado, una línea y notas, guardados con tu lugar en todos los dispositivos."
+          },
+          "applebooks": {
+            "note": "Tu lugar, subrayados y notas se sincronizan entre dispositivos Apple.",
+            "brief": "Sincronizado entre dispositivos Apple."
+          }
+        }
+      },
+      "spoken-maths": {
+        "heading": "Lee fórmulas en voz alta",
+        "cells": {
+          "audiobook": {
+            "note": "Una fórmula se pronuncia como la frase que es, en su lugar dentro del texto."
+          }
+        }
+      },
+      "free-books": {
+        "heading": "Libros gratuitos integrados",
+        "cells": {
+          "audiobook": {
+            "note": "Libros de dominio público de Project Gutenberg dentro de la app: añade uno y escúchalo en menos de un minuto."
+          }
+        }
+      },
+      "runs": {
+        "heading": "Dónde funciona",
+        "cells": {
+          "audiobook": {
+            "note": "En cualquier navegador moderno de teléfono, tableta u ordenador, incluido Safari, y se instala en la pantalla de inicio. Tu lugar te sigue entre dispositivos."
+          },
+          "elevenreader": {
+            "note": "iPhone, iPad, Android y la web."
+          },
+          "speechify": {
+            "note": "iPhone, iPad, Android, Mac, Windows, la web, y extensiones para Chrome y Edge.",
+            "brief": "Teléfonos, Mac, Windows, la web."
+          },
+          "kindle": {
+            "note": "Lectores electrónicos Kindle, y apps para iOS, Android, Mac, PC y la web.",
+            "brief": "Lectores Kindle, teléfonos, escritorio, web."
+          },
+          "applebooks": {
+            "note": "iPhone, iPad, Mac, Apple Watch y Vision Pro.",
+            "brief": "Dispositivos Apple."
+          },
+          "readest": {
+            "note": "macOS, Windows, Linux, Android, iOS y la web.",
+            "brief": "Escritorio, teléfonos y la web."
+          }
+        }
+      }
+    }
+  },
+  "notes": {
+    "title": "Notas",
+    "ref": "Nota {n}",
+    "back": "Volver a la referencia {n}",
+    "free": "Hay un plan gratuito, y Miembro cuesta $6 al mes. Una cuenta gratuita admite hasta 5 libros y tiene 20 horas de lectura en voz alta al mes (unas dos novelas); hasta 1 GB de lectura en voz alta se guarda en nuestro almacenamiento en la nube.",
+    "comics": "Los cómics se leen, pero no tienen lectura en voz alta.",
+    "voices": "75 voces en 24 idiomas. El inglés tiene 25, con acentos estadounidense y británico.",
+    "making": "Generar la lectura en voz alta necesita un navegador reciente, incluido Safari. Escucharla funciona en cualquier navegador moderno.",
+    "drm": "Solo se abren archivos sin DRM. Los libros comprados en la tienda de Kindle están bloqueados por Amazon y no se abrirán. Mira <guide>de dónde vienen los ebooks sin DRM</guide>.",
+    "compare": "Precios y funciones de la competencia a fecha de {date}, consultados en las páginas de cada proveedor. Consulta las <link>fuentes</link> bajo la comparación."
+  },
+  "shelf": {
+    "curated": "Clásicos para empezar",
+    "mostRead": "Los más leídos este mes"
+  },
+  "hero": {
+    "title": "Lee los libros que ya tienes. Escúchalos. Quédate con el audiolibro.",
+    "lead": "La voz se ejecuta en tu propio dispositivo, y hay un plan gratuito.<free></free> Lee EPUB, MOBI, PDF y cómics<comics></comics> en tu navegador, con esa voz siguiendo el texto palabra a palabra.",
+    "start": "Empieza a leer",
+    "browse": "Explora libros gratuitos",
+    "captionPlain": "Muestra de lectura en voz alta, generada de antemano. Tus propios libros se leen en voz alta en tu dispositivo.",
+    "captionVoice": "Muestra de lectura en voz alta con {name}, una de las {count} voces, generada de antemano. Tus propios libros se leen en voz alta en tu dispositivo.",
+    "fallback": "Abre un libro y se lee como una página, no como un archivo: tu tipografía, tus márgenes, tu fondo. Genera su lectura en voz alta en tu propio dispositivo,<making></making> después pulsa reproducir y la voz te lo lee, subrayando cada palabra a medida que avanza."
+  },
+  "heroStage": {
+    "theme": "Tema del lector",
+    "pause": "Pausar la demostración",
+    "stage": "El libro de muestra, leyéndose en voz alta"
+  },
+  "spec": {
+    "label": "Formatos y funciones",
+    "epub": "EPUB",
+    "mobi": "MOBI",
+    "azw3": "AZW3",
+    "fb2": "FB2",
+    "pdf": "PDF",
+    "comics": "Cómics (CBZ · CBR)<comics></comics>",
+    "marks": "Subrayados y notas",
+    "sync": "Notas y lugar sincronizados entre dispositivos",
+    "mp3": "Exportar M4B",
+    "voices": "75 voces en 24 idiomas<voices></voices>"
+  },
+  "nav": {
+    "features": "Funciones",
+    "store": "Tienda",
+    "compare": "Comparar"
+  },
+  "footerCta": {
+    "title": "¿Listo para leer los libros que ya tienes?",
+    "lead": "Añade uno hoy y empieza a leer. Escucha la lectura en voz alta cuando quieras.",
+    "start": "Empieza con tu propio libro"
+  },
+  "formats": {
+    "title": "¿Tienes un archivo concreto?"
+  },
+  "features": {
+    "start": "Empieza a leer",
+    "freeStore": {
+      "title": "Miles de clásicos gratuitos",
+      "line1": "La Tienda lista los libros de dominio público de Project Gutenberg, con los más leídos este mes al principio. Añade uno a tu biblioteca y se abre en el lector como cualquier otro libro.",
+      "line2": "Los libros de Project Gutenberg son gratuitos para leer y conservar, y funcionan con todas las voces.",
+      "browse": "Explora la Tienda"
+    },
+    "asPrinted": {
+      "title": "Notas al pie, fórmulas y tablas, como impresas",
+      "line1": "Las notas se abren junto a su marca, así que nunca pierdes tu lugar al ir al final del libro.",
+      "line2": "Las fórmulas se dibujan como matemáticas a partir del MathML del propio libro.",
+      "line3": "Las tablas siguen siendo tablas, y no se leen en voz alta.",
+      "example": "Página de ejemplo con una nota al pie, una fórmula y una tabla"
+    },
+    "takeItAnywhere": {
+      "title": "Llévalo a cualquier lugar",
+      "line1": "Exporta un libro como un único audiolibro M4B con marcadores de capítulo reales. Los reproductores de audiolibros y VLC muestran los capítulos. En teléfonos y coches, la pantalla de bloqueo muestra el libro y el capítulo, y sus botones funcionan.",
+      "line2": "Tu lugar, tus subrayados y notas te siguen a todos los dispositivos en los que inicies sesión.",
+      "exportLabel": "Los botones de exportación del Estudio de audio, mostrados para el libro de muestra",
+      "chapters": "Capítulos en el M4B",
+      "to": " a "
+    },
+    "everyFormat": {
+      "title": "Todos los formatos que tienes",
+      "line": "Ebooks EPUB, MOBI, AZW3 y FB2, PDF y cómics, todo en el navegador. Solo archivos sin DRM.<drm></drm>",
+      "opens": "Abre",
+      "hint": "Cada etiqueta es un formato que abre el lector. Los libros son solo de muestra."
+    },
+    "makeItYours": {
+      "title": "Haz tuya la página",
+      "line": "Seis temas: Papel, Cálido, Tinta, Periódico, Noche y Luz de lámpara. Cuatro tipografías, tu propio tamaño de letra, interlineado y márgenes, y Páginas, una doble página, en una pantalla más ancha.",
+      "stage": "El panel Aa del lector cambiando el estilo de una página de muestra"
+    },
+    "highlightsNotes": {
+      "title": "Subraya, toma notas y expórtalas",
+      "line1": "Cinco colores, o una línea, en cualquier pasaje, y una nota en lo que hayas marcado.",
+      "line2": "Tus subrayados y notas te siguen a todos los dispositivos en los que leas.",
+      "line3": "Expórtalos como PDF o Markdown cuando quieras.",
+      "example": "Página de ejemplo subrayada y con notas",
+      "exportAs": "Exporta tus notas como"
+    },
+    "onEveryScreen": {
+      "title": "En cada pantalla",
+      "line": "El mismo lector en tu teléfono y en tu portátil: una columna en el teléfono, dobles páginas en una pantalla ancha. Tu lugar y tus notas te siguen.",
+      "laptopTitle": "El libro de muestra en el lector de un portátil, en Páginas",
+      "laptopCaption": "En un portátil: Páginas, una doble página.",
+      "phoneTitle": "El libro de muestra en el lector de un teléfono, leyéndose en voz alta",
+      "phoneCaption": "En un teléfono: una columna, leyéndose en voz alta con el sonido apagado.",
+      "try": "Prueba tú mismo la muestra →"
+    }
+  },
+  "formatPages": {
+    "epub-online": {
+      "title": "Lee EPUB en línea",
+      "description": "Abre un EPUB sin DRM en tu navegador. Tus subrayados, notas y tu lugar te siguen entre dispositivos, y puedes seguir el texto mientras se lee en voz alta.",
+      "h1": "Lee archivos EPUB en tu navegador",
+      "lede": "Añade un EPUB sin DRM, léelo en cualquier dispositivo en el que inicies sesión y conserva tus subrayados, notas y tu lugar. Cuando quieras escucharlo, el mismo libro puede leerse en voz alta y seguirse palabra a palabra.",
+      "support": {
+        "s01": "Lectura en el navegador",
+        "s02": "Subrayados y notas",
+        "s03": "Lectura en voz alta con seguimiento"
+      },
+      "sections": {
+        "s01": {
+          "heading": "El libro tal como se imprimió",
+          "body": {
+            "p01": "El lector conserva el formato original del libro. Las notas al pie, las tablas y las matemáticas se dibujan dentro de la página, mientras el tema, la tipografía, el tamaño y el espaciado siguen siendo tuyos. Hay seis temas de lectura, pensados para sesiones largas y no invertidos unos de otros."
+          }
+        },
+        "s02": {
+          "heading": "Las notas y tu lugar viajan contigo",
+          "body": {
+            "p01": "Subraya un pasaje o añade una nota a él. Tu lugar se guarda mientras lees, así que al abrir el libro en otro dispositivo continúas donde lo dejaste. Puedes exportar tus subrayados desde Ajustes."
+          }
+        },
+        "s03": {
+          "heading": "Escucha cuando quieras",
+          "body": {
+            "p01": "Cualquier EPUB puede leerse en voz alta con una de las 75 voces neuronales en 24 idiomas, generadas en tu propio navegador, con la frase que se pronuncia iluminada y la palabra subrayada. Puedes leer, escuchar o hacer ambas cosas."
+          }
+        },
+        "s04": {
+          "heading": "Lo que no abre",
+          "body": {
+            "p01": "Solo se abren EPUB sin DRM. Un libro de la tienda de Kindle está bloqueado por Amazon y no se abrirá. La Tienda tiene libros de dominio público de Project Gutenberg, listos para leer sin ningún archivo."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "¿Es gratis leer EPUB aquí?",
+          "a": "Sí, con un plan gratuito y sin nada que instalar. Inicia sesión con Google y añade un libro. Hay un plan gratuito, y Miembro cuesta $6 al mes. Una cuenta gratuita admite hasta cinco libros y tiene 20 horas de lectura en voz alta al mes (unas dos novelas)."
+        },
+        "f02": {
+          "q": "¿Se guarda mi archivo EPUB en vuestro servidor?",
+          "a": "El libro se abre en tu navegador y el archivo en sí no se guarda. Su texto, tus subrayados y notas, y tu lugar se guardan con tu cuenta, así que están en todos los dispositivos en los que inicies sesión."
+        },
+        "f03": {
+          "q": "¿Puedo leer sin crear una cuenta?",
+          "a": "Puedes probar el lector con un libro de muestra y explorar la Tienda gratuita sin cuenta. Para añadir tu propio libro necesitas iniciar sesión con Google."
+        },
+        "f04": {
+          "q": "¿Se abrirán mis libros de Kindle o de Amazon?",
+          "a": "No. Los libros comprados en la tienda de Kindle están bloqueados con el DRM de Amazon, y esta app solo abre archivos sin DRM. Si una tienda vende una descarga sin DRM del mismo libro, ese archivo funcionará."
+        }
+      }
+    },
+    "mobi-online": {
+      "title": "Lee archivos MOBI en línea",
+      "description": "Abre un ebook MOBI sin DRM en tu navegador, con subrayados, notas y tu lugar en todos los dispositivos. Sigue el texto con la lectura en voz alta del propio dispositivo.",
+      "h1": "Lee archivos MOBI en tu navegador",
+      "lede": "Añade un MOBI sin DRM y se lee igual que un EPUB, con subrayados, notas, tu lugar en todos los dispositivos y lectura en voz alta opcional.",
+      "support": {
+        "s01": "Lectura en el navegador",
+        "s02": "Subrayados y notas",
+        "s03": "Lectura en voz alta con seguimiento"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Se abre como cualquier otro libro",
+          "body": {
+            "p01": "No hay nada que convertir. Un MOBI se abre en tu navegador, se lee y se muestra en el mismo lector que cualquier otro formato, así que tu tema, tamaño de letra y subrayados se comportan igual."
+          }
+        },
+        "s02": {
+          "heading": "La trampa de Kindle",
+          "body": {
+            "p01": "Los libros comprados en la tienda de Kindle están bloqueados con el DRM de Amazon, y esos no se abrirán aquí. Los archivos sin DRM sí, como los libros que compraste sin DRM o los libros gratuitos que descargaste."
+          }
+        },
+        "s03": {
+          "heading": "Léelo o escúchalo",
+          "body": {
+            "p01": "Un MOBI puede leerse en voz alta con una de las 75 voces neuronales en 24 idiomas, generadas en tu propio dispositivo, con el texto siguiendo a la voz palabra a palabra."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "¿Puedo leer archivos MOBI en línea gratis?",
+          "a": "Sí, hoy. Inicia sesión con Google y añade un MOBI sin DRM. Hay un plan gratuito, y Miembro cuesta $6 al mes. Una cuenta gratuita admite hasta cinco libros y tiene 20 horas de lectura en voz alta al mes (unas dos novelas)."
+        },
+        "f02": {
+          "q": "¿Se abrirán mis libros de Kindle o de Amazon?",
+          "a": "No. Los libros comprados en la tienda de Kindle están bloqueados con el DRM de Amazon, y esta app solo abre archivos sin DRM. Si una tienda vende una descarga sin DRM del mismo libro, ese archivo funcionará."
+        },
+        "f03": {
+          "q": "¿También abre archivos AZW?",
+          "a": "Sí. Los archivos MOBI, AZW3 y AZW se abren igual, siempre que no tengan DRM."
+        }
+      }
+    },
+    "azw3-online": {
+      "title": "Lee archivos AZW3 en línea",
+      "description": "Abre un ebook AZW3 o AZW sin DRM en tu navegador, con subrayados, notas y tu lugar en todos los dispositivos. Sigue el texto con la lectura en voz alta del propio dispositivo.",
+      "h1": "Lee archivos AZW3 en tu navegador",
+      "lede": "Un AZW3 o AZW sin DRM se abre aquí, en el navegador, sin ningún paso de conversión, y se lee como cualquier otro libro.",
+      "support": {
+        "s01": "Lectura en el navegador",
+        "s02": "Subrayados y notas",
+        "s03": "Lectura en voz alta con seguimiento"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Léelo sin convertirlo",
+          "body": {
+            "p01": "Añade el archivo y léelo. El lector dibuja el libro con su propio formato y te deja elegir el tema, la tipografía y el tamaño, igual que con un EPUB."
+          }
+        },
+        "s02": {
+          "heading": "Solo si no tiene DRM",
+          "body": {
+            "p01": "Los libros comprados en la tienda de Kindle están bloqueados por Amazon, y un AZW3 de allí no se abrirá. Un AZW3 sin DRM, de una tienda que vende sin DRM o de un libro sobre el que tienes los derechos, sí."
+          }
+        },
+        "s03": {
+          "heading": "Leído en voz alta en tu dispositivo",
+          "body": {
+            "p01": "Un AZW3 también puede leerse en voz alta. La voz se genera en tu propio navegador, así que la lectura no tiene coste por carácter para nosotros, y puedes empezar a escuchar antes de que termine todo el libro."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "¿Puedo abrir un AZW3 de mi Kindle?",
+          "a": "Solo si no tiene DRM. Los libros comprados en la tienda de Kindle están bloqueados con el DRM de Amazon y no se abrirán."
+        },
+        "f02": {
+          "q": "¿Necesito convertir primero AZW3 a EPUB?",
+          "a": "No. Los archivos AZW3 y AZW se abren directamente."
+        },
+        "f03": {
+          "q": "¿Es gratis?",
+          "a": "Hay un plan gratuito, y Miembro cuesta $6 al mes. Una cuenta gratuita admite hasta cinco libros y tiene 20 horas de lectura en voz alta al mes (unas dos novelas)."
+        }
+      }
+    },
+    "fb2-online": {
+      "title": "Lee archivos FB2 en línea",
+      "description": "Abre un ebook FB2 o FBZ sin DRM en tu navegador, con subrayados, notas y tu lugar en todos los dispositivos. Sigue el texto con la lectura en voz alta del propio dispositivo.",
+      "h1": "Lee archivos FB2 en tu navegador",
+      "lede": "Añade un FB2 o FBZ sin DRM y se lee como cualquier otro libro, con tu lugar guardado en todos los dispositivos en los que inicies sesión.",
+      "support": {
+        "s01": "Lectura en el navegador",
+        "s02": "Subrayados y notas",
+        "s03": "Lectura en voz alta con seguimiento"
+      },
+      "sections": {
+        "s01": {
+          "heading": "FB2 y FBZ, abiertos directamente",
+          "body": {
+            "p01": "FB2 y su forma comprimida, FBZ, se abren sin conversión. El libro aparece en el mismo lector que un EPUB, con tu propio tema, tamaño de letra, subrayados y notas."
+          }
+        },
+        "s02": {
+          "heading": "Tu lugar en todos los dispositivos",
+          "body": {
+            "p01": "Tu lugar se guarda mientras lees, así que puedes empezar en un portátil y continuar en un teléfono."
+          }
+        },
+        "s03": {
+          "heading": "Sigue el texto al escuchar",
+          "body": {
+            "p01": "Un FB2 puede leerse en voz alta con una de las 75 voces neuronales en 24 idiomas, generadas en tu propio navegador. La app ofrece las voces que corresponden al idioma del libro."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "¿Puedo leer FB2 en línea gratis?",
+          "a": "Sí, hoy. Inicia sesión con Google y añade un FB2 o FBZ sin DRM. Hay un plan gratuito, y Miembro cuesta $6 al mes. Una cuenta gratuita admite hasta cinco libros y tiene 20 horas de lectura en voz alta al mes (unas dos novelas)."
+        },
+        "f02": {
+          "q": "¿Leerá en voz alta un libro en otro idioma?",
+          "a": "Sí, en 24 idiomas: la app reconoce el idioma del libro y ofrece las voces que le corresponden. En idiomas distintos del inglés, los números y las abreviaturas se leen tal como están escritos. Un libro en un idioma sin voz se puede leer igualmente."
+        },
+        "f03": {
+          "q": "¿Funciona en el teléfono?",
+          "a": "La lectura funciona en cualquier navegador moderno, también en teléfonos. Generar la lectura en voz alta necesita un navegador reciente."
+        }
+      }
+    },
+    "pdf-online": {
+      "title": "Lee PDF en línea",
+      "description": "Lee un PDF como un libro en tu navegador, con texto reflujo, un tema de lectura y tu lugar guardado.",
+      "h1": "Lee PDF como libros en tu navegador",
+      "lede": "Para PDF que son sobre todo texto. El lector extrae el texto y lo organiza en párrafos, así que se ajusta a tu pantalla en lugar de obligarte a pellizcar y desplazarte.",
+      "support": {
+        "s01": "Lectura en el navegador",
+        "s02": "Lectura en voz alta con seguimiento"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Primero, el texto",
+          "body": {
+            "p01": "El texto se recoge del PDF y se agrupa en párrafos, y después se muestra en el mismo lector que un ebook. Encaja mejor con novelas, ensayos y artículos que con formularios, diapositivas o páginas con diseños complicados."
+          }
+        },
+        "s02": {
+          "heading": "Los escaneados son el límite",
+          "body": {
+            "p01": "Un PDF escaneado es una imagen de una página sin texto. Cuando un PDF tiene muy poco texto para leer, la app lo dice claramente en lugar de crear un libro vacío."
+          }
+        },
+        "s03": {
+          "heading": "Los diseños complejos son el límite",
+          "body": {
+            "p01": "Espera algunas asperezas en los diseños complejos. Un EPUB del mismo libro suele leerse mejor si lo tienes, porque está escrito como texto y no maquetado en páginas."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "¿Puedo leer un PDF escaneado?",
+          "a": "No. Un PDF escaneado no tiene texto que leer. La app te avisa cuando un PDF tiene muy poco texto."
+        },
+        "f02": {
+          "q": "¿Se puede leer en voz alta un PDF?",
+          "a": "Sí. Se lee en voz alta a partir del texto extraído del PDF, así que lo bien que suene depende de lo limpio que salga ese texto."
+        },
+        "f03": {
+          "q": "¿Es gratis?",
+          "a": "Hay un plan gratuito, y Miembro cuesta $6 al mes. Una cuenta gratuita admite hasta cinco libros y tiene 20 horas de lectura en voz alta al mes (unas dos novelas)."
+        }
+      }
+    },
+    "cbz-comics-online": {
+      "title": "Lee cómics CBZ y CBR en línea",
+      "description": "Abre archivos de cómic CBZ y CBR sin DRM en tu navegador y léelos en cualquier dispositivo. Los cómics se leen, no tienen lectura en voz alta.",
+      "h1": "Lee cómics CBZ y CBR en tu navegador",
+      "lede": "Añade un archivo de cómic CBZ o CBR y léelo en el navegador, en el dispositivo en el que inicies sesión. Los cómics se muestran como las imágenes que son.",
+      "support": {
+        "s01": "Lectura en el navegador",
+        "s02": "Lectura en voz alta"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Páginas como imágenes",
+          "body": {
+            "p01": "Un CBZ o CBR es un conjunto de imágenes de página, y el lector las muestra tal como son. No se convierte nada en texto."
+          }
+        },
+        "s02": {
+          "heading": "Una sola estantería para todo",
+          "body": {
+            "p01": "Los cómics están en la misma biblioteca que tus ebooks, así que puedes guardarlos en un solo lugar y abrirlos en un portátil, una tableta o un teléfono."
+          }
+        },
+        "s03": {
+          "heading": "Sin lectura en voz alta",
+          "body": {
+            "p01": "La lectura en voz alta necesita texto, y un cómic son imágenes, así que los cómics se leen y no tienen lectura en voz alta. Para los ebooks, la lectura en voz alta está disponible en EPUB, MOBI, AZW3, FB2 y PDF."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "¿Puedo leer CBR además de CBZ?",
+          "a": "Sí. Los cómics CBZ y CBR se abren como imágenes."
+        },
+        "f02": {
+          "q": "¿Es gratis?",
+          "a": "Hay un plan gratuito, y Miembro cuesta $6 al mes. Una cuenta gratuita admite hasta cinco libros y tiene 20 horas de lectura en voz alta al mes (unas dos novelas)."
+        },
+        "f03": {
+          "q": "¿Los cómics tienen que estar sin DRM?",
+          "a": "Sí. Solo se abren archivos sin DRM."
+        }
+      }
+    },
+    "epub-to-audiobook": {
+      "title": "Convierte un EPUB en audiolibro",
+      "description": "Lee en voz alta cualquier ebook sin DRM con una de las 75 voces neuronales en 24 idiomas, generadas en tu propio dispositivo. Sigue el texto palabra a palabra y exporta un M4B con marcadores de capítulo.",
+      "h1": "Convierte un EPUB en audiolibro",
+      "lede": "Añade un ebook sin DRM, elige una voz y empieza. La lectura en voz alta se genera en tu propio navegador, no en nuestros servidores, y puedes empezar a escuchar antes de que el libro esté terminado.",
+      "support": {
+        "s01": "Lectura en el navegador",
+        "s02": "Lectura en voz alta con seguimiento",
+        "s03": "Exportación en un solo M4B"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Generado en tu dispositivo, no en el nuestro",
+          "body": {
+            "p01": "La voz se ejecuta en tu navegador, en el procesador de tu dispositivo, por eso la lectura en voz alta no tiene coste por carácter para nosotros (diez voces en inglés usan la tarjeta gráfica). La primera vez, el navegador descarga la voz que elegiste, normalmente de unos 63 MB; las diez voces de tarjeta gráfica comparten una única descarga de 400 MB."
+          }
+        },
+        "s02": {
+          "heading": "Escucha mientras se genera",
+          "body": {
+            "p01": "La lectura en voz alta empieza por el primer pasaje, así que puedes escuchar todo lo generado hasta ese momento mientras el resto sigue en marcha. Cuando hayan terminado unos pocos pasajes, el Estudio de audio calcula el tiempo restante según el ritmo de esa generación."
+          }
+        },
+        "s03": {
+          "heading": "Lleva el audio contigo",
+          "body": {
+            "p01": "Exporta un libro terminado como un M4B con marcadores de capítulo. Se reproduce en los reproductores de audiolibros y en VLC, incluso sin conexión. El audio guardado en nuestro servidor se reproduce en cualquier dispositivo en el que inicies sesión."
+          }
+        },
+        "s04": {
+          "heading": "Lo que necesitas",
+          "body": {
+            "p01": "Generar la lectura en voz alta necesita un navegador reciente, incluido Safari. Escuchar una lectura ya generada funciona en cualquier navegador moderno. Las 75 voces cubren 24 idiomas, incluido el inglés con acentos estadounidense y británico; las diez voces de tarjeta gráfica necesitan un navegador con WebGPU (Chrome, Edge o Safari 26 o posterior). El libro debe estar sin DRM."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "¿Cuánto tarda en generarse la lectura en voz alta?",
+          "a": "Depende de tu dispositivo, de la voz y de la extensión del libro. Cuando hayan terminado unos pocos pasajes, el Estudio de audio calcula el tiempo restante, y puedes escuchar lo generado mientras trabaja."
+        },
+        "f02": {
+          "q": "¿Por qué la lectura en voz alta es gratuita?",
+          "a": "La voz se ejecuta en tu propio dispositivo en lugar de en nuestros servidores, así que la lectura en voz alta no tiene coste por carácter para nosotros. Hay un plan gratuito, y Miembro cuesta $6 al mes. Una cuenta gratuita admite hasta cinco libros y tiene 20 horas de lectura en voz alta al mes (unas dos novelas)."
+        },
+        "f03": {
+          "q": "¿Puedo escuchar en el teléfono o en el coche?",
+          "a": "Sí. El audio guardado en el servidor se reproduce en cualquier dispositivo en el que inicies sesión, y un M4B exportado se reproduce en los reproductores de audiolibros. En teléfonos y coches que muestran información multimedia, la pantalla de bloqueo y el salpicadero muestran el libro y el capítulo."
+        },
+        "f04": {
+          "q": "¿Funcionarán mis libros de Kindle o de Amazon?",
+          "a": "No. Los libros comprados en la tienda de Kindle están bloqueados con el DRM de Amazon, y esta app solo abre archivos sin DRM. Si una tienda vende una descarga sin DRM del mismo libro, ese archivo funcionará."
+        }
+      }
+    },
+    "read-aloud-ebooks": {
+      "title": "Ebooks leídos en voz alta con resaltado de palabras",
+      "description": "Escucha cualquier ebook sin DRM leído en voz alta mientras cada palabra pronunciada se subraya en el texto. Cambia la velocidad sin cambiar el tono.",
+      "h1": "Ebooks que se leen en voz alta y siguen el texto",
+      "lede": "Pulsa reproducir y la voz lee mientras la página sigue el ritmo. La frase que se pronuncia se ilumina, la palabra que suena se subraya y el libro no se mueve.",
+      "support": {
+        "s01": "Lectura en el navegador",
+        "s02": "Seguimiento palabra a palabra",
+        "s03": "Subrayados y notas"
+      },
+      "sections": {
+        "s01": {
+          "heading": "El texto y la voz van juntos",
+          "body": {
+            "p01": "El resaltado se pinta sobre el formato propio del libro, así que nada se reajusta mientras se mueve. Tu lugar se guarda en cualquier caso, tanto si lo lees como si lo escuchas."
+          }
+        },
+        "s02": {
+          "heading": "Tu ritmo",
+          "body": {
+            "p01": "Cambia la velocidad y el tono se mantiene igual. Pausa cuando quieras y reanuda donde lo dejaste."
+          }
+        },
+        "s03": {
+          "heading": "Cualquier libro que tengas",
+          "body": {
+            "p01": "El seguimiento funciona con ebooks EPUB, MOBI, AZW3 y FB2 sin DRM, y con PDF. La Tienda tiene libros gratuitos de Project Gutenberg para probarlo."
+          }
+        },
+        "s04": {
+          "heading": "Voces y límites",
+          "body": {
+            "p01": "Hay 75 voces neuronales en 24 idiomas, y la app ofrece las que corresponden al idioma del libro. Generar la lectura en voz alta necesita un navegador reciente, incluido Safari. Escuchar una lectura ya generada funciona en cualquier navegador moderno."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "¿Puedo probarlo sin cuenta?",
+          "a": "Sí. El libro de muestra se reproduce con seguimiento y no necesita cuenta ni subir ningún archivo."
+        },
+        "f02": {
+          "q": "¿Son humanas las voces?",
+          "a": "No. Son voces de texto a voz neuronales que se ejecutan en tu navegador. No hay ningún narrador humano."
+        },
+        "f03": {
+          "q": "¿Es gratis?",
+          "a": "Hay un plan gratuito, y Miembro cuesta $6 al mes. Una cuenta gratuita admite hasta cinco libros y tiene 20 horas de lectura en voz alta al mes (unas dos novelas)."
+        }
+      }
+    }
+  }
+}

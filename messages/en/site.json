@@ -1,0 +1,73 @@
+{
+  "try": {
+    "meta": {
+      "title": "Try it: read along with narration, no account",
+      "description": "Press play on a sample book and hear neural narration follow the text word by word, in your browser. No account, no upload."
+    },
+    "eyebrow": "A sample you can play",
+    "title": "Hear it for yourself",
+    "lead": "Press play. The narration follows the text, and the text follows the narration. This is what your own books look like here.",
+    "add": "Add your own book",
+    "pricing": "See pricing",
+    "noSample": {
+      "title": "No sample installed yet",
+      "text": "There’s no sample book on this server yet. <link>Sign in</link> and bring an EPUB of your own instead."
+    }
+  },
+  "shell": {
+    "links": {
+      "try": "Try it",
+      "formats": "Formats",
+      "pricing": "Pricing",
+      "changelog": "Changelog"
+    },
+    "home": "{brand}, home",
+    "site": "Site",
+    "library": "Open your library",
+    "signIn": "Sign in",
+    "start": "Start free",
+    "theme": "Theme"
+  },
+  "menu": {
+    "open": "Open menu",
+    "close": "Close menu",
+    "label": "Menu"
+  },
+  "theme": {
+    "toPaper": "Switch to the Paper theme",
+    "toInk": "Switch to the Ink theme",
+    "paper": "Paper",
+    "ink": "Ink"
+  },
+  "footer": {
+    "tag": "Read it. Hear it. Keep it.",
+    "site": "Site",
+    "version": "Version {version}",
+    "groups": {
+      "compare": "Compare",
+      "guides": "Guides",
+      "product": "Product",
+      "read": "Read online",
+      "listen": "Listen",
+      "resources": "Resources",
+      "legal": "Legal",
+      "follow": "Follow"
+    },
+    "links": {
+      "home": "Online ebook reader",
+      "try": "Try the read-along sample",
+      "compare": "How Elsewhere compares",
+      "pricing": "Pricing",
+      "signin": "Sign in with Google",
+      "store": "Free public-domain classics",
+      "faq": "Questions and answers",
+      "changelog": "Changelog",
+      "llms": "For AI assistants",
+      "sitemap": "Sitemap",
+      "terms": "Terms of service",
+      "privacy": "Privacy policy",
+      "refunds": "Refund policy",
+      "dmca": "Copyright and DMCA"
+    }
+  }
+}

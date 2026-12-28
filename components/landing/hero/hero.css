@@ -1,0 +1,27 @@
+/* The hero (LandingHero.tsx). Imported by the component, like stage.css.
+
+   The spec strip is one grid of ruled cells. Ten items, so two columns on a
+   phone and five on a wide screen both fill every row: no orphan on the
+   last line. The rules are the grid's own gap showing the rule colour
+   through, so a cell never draws a double line against its neighbour. */
+.hero-spec {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  border: 1px solid var(--rule);
+}
+@media (min-width: 64rem) {
+  .hero-spec {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+.hero-spec > li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--ground);
+  text-align: center;
+}

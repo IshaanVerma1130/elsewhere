@@ -1,0 +1,68 @@
+{
+  "band": {
+    "aria": "云端存储：已存储 {stored}，已预留 {reserved}，可用 {free}，共 {quota}",
+    "legend": "已存储 {stored} · 已预留 {reserved} · 可用 {free}",
+    "of": "共 {quota}",
+    "needs": "需要 {needed} · 可用 {free}。需释放 {short} 才能移动。<link>查看哪些内容占用了空间</link>"
+  },
+  "home": {
+    "legend": "这本书的音频存放在哪里",
+    "cloud": "云端",
+    "device": "此设备"
+  },
+  "roll": {
+    "passage": "段落 {number}"
+  },
+  "transfer": {
+    "block": {
+      "noReservation": "目前没有为上传预留任何空间。",
+      "noHome": "这本书目前没有可以保存新音频的位置。",
+      "wrongDevice": "此设备并非持有预留的设备。",
+      "reservationExceeded": "这本书已超出为其预留的空间。",
+      "incomplete": "部分段落未能送达服务器，且已不在此浏览器中，无法重新发送。",
+      "generic": "此次移动已停止。请稍后再试。"
+    },
+    "doneUp": "已存入云端。在你登录的任何设备上都可以播放。",
+    "doneDown": "已在此设备上。仅可在此播放。",
+    "resuming": "{count, plural, other {正在继续 · 剩余 # 段}}",
+    "headingDown": "正在移动到此设备",
+    "headingCloud": "正在移动到云端",
+    "headingUp": "正在上传",
+    "bytesOf": "{done} / {total}",
+    "progressBytes": "{heading} · {done} / {total}",
+    "progressBytesEta": "{heading} · {done} / {total} · 约剩 {minutes} 分钟",
+    "progressPassages": "{heading} · {count, plural, other {已发送 # 段}}",
+    "waiting": "正在等待连接",
+    "freeUp": "释放空间",
+    "keepingHere": "正在保留在此处…",
+    "keepOnDevice": "保留在此设备上",
+    "cancelUp": "取消 · 书籍将保留在此设备上",
+    "cancelDown": "取消 · 书籍将保留在云端",
+    "dismiss": "关闭"
+  },
+  "backup": {
+    "waitStop": "请先停止生成音频。",
+    "waitTransfer": "请等待当前传输完成。",
+    "noAudio": "此浏览器中还没有这本书的音频。",
+    "makeFailed": "无法创建备份。",
+    "claimBusy": "音频已在此浏览器中恢复，但这本书正在别处移动或生成，因此此浏览器无法成为它的存放位置。待该操作完成后再认领即可。",
+    "claimFailed": "音频已在此浏览器中恢复，但无法将其设为这本书的存放位置。请重新认领。",
+    "cannotStore": "此浏览器无法存储音频。",
+    "notBackup": "此文件不是音频备份。",
+    "checkFailed": "恢复前无法检查这本书。没有写入任何内容。",
+    "wrongBook": "此备份属于《{title}》，而不是这本书。",
+    "noMatch": "此备份中没有任何内容与这本书的段落匹配。",
+    "heldFailed": "无法检查此浏览器中已有的内容。没有写入任何内容。",
+    "stoppedPartway": "恢复中途停止。已写入的内容会保留；请再试一次以完成恢复。",
+    "collecting": "正在收集 · {done} / {total}",
+    "save": "保存备份",
+    "restore": "从备份恢复",
+    "note": "仅限这本书，仅限此账户。不会恢复你已删除的书籍。",
+    "confirmNamed": "此浏览器将成为这本书的存放位置；{device} 将不再用于此书。",
+    "confirmUnnamed": "此浏览器将成为这本书的存放位置；另一个浏览器将不再用于此书。",
+    "chooseFile": "选择备份文件…",
+    "neverMind": "算了",
+    "restoring": "正在恢复 · {done} / {total}",
+    "claimHome": "将此浏览器认领为存放位置"
+  }
+}

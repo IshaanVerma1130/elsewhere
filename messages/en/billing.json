@@ -1,0 +1,37 @@
+{
+  "paymentFailed": {
+    "message": "Your last payment did not go through, so your account is on the Free limits for now. Update your card and Member returns once the payment is collected. Nothing is removed while Paddle retries.",
+    "updateCard": "Update card"
+  },
+  "welcome": {
+    "signedOut": "<link>Sign in again</link> to see your membership.",
+    "member": "Welcome — your shelf has no limit now. Your plan, card and invoices are under <link>Membership and billing</link>.",
+    "slow": "Your membership is still being confirmed. This page will update.",
+    "waiting": "Thanks. We're confirming your membership with Paddle — this page will update."
+  },
+  "limit": {
+    "allowanceHours": "{hours, plural, one {# hour} other {# hours}}",
+    "allowanceMinutes": "{minutes, plural, one {# minute} other {# minutes}}",
+    "stopped": {
+      "books": "{count, plural, one {Your shelf holds # book on Free.} other {Your shelf holds # books on Free.}}",
+      "booksFull": "Your shelf is full.",
+      "hours": "You’ve used this month’s {allowance} of narration.",
+      "hoursUsed": "You’ve used this month’s narration hours.",
+      "cloud": "Your {quota} of cloud audio is full.",
+      "cloudFull": "Your cloud audio is full."
+    },
+    "forward": {
+      "books": "Delete a finished book to add another.",
+      "hours": "Your hours reset on {date}. Everything made so far is saved.",
+      "hoursFirst": "Your hours reset on the 1st. Everything made so far is saved.",
+      "cloud": "Free up space in <link>Account</link>, or keep this book’s audio on this device."
+    },
+    "title": "You’ve reached a limit",
+    "offer": {
+      "cloud": "Members get 20 GB. $6/month, or $60/year.",
+      "unlimited": "Members have no limit. $6/month, or $60/year.",
+      "become": "Become a member",
+      "notNow": "Not now"
+    }
+  }
+}

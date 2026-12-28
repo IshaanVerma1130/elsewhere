@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "账户"
+  },
+  "page": {
+    "title": "账户"
+  },
+  "meters": {
+    "narration": "本月朗读",
+    "cloud": "云端音频",
+    "books": "书",
+    "noLimit": "不限",
+    "minutesShort": "{minutes} 分钟",
+    "hoursShort": "{hours} 小时",
+    "hoursMinutesShort": "{hours} 小时 {minutes} 分钟",
+    "minutesSpoken": "{minutes, plural, other {# 分钟}}",
+    "hoursSpoken": "{hours, plural, other {# 小时}}",
+    "hoursMinutesSpoken": "{hours, plural, other {# 小时}} {minutes, plural, other {# 分钟}}",
+    "narrationSpoken": "{used} / {limit}",
+    "cloudValue": "{used} / {quota} GB",
+    "cloudSpoken": "{single, select, yes {已用 {used}，共 {quota} GB} other {已用 {used}，共 {quota} GB}}",
+    "booksSpoken": "{count, plural, other {# 本书}}",
+    "booksOfSpoken": "{count} / {limit, plural, other {# 本书}}"
+  },
+  "heading": {
+    "free": "免费",
+    "member": "会员",
+    "freePaused": "{interval, select, year {免费 · 年付会员资格已暂停} other {免费 · 月付会员资格已暂停}}",
+    "memberPaused": "{interval, select, year {会员 · 年付 · 已暂停} other {会员 · 月付 · 已暂停}}",
+    "memberInterval": "{interval, select, year {会员 · 年付} other {会员 · 月付}}"
+  },
+  "standing": {
+    "memberLimits": "你的账户享有会员限额。",
+    "free": "你目前使用免费方案。",
+    "endsOn": "你的会员资格将于 {date} 结束。在此之前，你可以继续使用全部功能。",
+    "pastDue": "你最近一次付款未能成功，因此目前使用免费方案的限额。请更新银行卡，付款成功后会员资格会恢复。",
+    "paused": "你的会员资格已暂停。请写信至 {email}，我们会为你恢复。",
+    "subscriptionEndedOn": "你的订阅已于 {date} 结束。你的账户仍保留会员限额。",
+    "subscriptionEnded": "你的订阅已结束。你的账户仍保留会员限额。",
+    "membershipEndedOn": "你的会员资格已于 {date} 结束。你现在使用免费方案。",
+    "membershipEnded": "你的会员资格已结束。你现在使用免费方案。",
+    "renewsFor": "将于 {date} 续费，金额 {amount}。",
+    "renews": "将于 {date} 续费。",
+    "active": "你的会员资格有效。"
+  },
+  "freeLimits": "{books, plural, other {# 本书}}，每月 {hours} 小时朗读，以及 {gb} GB 云端音频",
+  "upsell": "会员对书籍数量和朗读时长没有上限，也能在云端保存更多音频。",
+  "become": "成为会员",
+  "becomeAgain": "重新成为会员",
+  "paymentMethod": {
+    "title": "付款方式",
+    "card": "{brand} 尾号 {last4}，有效期至 {expiry}。",
+    "cardExpired": "{brand} 尾号 {last4}，已于 {expiry} 过期。",
+    "updateHint": "请更新银行卡，以便下一次付款能够成功。",
+    "none": "我们没有保存任何银行卡。",
+    "update": "更新银行卡",
+    "loadFailed": "暂时无法加载你的银行卡和付款信息。请刷新后重试。"
+  },
+  "payments": {
+    "title": "付款记录",
+    "intro": "Paddle 是我们的经销商，会把每张收据发送到你的邮箱。如对某笔扣款有疑问，请联系 <mail>{email}</mail>，或查看<support>支持</support>页面。<refunds>退款政策</refunds>说明了哪些情况可以申请退款。",
+    "empty": "暂无付款记录。",
+    "pending": "处理中",
+    "invoice": "发票",
+    "status": {
+      "paid": "已付款",
+      "due": "待付款",
+      "failed": "失败"
+    }
+  },
+  "billing": {
+    "title": "账单"
+  },
+  "cancel": {
+    "heading": "取消",
+    "endsOn": "你的会员资格将于 {date} 结束。在此之前，你可以继续使用全部功能。",
+    "endsOnLastDay": "你的会员资格将在你已付费的最后一天结束。在此之前，你可以继续使用全部功能。",
+    "keeping": "保留中…",
+    "keep": "保留我的会员资格",
+    "keepFailed": "暂时无法保留你的会员资格。请稍后再试。",
+    "intro": "你可以随时取消。在你已付费的期限结束前，你都将保留会员权益。",
+    "cancel": "取消会员资格",
+    "title": "要取消你的会员资格吗？",
+    "keepUntil": "你可以使用会员权益直至 {date}。",
+    "keepUntilEnd": "你可以使用会员权益，直至你已付费的期限结束。",
+    "afterwards": "之后，你的账户将恢复为免费方案：{limits}。那一天不会删除任何内容。在删除任何内容之前，我们会先发邮件通知你，并且你有 14 天的时间重新开通。如果你没有这样做，超出免费方案范围的书籍，以及其余书籍的云端音频，将被删除。你在设备上为所保留书籍保存的音频，永远不会被触碰。",
+    "export": "如需保留你制作的音频，请先从书籍的音频工作室中导出。",
+    "paddleOpen": "Paddle 已在另一个标签页中打开。请在那里完成操作后返回此处，本页面会自动更新。",
+    "paddleOpens": "Paddle 会在新标签页中打开。完成后请返回此处，本页面会自动更新。",
+    "opening": "正在打开…",
+    "continue": "继续取消",
+    "openFailed": "暂时无法打开取消页面。请稍后再试。"
+  },
+  "changePlan": {
+    "failed": "暂时无法计算差额。请稍后再试。",
+    "switchFailed": "暂时无法切换你的方案。请稍后再试。",
+    "confirmFailed": "无法确认切换。请刷新页面，查看你当前使用的方案。",
+    "introYearly": "你按年付费。你可以改为按月付费。",
+    "introMonthly": "你按月付费。按年付费，全年的费用更低。",
+    "switchToYearly": "切换为年付",
+    "switchToMonthly": "切换为月付",
+    "titleYearly": "要切换为年付吗？",
+    "titleMonthly": "要切换为月付吗？",
+    "loading": "正在计算差额…",
+    "done": "{plan, select, year {已完成。你的方案正在切换为年付，本页面稍后会更新。} other {已完成。你的方案正在切换为月付，本页面稍后会更新。}}",
+    "charged": "今天将向你扣费 {amount}。",
+    "credited": "{amount} 已计入你的账户。",
+    "nothingCharged": "今天不会扣费。",
+    "unusedCredited": "你当前方案中未使用的时间会优先计入抵扣，因此你不会重复付费。",
+    "creditNote": "抵扣金额将用于你之后的付款，不会退还到你的银行卡。",
+    "nextBills": "{plan, select, year {你的年付方案将于 {date} 再次扣费。} other {你的月付方案将于 {date} 再次扣费。}}",
+    "limitsUnchanged": "你的会员限额不会改变。如果银行卡被拒付，任何内容都不会改变。",
+    "switching": "切换中…",
+    "close": "关闭",
+    "notNow": "暂不"
+  },
+  "portal": {
+    "opening": "正在打开…",
+    "failed": "暂时无法打开。请稍后再试。"
+  },
+  "refund": {
+    "rateLimited": "你刚刚发送了多次请求。请几分钟后再试。",
+    "failed": "无法发送你的请求。请稍后再试。",
+    "request": "申请退款",
+    "sent": "已发送。我们会通过 {email} 回复你。你的账户目前尚未发生任何变化。",
+    "intro": "你可以在<b>首次付款后 14 天内</b>申请。如果获得批准，会员资格将立即结束，你的账户将恢复为免费方案的限额。如果你不确定，请先阅读<link>退款政策</link>。",
+    "reasonLabel": "有什么需要我们知道的吗？（选填）",
+    "sending": "发送中…",
+    "send": "发送请求",
+    "close": "关闭",
+    "notNow": "暂不"
+  },
+  "session": {
+    "title": "会话",
+    "body": "在此设备上生成的音频会在你退出登录后保留在此浏览器中。你在同一浏览器中重新登录后，即可再次访问。"
+  }
+}

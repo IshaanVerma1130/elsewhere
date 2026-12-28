@@ -1,0 +1,1090 @@
+{
+  "v5": {
+    "accents": {
+      "US": "US",
+      "UK": "UK",
+      "femaleHigh": "weiblich · hoch",
+      "femaleLow": "weiblich · tief",
+      "maleMid": "männlich · mittel"
+    },
+    "book": {
+      "labels": {
+        "lit": "Ein aufgeschlagenes Buch; der gesprochene Satz leuchtet, und das aktuelle Wort ist unterstrichen",
+        "maths": "Ein aufgeschlagenes Lehrbuch mit der vollständigen quadratischen Formel",
+        "code": "Ein aufgeschlagenes Buch mit einer Python-Funktion und einer kleinen Tabelle, gesetzt wie im Druck",
+        "notes": "Ein aufgeschlagenes Buch mit einem markierten Satz und einer daneben geschriebenen Notiz"
+      },
+      "pause": "Das Beispiel-Vorlesen pausieren",
+      "play": "Das Beispiel-Vorlesen abspielen"
+    },
+    "voices": {
+      "group": "Stimmproben",
+      "play": "Eine Probe von {name} abspielen, {accent}-Akzent",
+      "stop": "Die Probe von {name} stoppen, {accent}-Akzent"
+    },
+    "member": {
+      "billingPeriod": "Abrechnungszeitraum",
+      "monthly": "Monatlich",
+      "yearly": "Jährlich",
+      "title": "Mitglied",
+      "priceMonthly": "{price}<small> im Monat</small>",
+      "priceYearly": "{price}<small> im Jahr</small>",
+      "subMonthly": "Oder {price} im Jahr: zwei Monate gratis",
+      "subYearly": "Zwei Monate gratis, verglichen mit {price} im Monat",
+      "payMonthly": "Monatlich zahlen",
+      "payYearly": "Jährlich zahlen",
+      "comingSoon": "Demnächst verfügbar"
+    },
+    "pricing": {
+      "title": "Kostenlos, bis Ihr Regal zu groß wird.",
+      "lead": "Der kostenlose Tarif umfasst fünf Bücher und zwanzig Stunden Vorlesen im Monat. Mitglied hebt beide Grenzen auf.",
+      "fine": "Siehe <link>Erstattungsrichtlinie</link>. Preise in US-Dollar. Werte können je nach Standort abweichen.",
+      "free": {
+        "title": "Kostenlos",
+        "price": "$0",
+        "sub": "Zum Ausprobieren bei einem Buch, das Sie lieben",
+        "start": "Kostenlos starten",
+        "f1": "5 Bücher in Ihrem Regal",
+        "f2": "20 Stunden Vorlesen im Monat",
+        "f3": "1 GB Audio in der Cloud",
+        "f4": "Jede Stimme und jedes Format sowie der M4B-Export"
+      },
+      "member": {
+        "f1": "Unbegrenzt viele Bücher",
+        "f2": "Unbegrenztes Vorlesen",
+        "f3": "20 GB Audio in der Cloud",
+        "f4": "Dieselben Stimmen, Formate und derselbe Export"
+      }
+    },
+    "shelves": {
+      "title": "Gratis-Bücher nach Thema.",
+      "lead": "Die Leselisten von Project Gutenberg, von Tieren und Kriminalfällen bis zu Kriegen und Wissenschaft. Öffne eine und füge ein Buch deiner Bibliothek hinzu.",
+      "all": "Alle Leselisten ansehen"
+    },
+    "faq": {
+      "title": "Fragen und Antworten.",
+      "lead": "Formate, Vorlesen im Browser, Offline-Wiedergabe und Datenschutz."
+    },
+    "closing": {
+      "line": "Fügen Sie ein EPUB hinzu oder beginnen Sie mit einem kostenlosen Klassiker, und drücken Sie auf Abspielen.",
+      "title": "Öffnen Sie ein Buch, das Ihnen bereits gehört.",
+      "start": "Kostenlos mit dem Lesen beginnen",
+      "sample": "Oder hören Sie zuerst eine Probe, ohne Anmeldung",
+      "chips": {
+        "free": "Kostenloser Tarif",
+        "noCard": "Keine Karte nötig",
+        "onDevice": "Auf Ihrem eigenen Gerät vorgelesen"
+      }
+    },
+    "header": {
+      "links": {
+        "why": "Warum",
+        "features": "Funktionen",
+        "how": "So funktioniert’s",
+        "store": "Store",
+        "pricing": "Preise",
+        "faq": "FAQ",
+        "changelog": "Changelog"
+      },
+      "nav": "Startseite",
+      "toPaper": "Zum Papier-Hintergrund wechseln",
+      "toInk": "Zum Tinten-Hintergrund wechseln",
+      "paper": "Papier",
+      "ink": "Tinte",
+      "signIn": "Anmelden",
+      "start": "Kostenlos starten",
+      "theme": "Design"
+    },
+    "chapters": {
+      "hero": {
+        "title": "Lesen Sie die Bücher, die Ihnen gehören. Hören Sie sie. Behalten Sie das Hörbuch.",
+        "lead": "Fügen Sie ein DRM-freies EPUB hinzu, das Sie bereits besitzen. Elsewhere liest es Ihnen in Ihrem Browser vor, und die Seite folgt der Stimme Wort für Wort. Ist es fertig, exportieren Sie es als ein einziges M4B-Hörbuch mit Kapiteln.",
+        "start": "Kostenlos mit dem Lesen beginnen",
+        "how": "Ansehen, wie es funktioniert",
+        "fine": "Lesen, Vorlesen und Zuhören funktionieren auf jedem Gerät, auch auf Smartphone und Tablet."
+      },
+      "limits": {
+        "title": "Was Elsewhere nicht ist.",
+        "items": {
+          "drm": "Es öffnet nur DRM-freie Bücher. Ein im Kindle-Shop gekauftes Buch lässt sich nicht öffnen.",
+          "voices": "Stimmen in anderen Sprachen als Englisch lesen Zahlen und Abkürzungen so vor, wie sie geschrieben stehen.",
+          "ai": "Die Stimme ist eine KI-Stimme, kein menschlicher Sprecher.",
+          "connection": "Die App selbst braucht eine Verbindung. Ein exportiertes M4B spielt offline ab."
+        },
+        "faq": "Mehr dazu in den Fragen weiter unten."
+      },
+      "why": {
+        "title": "Ihren Büchern fehlt der Sprecher.",
+        "body": "Ein EPUB ist ein fertiges Buch, und niemand liest es vor. Wurde jemals ein Hörbuch aufgenommen, müssen Sie das Buch ein zweites Mal kaufen, um es zu hören. Und viele Vorlesewerkzeuge überspringen die Formeln.",
+        "answer": "Elsewhere liest die Datei, die Sie bereits haben, mit einer Stimme, die auf Ihrem eigenen Gerät erzeugt wird, und hält die Seite im Gleichklang damit."
+      },
+      "maths": {
+        "title": "Formeln werden der Reihe nach vorgelesen.",
+        "body": "Eine Formel im Buch wird als der Satz vorgelesen, der sie ist, an ihrer Stelle im Text, während die Seite Schritt hält.",
+        "spoken": "“x equals minus b, plus or minus the square root of b squared minus four a c, all over two a.”",
+        "footer": "Ein Beispiel-Vorlesen der Formel auf der Seite."
+      },
+      "code": {
+        "title": "Code und Tabellen behalten ihre Form.",
+        "body": "Ein Codeblock wird wie gedruckt gesetzt, in einem eigenen Block. Eine Tabelle bleibt eine Tabelle. Tippen Sie auf eine Abbildung, um sie genauer anzusehen, und kehren Sie dann direkt zu Ihrem Satz zurück."
+      },
+      "export": {
+        "title": "Behalten Sie es als Hörbuch.",
+        "body": "Ist ein Buch vorgelesen, können Sie das <epub>EPUB in ein Hörbuch verwandeln</epub>, das Ihnen bleibt: eine einzige M4B-Datei mit Kapitelmarken. Sie öffnet sich in jeder Hörbuch-App und spielt offline ab. Der Export ist in jedem Tarif enthalten.",
+        "chapter": "Kapitel {n}",
+        "footer": "Ein Beispiel für die Kapitelliste, wie eine Hörbuch-App sie zeigt."
+      },
+      "voices": {
+        "title": "Hören Sie eine Stimme, bevor Sie beginnen.",
+        "body": "75 Stimmen in 24 Sprachen werden auf Ihrem eigenen Gerät erzeugt: 25 auf Englisch, amerikanisch und britisch, männlich und weiblich, und 50 weitere in 23 anderen Sprachen. Probieren Sie hier drei davon aus; jede Stimme behält ihr eigenes Audio, sodass Sie ohne Verlust zurückwechseln können."
+      },
+      "notes": {
+        "title": "Notizen, die mit Ihnen gehen.",
+        "body": "Markieren Sie eine Zeile und schreiben Sie daneben. Ihre Markierungen, Notizen und genaue Leseposition werden bei Ihrem Konto gespeichert, sodass sie auf jedem Gerät verfügbar sind, auf dem Sie sich anmelden.",
+        "marksLabel": "Fünf Markierungsfarben, eine Unterstreichung und eine Notiz",
+        "marks": "Fünf Farben, eine Unterstreichung oder eine Notiz."
+      },
+      "rest": {
+        "title": "Auch im Leser.",
+        "boundClassic": "Ein gebundener Klassiker",
+        "index": {
+          "formats": {
+            "term": "Formate",
+            "text": "EPUB, MOBI, AZW3, FB2 und PDF, sowie CBZ oder CBR als Comics, die gelesen und nicht vorgelesen werden."
+          },
+          "freeBooks": {
+            "term": "Kostenlose Bücher",
+            "text": "Project Gutenberg, direkt in der App. Fügen Sie eines hinzu und hören Sie innerhalb einer Minute zu."
+          },
+          "place": {
+            "term": "Ihre Leseposition",
+            "text": "Der genaue Satz, auf Ihrem Laptop, Ihrem iPad und Ihrem Smartphone."
+          },
+          "views": {
+            "term": "Drei Ansichten",
+            "text": "Überall scrollen, Seite für Seite blättern oder auf einem größeren Bildschirm eine Doppelseite öffnen."
+          }
+        }
+      }
+    },
+    "how": {
+      "title": "Von der Datei zum Hörbuch in vier Schritten.",
+      "lead": "Beginnen Sie mit einem kostenlosen Klassiker oder einer eigenen DRM-freien Datei.",
+      "steps": {
+        "add": {
+          "title": "Ein Buch hinzufügen",
+          "text": "Wählen Sie im Store einen kostenlosen Klassiker, oder ziehen Sie ein eigenes EPUB hierher.",
+          "tag": "Bibliothek"
+        },
+        "voice": {
+          "title": "Eine Stimme wählen",
+          "text": "Hören Sie eine Probe, legen Sie fest, wo das Audio gespeichert wird, und drücken Sie auf Starten.",
+          "tag": "Audio Studio"
+        },
+        "make": {
+          "title": "Vorlesen lassen",
+          "text": "Das Audio wird in Ihrem Browser erzeugt. Nach etwa einer Minute können Sie zuhören, während der Rest noch erzeugt wird. Die zehn Grafikkarten-Stimmen brauchen beim ersten Mal etwas länger, bis ihr 400-MB-Modell heruntergeladen ist.",
+          "tag": "Erzeugung der Stimme"
+        },
+        "read": {
+          "title": "Mitlesen",
+          "text": "Drücken Sie auf Abspielen. Der gesprochene Satz leuchtet, das Wort ist unterstrichen, und die Seite bewegt sich nicht.",
+          "tag": "Leser"
+        }
+      },
+      "scenes": {
+        "addToLibrary": "Zur Bibliothek hinzufügen",
+        "drop": "Oder legen Sie hier Ihr eigenes EPUB ab.",
+        "chooseVoice": "Eine Stimme wählen",
+        "whereKept": "Wo das Audio gespeichert wird",
+        "onDevice": "Auf diesem Gerät",
+        "onDeviceNote": "Kostenlos · wird nur in diesem Browser abgespielt",
+        "inAccount": "In meinem Konto",
+        "inAccountNote": "Auf jedem Gerät anhören",
+        "start": "Starten",
+        "making": "Audio wird erzeugt",
+        "progress": "38 Prozent des Audios sind erzeugt",
+        "fact": "Beginnt am Anfang des Buches, sodass Sie nach etwa einer Minute zuhören können. Lassen Sie diesen Tab offen, während es arbeitet.",
+        "ready": "Bereit"
+      }
+    },
+    "platforms": {
+      "title": "Auf dem Bildschirm, den Sie schon haben.",
+      "lead": "Smartphone, Tablet oder Laptop: derselbe Leser, dasselbe Vorlesen, und Ihre Leseposition folgt Ihnen.",
+      "laptopTitle": "Das Beispielbuch im Leser auf einem Laptop",
+      "tabletTitle": "Das Beispielbuch im Leser auf einem Tablet",
+      "phoneTitle": "Das Beispielbuch im Leser auf einem Smartphone",
+      "laptop": "Laptop",
+      "tablet": "Tablet",
+      "phone": "Smartphone",
+      "systems": "Systeme",
+      "browsers": "Browser",
+      "note": "Am besten in Chrome und Safari, wo Sie es außerdem auf Ihrem Startbildschirm oder Desktop installieren können. Das Vorlesen wird im Browser auf dem Gerät selbst erzeugt."
+    }
+  },
+  "meta": {
+    "title": "{brand} · Ein DRM-freies EPUB als Hörbuch zum Mitlesen",
+    "description": "Fügen Sie ein DRM-freies EPUB hinzu, das Sie besitzen, und lesen Sie mit, während die Seite einer KI-Stimme Wort für Wort folgt. Exportieren Sie das fertige Buch als ein M4B-Hörbuch mit Kapiteln.",
+    "ogDescription": "Lesen Sie ein DRM-freies EPUB, das Sie besitzen, zum Mithören: Die Seite folgt der Stimme Wort für Wort. Exportieren Sie das fertige Buch als ein M4B-Hörbuch mit Kapiteln.",
+    "twitterDescription": "Lesen Sie die Bücher, die Ihnen gehören, hören Sie mit und exportieren Sie ein M4B-Hörbuch mit Kapiteln. Nur DRM-freie Bücher."
+  },
+  "faq": {
+    "eyebrow": "Klare Antworten",
+    "title": "Häufig gestellte Fragen",
+    "items": {
+      "i01": {
+        "q": "Kann ich EPUB kostenlos online lesen?",
+        "a": "Ja, es gibt einen kostenlosen Tarif. Melden Sie sich mit Google an und öffnen Sie ein EPUB in Ihrem Browser, ohne etwas installieren zu müssen. Jedes kostenlose Konto umfasst bis zu fünf Bücher und hat ein monatliches Vorlesekontingent, und Mitglied kostet $6 im Monat. Der Store braucht zum Stöbern kein Konto."
+      },
+      "i02": {
+        "q": "Wie mache ich aus einem E-Book ein Hörbuch?",
+        "a": "Fügen Sie ein DRM-freies E-Book hinzu, wählen Sie im Audio Studio eine von 75 neuronalen Stimmen und starten Sie. Das Vorlesen wird in Ihrem eigenen Browser erzeugt, Sie können mithören, während es entsteht, und das fertige Buch als ein M4B-Hörbuch mit Kapitelmarken exportieren."
+      },
+      "i03": {
+        "q": "Welche Bücher kann ich lesen?",
+        "a": "Jedes DRM-freie EPUB, MOBI, AZW3 oder FB2 sowie PDFs oder CBZ- und CBR-Comics. Comics werden gelesen, nicht vorgelesen. Der Store enthält die kostenlosen, gemeinfreien Bücher von Project Gutenberg."
+      },
+      "i04": {
+        "q": "Kann ich MOBI-, AZW3- oder FB2-Dateien lesen?",
+        "a": "Ja. MOBI-, AZW3- (und AZW-) sowie FB2- (und FBZ-) Dateien öffnen sich genauso wie ein EPUB, solange sie DRM-frei sind."
+      },
+      "i05": {
+        "q": "Kann ich PDFs und Comics lesen?",
+        "a": "Ja. Ein PDF liest sich wie ein E-Book, aus dem Text seiner Seiten. CBZ- und CBR-Comics werden als Bilder geöffnet und nicht vorgelesen."
+      },
+      "i06": {
+        "q": "Funktionieren meine Kindle- oder Amazon-Bücher?",
+        "a": "Nein. Kindle-Bücher sind mit Amazon-DRM gesperrt, und diese App öffnet nur DRM-freie Dateien. Bietet ein Shop einen DRM-freien Download desselben Buches an, funktioniert diese Datei. Der Leitfaden zum <guide>Finden DRM-freier E-Books</guide> sagt, wo Sie suchen können."
+      },
+      "i07": {
+        "q": "Welche Stimmen und Sprachen gibt es?",
+        "a": "Es gibt 75 neuronale Stimmen in 24 Sprachen. Englisch hat 25, mit US- und UK-Akzent, männlich und weiblich. Die übrigen 50 sprechen Bulgarisch, Bengalisch, Katalanisch, Tschechisch, Deutsch, Griechisch, Spanisch, Estnisch, Finnisch, Französisch, Ungarisch, Italienisch, Kasachisch, Nepalesisch, Niederländisch, Norwegisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Slowakisch, Schwedisch und Ukrainisch. Die App erkennt die Sprache Ihres Buchs und bietet die passenden Stimmen an. Zehn der englischen Stimmen laufen auf der Grafikkarte eines Computers und brauchen einen Browser mit WebGPU (Chrome, Edge oder Safari ab 26); alle anderen laufen auf jedem Gerät. In anderen Sprachen als Englisch werden Zahlen und Abkürzungen so gelesen, wie sie geschrieben stehen."
+      },
+      "i08": {
+        "q": "Mit welchen Browsern kann ich das Vorlesen erzeugen?",
+        "a": "Das Vorlesen wird in Ihrem eigenen Browser erzeugt, daher braucht es einen aktuellen Browser. Es läuft auf Ihrem eigenen Gerät, damit der Bildschirm während der Arbeit flüssig bleibt: bei den meisten Stimmen auf dem Prozessor, bei zehn englischen Stimmen auf der Grafikkarte. Lesen und Zuhören funktionieren in jedem modernen Browser."
+      },
+      "i09": {
+        "q": "Muss ich etwas installieren?",
+        "a": "Nein. Die App läuft im Browser. Beim ersten Erzeugen eines Vorlesens lädt der Browser die gewählte Stimme herunter, in der Regel etwa 63 MB; die zehn Grafikkarten-Stimmen teilen sich einen einzigen Download von 400 MB. Sie können die App außerdem auf Ihrem Startbildschirm oder Desktop hinzufügen."
+      },
+      "i10": {
+        "q": "Wie lange dauert das Erzeugen eines Vorlesens?",
+        "a": "Das hängt von Ihrem Gerät, der Stimme und der Länge des Buches ab. Sobald einige Abschnitte fertig sind, schätzt das Audio Studio die verbleibende Zeit anhand des Tempos dieses Durchlaufs. Sie können alles bisher Erzeugte anhören, während es arbeitet."
+      },
+      "i11": {
+        "q": "Funktioniert es offline?",
+        "a": "Nein, die App selbst braucht eine Verbindung, sowohl um Ihre Bibliothek zu öffnen als auch um auf dem Server gespeicherte Audios abzuspielen. Ein Buch, das als eine M4B-Datei exportiert wurde, spielt offline in jedem Hörbuch-Player und in VLC ab."
+      },
+      "i12": {
+        "q": "Wo sind meine Bücher, Notizen und Audios gespeichert?",
+        "a": "Die Stimme wird auf Ihrem Gerät erzeugt. Der Text Ihres Buchs, Ihre Markierungen, Notizen und Ihre Leseposition werden bei Ihrem Konto gespeichert und folgen Ihnen daher auf jedes Gerät, auf dem Sie sich anmelden; die ursprüngliche Datei wird nicht aufbewahrt. Das Audio jedes Buchs liegt an genau einem Ort: auf dem Server (der Standard, wenn es passt, bis zu 1 GB pro Konto im kostenlosen Tarif) oder auf einem bestimmten Browser und Gerät."
+      },
+      "i13": {
+        "q": "Sind meine Daten privat?",
+        "a": "Ihr Konto enthält den Text Ihrer Bücher, Ihre Markierungen und Notizen, Ihre Leseposition sowie alle Audios, die Sie auf dem Server behalten. Wir setzen keine Werbe- oder Analyse-Tracker ein, verkaufen Ihre Daten nicht und verwenden Ihre Bücher nicht, um ein Modell zu trainieren. In den Einstellungen können Sie Ihr Konto exportieren, also Buchtext, Leseposition und Markierungen, oder Ihr Konto löschen. Audios sind nicht im Export enthalten, und ein Audio, das in einem Browser gespeichert ist, bleibt auf diesem Gerät."
+      },
+      "i14": {
+        "q": "Kann ich auf dem Smartphone, im Auto oder auf einem anderen Gerät zuhören?",
+        "a": "Ja. Auf dem Server gespeichertes Audio spielt auf jedem Gerät ab, auf dem Sie sich anmelden, und Audio, das in einem Browser liegt, spielt nur dort ab. Um ein Buch zu übertragen oder im Auto zu hören, exportieren Sie es als eine M4B-Datei mit Kapitelmarken. Smartphones und Autos, die Medieninformationen anzeigen, zeigen das Buch und das Kapitel auf dem Sperrbildschirm oder dem Armaturenbrett an, und deren Tasten für Wiedergabe, Überspringen und Kapitel funktionieren."
+      },
+      "i16": {
+        "q": "Warum enthält der kostenlose Tarif das Vorlesen?",
+        "a": "Die Stimme läuft auf Ihrem eigenen Gerät statt auf unseren Servern, daher fallen für uns keine Kosten pro Zeichen für die Stimme an. Der kostenlose Tarif enthält 20 Stunden Vorlesen im Monat, etwa zwei Romane. Ein Buch in einer anderen Stimme erneut zu erzeugen, verbraucht ebenfalls diese Stunden."
+      },
+      "i17": {
+        "q": "Was unterscheidet Elsewhere von Speechify, ElevenReader oder Kindle?",
+        "a": "Elsewhere erzeugt die Stimme auf Ihrem Gerät und exportiert ein fertiges Buch als eine M4B-Datei, die in jeder Hörbuch-App offline abspielt. Die Offline-Downloads von ElevenReader bei Ultra lassen sich nicht aus der App exportieren, und das Offline-Vorlesen von Speechify nutzt seine Stimmen auf dem iPhone. Der Assistive Reader von Kindle listet Ihre eigenen Dokumente nicht auf. ElevenReader nennt über 1.000 Stimmen in 32 Sprachen und Speechify bei Premium über 1.000 Stimmen in über 60 Sprachen, hier sind es 75 Stimmen in 24 Sprachen. Ob die anderen Formeln vorlesen, ist nicht bestätigt. Der Vergleich auf listenelsewhere.com/#compare nennt zu jeder Aussage eine Quelle, Stand November 2026."
+      }
+    }
+  },
+  "formatPage": {
+    "sample": "Beispiel anhören, ohne Konto",
+    "own": "Mit Ihrem eigenen Buch beginnen",
+    "support": "Was Sie bekommen",
+    "status": {
+      "yes": "Ja",
+      "no": "Nicht verfügbar"
+    },
+    "questions": "Fragen",
+    "related": "Verwandt",
+    "also": "Außerdem",
+    "store": "Den kostenlosen Store durchstöbern",
+    "bandTitle": "Lesen Sie es. Hören Sie es. Behalten Sie es.",
+    "bandText": "Fügen Sie ein Buch hinzu, das Ihnen gehört, und lassen Sie es sich vorlesen. Der kostenlose Tarif braucht keine Karte.",
+    "bandStart": "Kostenlos mit dem Lesen beginnen"
+  },
+  "compare": {
+    "title": "Im Vergleich.",
+    "lead": "Neben fünf Apps, mit denen Leute bereits lesen und zuhören, Zeile für Zeile, mit der Quelle zu jeder Angabe.",
+    "previous": "Vorherige App",
+    "next": "Nächste App",
+    "pager": " · {n} von {total} · wischen oder tippen",
+    "tableScrollable": "Vergleichstabelle, scrollbar",
+    "table": "Vergleichstabelle",
+    "caption": "{brand} im Vergleich mit {others} und {last}, Stand {date}",
+    "asOfLine": "Preise und Funktionen Stand {date}",
+    "sourcesLink": "Quellen",
+    "notConfirmed": "Nicht bestätigt",
+    "asOf": "November 2026",
+    "marks": {
+      "yes": "Ja",
+      "partial": "Teilweise",
+      "no": "Nein"
+    },
+    "sources": {
+      "eleven-pricing": "ElevenReader: Preise",
+      "eleven-app": "ElevenReader: App-Store-Eintrag",
+      "eleven-docs": "ElevenLabs-Hilfe: Was ElevenReader ist",
+      "speechify-pricing": "Speechify: Preise",
+      "speechify-app": "Speechify: App-Store-Eintrag",
+      "speechify-epub": "Speechify-Blog: EPUBs lesen",
+      "speechify-ondevice": "Speechify-Meldung: Stimmen auf dem Gerät unter iOS",
+      "kindle-app": "Kindle: App-Store-Eintrag",
+      "kindle-ku": "Amazon-Meldung: Was Kindle Unlimited ist",
+      "kindle-send": "Amazon-Hilfe: Dateitypen für Send to Kindle",
+      "kindle-assistive": "Amazon-Hilfe: Assistive Reader in den Kindle-Apps",
+      "audible-immersion": "Audible-Hilfe: Immersion Reading",
+      "apple-books-app": "Apple Books: App-Store-Eintrag",
+      "apple-import": "Apple-Books-Anleitung: Bücher und PDFs importieren",
+      "apple-sync": "iPhone-Anleitung: Bücher auf anderen Apple-Geräten",
+      "apple-narration": "Apple Books for Authors: digitales Vorlesen",
+      "readest-site": "Readest: Startseite",
+      "readest-pricing": "Readest: Preise",
+      "readest-listen": "Readest-Dokumentation: Hören (TTS)",
+      "readest-app": "Readest: App-Store-Eintrag",
+      "readest-github": "Readest: Quellcode",
+      "title": "Quellen"
+    },
+    "rows": {
+      "price": {
+        "heading": "Preis",
+        "cells": {
+          "audiobook": {
+            "note": "Kostenloser Tarif: 5 Bücher und 20 Stunden Vorlesen im Monat. Mitglied $6/Monat oder $60 im Jahr (zwei Monate gratis)."
+          },
+          "elevenreader": {
+            "note": "Kostenloser Tarif. Ultra $11/Monat bei monatlicher Abrechnung oder $8,25/Monat bei jährlicher Abrechnung; der App Store listet außerdem Plus für $10/Monat.",
+            "brief": "Kostenloser Tarif. Ultra $8,25/Monat, jährlich abgerechnet."
+          },
+          "speechify": {
+            "note": "Kostenloser Tarif. Premium $29/Monat bei monatlicher Abrechnung; jährliche Abrechnung spart 60 %.",
+            "brief": "Kostenloser Tarif. Premium $29/Monat; jährlich spart 60 %."
+          },
+          "kindle": {
+            "note": "Kostenlose App. Kindle Unlimited $11,99/Monat.",
+            "brief": "Kostenlose App. Kindle Unlimited $11,99/Monat."
+          },
+          "applebooks": {
+            "note": "Kostenlose App, kein Abo nötig.",
+            "brief": "Kostenlose App."
+          },
+          "readest": {
+            "note": "Kostenloser Tarif. Plus ab $4,99/Monat und Pro $9,99/Monat bei monatlicher Abrechnung; jährlich spart man 16 %.",
+            "brief": "Kostenloser Tarif. Plus ab $4,99/Monat."
+          }
+        }
+      },
+      "books": {
+        "heading": "Wie viele Bücher",
+        "cells": {
+          "audiobook": {
+            "note": "Kostenlos: 5 Bücher gleichzeitig. Mitglied: unbegrenzt."
+          },
+          "readest": {
+            "note": "Keine Anzahl angegeben; 500 MB Cloud-Speicher kostenlos, 5 GB bei Plus, 20 GB bei Pro.",
+            "brief": "Keine Anzahl angegeben; 500 MB Cloud-Speicher kostenlos."
+          }
+        }
+      },
+      "listening": {
+        "heading": "Wie viel Zuhören",
+        "cells": {
+          "audiobook": {
+            "note": "Kostenlos: 20 Stunden Vorlesen im Monat (etwa zwei Romane) und 1 GB Audio in der Cloud. Mitglied: unbegrenztes Vorlesen und 20 GB.",
+            "brief": "Kostenlos: 20 Stunden im Monat. Mitglied: unbegrenzt."
+          },
+          "elevenreader": {
+            "note": "Kostenlos: 10 Stunden Audio im Monat. Ultra: 150 Stunden Offline-Downloads im Monat.",
+            "brief": "Kostenlos: 10 Stunden im Monat."
+          },
+          "speechify": {
+            "note": "Kostenlos: 10 einfache Stimmen bis zum 1,5-Fachen. Eine stündliche Obergrenze wird nicht genannt.",
+            "brief": "Kostenlos: 10 einfache Stimmen, bis 1,5×."
+          },
+          "readest": {
+            "note": "Kostenlose Vorlesestunden sind begrenzt (die Menge wird nicht angegeben); bei Plus unbegrenzt.",
+            "brief": "Kostenlose Stunden begrenzt; bei Plus unbegrenzt."
+          }
+        }
+      },
+      "own-audio": {
+        "heading": "Erzeugt Audio aus Ihren eigenen Büchern",
+        "cells": {
+          "audiobook": {
+            "note": "Vorlesen für die Bücher, die Sie hinzufügen, auf Ihrem Gerät erzeugt. Comics werden gelesen, nicht vorgelesen."
+          },
+          "elevenreader": {
+            "note": "Liest ein hochgeladenes EPUB, PDF oder Dokument vor.",
+            "brief": "Liest ein hochgeladenes EPUB oder PDF vor."
+          },
+          "speechify": {
+            "note": "Liest EPUBs, PDFs, Dokumente und Webseiten vor.",
+            "brief": "Liest EPUBs, PDFs und Dokumente vor."
+          },
+          "kindle": {
+            "note": "Assistive Reader listet Store-Titel, Leihgaben und Partnerquellen auf; Ihre eigenen Dokumente nicht.",
+            "brief": "Listet Store-Titel, Leihgaben und Partnerquellen auf, nicht Ihre eigenen Dokumente."
+          },
+          "readest": {
+            "note": "Liest jedes Buch vor, mit Edge TTS, den Stimmen Ihres Geräts oder der eigenen Readest Voice.",
+            "brief": "Liest jedes Buch vor."
+          }
+        }
+      },
+      "voices": {
+        "heading": "Stimmen",
+        "cells": {
+          "audiobook": {
+            "note": "{count} Stimmen in {languages} Sprachen, auf Ihrem Gerät erzeugt."
+          },
+          "elevenreader": {
+            "note": "Über 1.000 Stimmen in 32 Sprachen."
+          },
+          "speechify": {
+            "note": "Über 1.000 Stimmen in über 60 Sprachen bei Premium; 10 im kostenlosen Tarif.",
+            "brief": "Über 1.000 Stimmen in über 60 Sprachen bei Premium."
+          },
+          "kindle": {
+            "note": "Die Stimmen Ihres Geräts in Assistive Reader oder Audible-Sprecher bei Titeln mit Vertonung.",
+            "brief": "Die Stimmen Ihres Geräts oder Audible-Sprecher."
+          },
+          "applebooks": {
+            "note": "Die Sprecher der Hörbücher, die dort verkauft werden, teils mit Apples digitalem Vorlesen erzeugt.",
+            "brief": "Die Sprecher der dort verkauften Hörbücher."
+          },
+          "readest": {
+            "note": "Edge TTS, Gerätestimmen und Readest Voice bei Plus.",
+            "brief": "Edge TTS, Gerätestimmen, Readest Voice."
+          }
+        }
+      },
+      "formats": {
+        "heading": "Formate",
+        "cells": {
+          "audiobook": {
+            "note": "EPUB, MOBI, AZW3, FB2, CBZ/CBR und PDF"
+          },
+          "elevenreader": {
+            "note": "EPUB, PDF, Dokumente und Webartikel."
+          },
+          "speechify": {
+            "note": "EPUB, PDF, Dokumente, Webseiten und Fotos von Seiten.",
+            "brief": "EPUB, PDF, Dokumente, Webseiten."
+          },
+          "kindle": {
+            "note": "Send to Kindle nimmt EPUB, PDF, TXT, RTF, HTML und Bilder an.",
+            "brief": "EPUB, PDF, TXT, RTF, HTML über Send to Kindle."
+          },
+          "applebooks": {
+            "note": "Viele EPUBs und PDFs, die Sie importieren, sowie MP3-Hörbücher.",
+            "brief": "EPUB, PDF und MP3-Hörbücher."
+          },
+          "readest": {
+            "note": "EPUB, PDF, MOBI, AZW3, FB2, CBZ, TXT und Markdown."
+          }
+        }
+      },
+      "read-along": {
+        "heading": "Mitlesen, während es spricht",
+        "cells": {
+          "audiobook": {
+            "note": "Der gesprochene Satz leuchtet, das Wort ist unterstrichen, und die Seite bewegt sich nicht."
+          },
+          "elevenreader": {
+            "note": "Markiert den Text, während er vorgelesen wird."
+          },
+          "speechify": {
+            "note": "Markiert Wort für Wort."
+          },
+          "kindle": {
+            "note": "Bei Titeln aus dem Kindle-Store und geliehenen Titeln, die von Assistive Reader gelesen werden, und bei Immersion Reading, wenn Sie Kindle- und Audible-Ausgabe besitzen.",
+            "brief": "Titel aus dem Kindle-Store und Leihgaben oder mit Kindle- und Audible-Ausgabe."
+          },
+          "readest": {
+            "note": "Nach Wort oder Satz, markiert oder unterstrichen.",
+            "brief": "Nach Wort oder Satz."
+          }
+        }
+      },
+      "offline": {
+        "heading": "Offline und eine Datei, die Sie behalten",
+        "cells": {
+          "audiobook": {
+            "note": "Eine M4B-Hörbuchdatei mit Kapitelmarken für jede Hörbuch-App. Sie spielt offline ab."
+          },
+          "elevenreader": {
+            "note": "Offline-Downloads bei Ultra, bis zu 60 Tage gespeichert; Audio kann aus der App nicht exportiert werden.",
+            "brief": "Offline bei Ultra; kein Audio-Export."
+          },
+          "speechify": {
+            "note": "Offline mit den Stimmen auf dem iPhone.",
+            "brief": "Offline mit Stimmen auf dem iPhone."
+          },
+          "readest": {
+            "note": "Vorlesen-Audio wird kapitelweise zum Offline-Hören heruntergeladen, bei Plus oder einer einmaligen Freischaltung für $19,99.",
+            "brief": "Offline-Downloads bei Plus oder einer Freischaltung für $19,99."
+          }
+        }
+      },
+      "marks": {
+        "heading": "Markierungen und Notizen",
+        "cells": {
+          "audiobook": {
+            "note": "Fünf Markierungsfarben, eine Unterstreichung und Notizen, zusammen mit Ihrer Leseposition auf jedem Gerät."
+          },
+          "applebooks": {
+            "note": "Ihre Leseposition, Markierungen und Notizen werden auf Apple-Geräten synchronisiert.",
+            "brief": "Auf Apple-Geräten synchronisiert."
+          }
+        }
+      },
+      "spoken-maths": {
+        "heading": "Liest Formeln vor",
+        "cells": {
+          "audiobook": {
+            "note": "Eine Formel wird als der Satz vorgelesen, der sie ist, an ihrer Stelle im Text."
+          }
+        }
+      },
+      "free-books": {
+        "heading": "Kostenlose Bücher eingebaut",
+        "cells": {
+          "audiobook": {
+            "note": "Die gemeinfreien Bücher von Project Gutenberg in der App: Fügen Sie eines hinzu und hören Sie innerhalb einer Minute zu."
+          }
+        }
+      },
+      "runs": {
+        "heading": "Wo es läuft",
+        "cells": {
+          "audiobook": {
+            "note": "In jedem modernen Browser auf Smartphone, Tablet oder Computer, auch Safari, und es lässt sich auf dem Startbildschirm installieren. Ihre Leseposition folgt Ihnen über Geräte hinweg."
+          },
+          "elevenreader": {
+            "note": "iPhone, iPad, Android und im Web."
+          },
+          "speechify": {
+            "note": "iPhone, iPad, Android, Mac, Windows, im Web und als Chrome- und Edge-Erweiterungen.",
+            "brief": "Smartphones, Mac, Windows, Web."
+          },
+          "kindle": {
+            "note": "Kindle-E-Reader sowie Apps für iOS, Android, Mac, PC und Web.",
+            "brief": "Kindle-E-Reader, Smartphones, Desktop, Web."
+          },
+          "applebooks": {
+            "note": "iPhone, iPad, Mac, Apple Watch und Vision Pro.",
+            "brief": "Apple-Geräte."
+          },
+          "readest": {
+            "note": "macOS, Windows, Linux, Android, iOS und Web.",
+            "brief": "Desktop, Smartphones und Web."
+          }
+        }
+      }
+    }
+  },
+  "notes": {
+    "title": "Anmerkungen",
+    "ref": "Anmerkung {n}",
+    "back": "Zurück zu Verweis {n}",
+    "free": "Es gibt einen kostenlosen Tarif, und Mitglied kostet $6 im Monat. Ein kostenloses Konto umfasst bis zu 5 Bücher und 20 Stunden Vorlesen im Monat (etwa zwei Romane); bis zu 1 GB Vorlesen wird in unserem Cloud-Speicher gehalten.",
+    "comics": "Comics werden gelesen, nicht vorgelesen.",
+    "voices": "75 Stimmen in 24 Sprachen. Englisch hat 25, mit US- und UK-Akzent.",
+    "making": "Zum Erzeugen von Vorlesen braucht es einen aktuellen Browser, auch Safari. Das Zuhören funktioniert in jedem modernen Browser.",
+    "drm": "Nur DRM-freie Dateien lassen sich öffnen. Bücher aus dem Kindle-Store sind an Amazon gebunden und lassen sich nicht öffnen. Siehe <guide>woher DRM-freie E-Books kommen</guide>.",
+    "compare": "Preise und Funktionen der Mitbewerber Stand {date}, auf den Seiten der Anbieter nachgelesen. Siehe die <link>Quellen</link> unter dem Vergleich."
+  },
+  "shelf": {
+    "curated": "Klassiker zum Einstieg",
+    "mostRead": "Im Monat meistgelesen"
+  },
+  "hero": {
+    "title": "Lesen Sie die Bücher, die Ihnen gehören. Hören Sie sie. Behalten Sie das Hörbuch.",
+    "lead": "Die Stimme läuft auf Ihrem eigenen Gerät, und es gibt einen kostenlosen Tarif.<free></free> Lesen Sie EPUB, MOBI, PDF und Comics<comics></comics> in Ihrem Browser, während die Stimme dem Text Wort für Wort folgt.",
+    "start": "Lesen beginnen",
+    "browse": "Kostenlose Bücher durchstöbern",
+    "captionPlain": "Beispiel-Vorlesen, vorab erzeugt. Ihre eigenen Bücher werden auf Ihrem Gerät vorgelesen.",
+    "captionVoice": "Beispiel-Vorlesen in {name}, eine von {count} Stimmen, vorab erzeugt. Ihre eigenen Bücher werden auf Ihrem Gerät vorgelesen.",
+    "fallback": "Öffnen Sie ein Buch, und es liest sich wie eine Seite, nicht wie eine Datei: in Ihrer Schrift, mit Ihren Rändern, auf Ihrem Hintergrund. Erzeugen Sie das Vorlesen auf Ihrem eigenen Gerät,<making></making> dann drücken Sie auf Abspielen, und die Stimme liest es Ihnen vor und unterstreicht jedes Wort, während sie voranschreitet."
+  },
+  "heroStage": {
+    "theme": "Lese-Design",
+    "pause": "Demo anhalten",
+    "stage": "Das Beispielbuch, das sich selbst vorliest"
+  },
+  "spec": {
+    "label": "Formate und Funktionen",
+    "epub": "EPUB",
+    "mobi": "MOBI",
+    "azw3": "AZW3",
+    "fb2": "FB2",
+    "pdf": "PDF",
+    "comics": "Comics (CBZ · CBR)<comics></comics>",
+    "marks": "Markierungen & Notizen",
+    "sync": "Notizen & Leseposition geräteübergreifend synchronisiert",
+    "mp3": "M4B exportieren",
+    "voices": "75 Stimmen in 24 Sprachen<voices></voices>"
+  },
+  "nav": {
+    "features": "Funktionen",
+    "store": "Store",
+    "compare": "Vergleich"
+  },
+  "footerCta": {
+    "title": "Bereit, die Bücher zu lesen, die Ihnen bereits gehören?",
+    "lead": "Fügen Sie heute eines hinzu und beginnen Sie zu lesen. Hören Sie mit, wann immer Sie möchten.",
+    "start": "Mit Ihrem eigenen Buch beginnen"
+  },
+  "formats": {
+    "title": "Haben Sie eine bestimmte Datei?"
+  },
+  "features": {
+    "start": "Lesen beginnen",
+    "freeStore": {
+      "title": "Tausende kostenlose Klassiker",
+      "line1": "Der Store listet die gemeinfreien Bücher von Project Gutenberg, mit den im Monat meistgelesenen ganz vorn. Fügen Sie eines zu Ihrer Bibliothek hinzu, dann öffnet es sich im Leser wie jedes andere Buch.",
+      "line2": "Die Bücher von Project Gutenberg sind kostenlos zu lesen und zu behalten, und sie funktionieren mit jeder Stimme.",
+      "browse": "Den Store durchstöbern"
+    },
+    "asPrinted": {
+      "title": "Fußnoten, Mathematik und Tabellen, wie gedruckt",
+      "line1": "Fußnoten öffnen sich neben ihrer Markierung, sodass Sie nie Ihre Stelle verlieren, wenn Sie nach hinten im Buch blättern.",
+      "line2": "Formeln werden als Mathematik aus dem MathML des Buches gezeichnet.",
+      "line3": "Tabellen bleiben Tabellen und werden nicht vorgelesen.",
+      "example": "Beispielseite mit einer Fußnote, einer Formel und einer Tabelle"
+    },
+    "takeItAnywhere": {
+      "title": "Überall mitnehmen",
+      "line1": "Exportieren Sie ein Buch als eine M4B-Hörbuchdatei mit echten Kapitelmarken. Hörbuch-Player und VLC zeigen die Kapitel. Auf Smartphones und in Autos zeigt der Sperrbildschirm das Buch und das Kapitel, und die Tasten funktionieren.",
+      "line2": "Ihre Leseposition, Markierungen und Notizen folgen Ihnen auf jedes Gerät, auf dem Sie sich anmelden.",
+      "exportLabel": "Die Exporttasten des Studios, für das Beispielbuch gezeigt",
+      "chapters": "Kapitel in der M4B",
+      "to": " bis "
+    },
+    "everyFormat": {
+      "title": "Jedes Format, das Sie besitzen",
+      "line": "EPUB-, MOBI-, AZW3- und FB2-E-Books, PDFs und Comics, alle im Browser. Nur DRM-freie Dateien.<drm></drm>",
+      "opens": "Öffnet",
+      "hint": "Jede Bezeichnung ist ein Format, das der Leser öffnet. Die Bücher dienen nur der Anschauung."
+    },
+    "makeItYours": {
+      "title": "Die Seite nach Ihrem Geschmack",
+      "line": "Sechs Designs: Papier, Warm, Tinte, Zeitungsdruck, Nacht und Lampenlicht. Vier Schriften, Ihre eigene Schriftgröße, Zeilenabstand und Ränder sowie Seiten, eine Doppelseite auf einem breiteren Bildschirm.",
+      "stage": "Das Aa-Panel des Lesers, das eine Beispielseite umgestaltet"
+    },
+    "highlightsNotes": {
+      "title": "Markieren, Notizen machen, exportieren",
+      "line1": "Fünf Farben oder eine Unterstreichung an jeder Stelle und eine Notiz zu allem, was Sie markiert haben.",
+      "line2": "Ihre Markierungen und Notizen folgen Ihnen auf jedes Gerät, auf dem Sie lesen.",
+      "line3": "Exportieren Sie sie jederzeit als PDF oder Markdown.",
+      "example": "Beispielseite, die gerade markiert wird",
+      "exportAs": "Notizen exportieren als"
+    },
+    "onEveryScreen": {
+      "title": "Auf jedem Bildschirm",
+      "line": "Derselbe Leser auf Smartphone und Laptop: eine Spalte auf dem Smartphone, Doppelseiten auf einem breiten Bildschirm. Ihre Leseposition und Notizen folgen Ihnen.",
+      "laptopTitle": "Das Beispielbuch im Leser auf einem Laptop, in Seiten",
+      "laptopCaption": "Auf dem Laptop: Seiten, eine Doppelseite.",
+      "phoneTitle": "Das Beispielbuch im Leser auf einem Smartphone, das sich selbst vorliest",
+      "phoneCaption": "Auf dem Smartphone: eine Spalte, die sich selbst vorliest, bei ausgeschaltetem Ton.",
+      "try": "Probieren Sie die Probe selbst aus →"
+    }
+  },
+  "formatPages": {
+    "epub-online": {
+      "title": "EPUB online lesen",
+      "description": "Öffnen Sie ein DRM-freies EPUB in Ihrem Browser. Ihre Markierungen, Notizen und Leseposition folgen Ihnen über Geräte hinweg, und Sie können mitlesen, während es vorgelesen wird.",
+      "h1": "EPUB-Dateien in Ihrem Browser lesen",
+      "lede": "Fügen Sie ein DRM-freies EPUB hinzu, lesen Sie es auf jedem Gerät, auf dem Sie sich anmelden, und behalten Sie Ihre Markierungen, Notizen und Ihre Leseposition. Wenn Sie zuhören möchten, kann dasselbe Buch vorgelesen und Wort für Wort mitverfolgt werden.",
+      "support": {
+        "s01": "Im Browser lesen",
+        "s02": "Markierungen und Notizen",
+        "s03": "Vorlesen mit Mitlesen"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Das Buch, wie es gedruckt wurde",
+          "body": {
+            "p01": "Der Leser behält die eigene Formatierung des Buches bei. Fußnoten, Tabellen und Formeln werden innerhalb der Seite gezeichnet, während Design, Schrift, Größe und Abstände Ihnen gehören. Es gibt sechs Lese-Designs, die für lange Lesesitzungen entworfen sind und nicht bloß invertiert wurden."
+          }
+        },
+        "s02": {
+          "heading": "Notizen und Ihre Leseposition begleiten Sie",
+          "body": {
+            "p01": "Markieren Sie eine Stelle oder hängen Sie eine Notiz daran. Ihre Leseposition wird beim Lesen gespeichert, sodass Sie das Buch auf einem anderen Gerät dort fortsetzen, wo Sie aufgehört haben. Sie können Ihre Markierungen in den Einstellungen exportieren."
+          }
+        },
+        "s03": {
+          "heading": "Hören, wann Sie möchten",
+          "body": {
+            "p01": "Jedes EPUB kann von einer von 75 neuronalen Stimmen in 24 Sprachen vorgelesen werden, im eigenen Browser erzeugt, wobei der gesprochene Satz hell hinterlegt und das gesprochene Wort unterstrichen ist. Sie können lesen, zuhören oder beides."
+          }
+        },
+        "s04": {
+          "heading": "Was er nicht öffnet",
+          "body": {
+            "p01": "Nur DRM-freie EPUBs lassen sich öffnen. Ein Buch aus dem Kindle-Store ist an Amazon gebunden und lässt sich nicht öffnen. Der Store enthält die gemeinfreien Bücher von Project Gutenberg, die Sie ohne Datei sofort lesen können."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Kann ich EPUB hier kostenlos lesen?",
+          "a": "Ja, mit einem kostenlosen Tarif und ohne etwas zu installieren. Melden Sie sich mit Google an und fügen Sie ein Buch hinzu. Es gibt einen kostenlosen Tarif, und Mitglied kostet $6 im Monat. Ein kostenloses Konto umfasst bis zu fünf Bücher und 20 Stunden Vorlesen im Monat (etwa zwei Romane)."
+        },
+        "f02": {
+          "q": "Wird meine EPUB-Datei auf Ihrem Server gespeichert?",
+          "a": "Ihr Buch wird im Browser geöffnet, die Datei selbst wird nicht gespeichert. Sein Text, Ihre Markierungen und Notizen sowie Ihre Leseposition werden bei Ihrem Konto gespeichert und sind daher auf jedem Gerät verfügbar, auf dem Sie sich anmelden."
+        },
+        "f03": {
+          "q": "Kann ich ohne Konto lesen?",
+          "a": "Sie können den Leser an einem Beispielbuch ausprobieren und den kostenlosen Store ohne Konto durchstöbern. Um ein eigenes Buch hinzuzufügen, ist eine Anmeldung mit Google nötig."
+        },
+        "f04": {
+          "q": "Öffnen sich meine Kindle- oder Amazon-Bücher?",
+          "a": "Nein. Bücher aus dem Kindle-Store sind mit Amazon-DRM gesperrt, und diese App öffnet nur DRM-freie Dateien. Verkauft ein Shop einen DRM-freien Download desselben Buches, funktioniert diese Datei."
+        }
+      }
+    },
+    "mobi-online": {
+      "title": "MOBI-Dateien online lesen",
+      "description": "Öffnen Sie ein DRM-freies MOBI-E-Book in Ihrem Browser, mit Markierungen, Notizen und Ihrer Leseposition auf jedem Gerät. Hören Sie mit, mit Vorlesen auf dem eigenen Gerät.",
+      "h1": "MOBI-Dateien in Ihrem Browser lesen",
+      "lede": "Fügen Sie ein DRM-freies MOBI hinzu, und es liest sich genauso wie ein EPUB, mit Markierungen, Notizen, Ihrer Leseposition auf jedem Gerät und optionalem Vorlesen.",
+      "support": {
+        "s01": "Im Browser lesen",
+        "s02": "Markierungen und Notizen",
+        "s03": "Vorlesen mit Mitlesen"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Öffnet sich wie jedes andere Buch",
+          "body": {
+            "p01": "Nichts muss umgewandelt werden. Ein MOBI wird in Ihrem Browser geöffnet, gelesen und im selben Leser wie jedes andere Format angezeigt, sodass Ihr Design, Ihre Schriftgröße und Ihre Markierungen gleich funktionieren."
+          }
+        },
+        "s02": {
+          "heading": "Der Kindle-Haken",
+          "body": {
+            "p01": "Bücher aus dem Kindle-Store sind mit Amazon-DRM gesperrt, und diese werden hier nicht geöffnet. DRM-freie Dateien schon, etwa Bücher, die Sie ohne DRM gekauft haben, oder kostenlose Bücher, die Sie heruntergeladen haben."
+          }
+        },
+        "s03": {
+          "heading": "Lesen oder hören",
+          "body": {
+            "p01": "Ein MOBI kann von einer von 75 neuronalen Stimmen in 24 Sprachen vorgelesen werden, auf Ihrem eigenen Gerät erzeugt, wobei der Text der Stimme Wort für Wort folgt."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Kann ich MOBI-Dateien online kostenlos lesen?",
+          "a": "Ja, heute schon. Melden Sie sich mit Google an und fügen Sie ein DRM-freies MOBI hinzu. Es gibt einen kostenlosen Tarif, und Mitglied kostet $6 im Monat. Ein kostenloses Konto umfasst bis zu fünf Bücher und 20 Stunden Vorlesen im Monat (etwa zwei Romane)."
+        },
+        "f02": {
+          "q": "Öffnen sich meine Kindle- oder Amazon-Bücher?",
+          "a": "Nein. Bücher aus dem Kindle-Store sind mit Amazon-DRM gesperrt, und diese App öffnet nur DRM-freie Dateien. Verkauft ein Shop einen DRM-freien Download desselben Buches, funktioniert diese Datei."
+        },
+        "f03": {
+          "q": "Öffnet es auch AZW-Dateien?",
+          "a": "Ja. MOBI-, AZW3- und AZW-Dateien öffnen sich auf die gleiche Weise, solange sie DRM-frei sind."
+        }
+      }
+    },
+    "azw3-online": {
+      "title": "AZW3-Dateien online lesen",
+      "description": "Öffnen Sie ein DRM-freies AZW3- oder AZW-E-Book in Ihrem Browser, mit Markierungen, Notizen und Ihrer Leseposition auf jedem Gerät. Hören Sie mit, mit Vorlesen auf dem eigenen Gerät.",
+      "h1": "AZW3-Dateien in Ihrem Browser lesen",
+      "lede": "Ein DRM-freies AZW3 oder AZW wird hier im Browser geöffnet, ohne Umwandlungsschritt, und liest sich wie jedes andere Buch.",
+      "support": {
+        "s01": "Im Browser lesen",
+        "s02": "Markierungen und Notizen",
+        "s03": "Vorlesen mit Mitlesen"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Lesen, ohne es umzuwandeln",
+          "body": {
+            "p01": "Fügen Sie die Datei hinzu und lesen Sie. Der Leser zeichnet das Buch mit seiner eigenen Formatierung und lässt Sie Design, Schrift und Größe wählen, wie bei einem EPUB."
+          }
+        },
+        "s02": {
+          "heading": "Nur wenn es DRM-frei ist",
+          "body": {
+            "p01": "Bücher aus dem Kindle-Store sind an Amazon gebunden, und ein AZW3 von dort lässt sich nicht öffnen. Ein DRM-freies AZW3 aus einem Shop, der ohne DRM verkauft, oder zu einem Buch, dessen Rechte Sie besitzen, öffnet sich."
+          }
+        },
+        "s03": {
+          "heading": "Auf Ihrem Gerät vorgelesen",
+          "body": {
+            "p01": "Ein AZW3 kann ebenfalls vorgelesen werden. Die Stimme wird in Ihrem eigenen Browser erzeugt, daher fallen für uns keine Kosten pro Zeichen für die Stimme an, und Sie können mit dem Zuhören beginnen, bevor das ganze Buch fertig ist."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Kann ich ein AZW3 von meinem Kindle öffnen?",
+          "a": "Nur, wenn es DRM-frei ist. Bücher aus dem Kindle-Store sind mit Amazon-DRM gesperrt und lassen sich nicht öffnen."
+        },
+        "f02": {
+          "q": "Muss ich AZW3 zuerst in EPUB umwandeln?",
+          "a": "Nein. AZW3- und AZW-Dateien öffnen sich direkt."
+        },
+        "f03": {
+          "q": "Ist es kostenlos?",
+          "a": "Es gibt einen kostenlosen Tarif, und Mitglied kostet $6 im Monat. Ein kostenloses Konto umfasst bis zu fünf Bücher und 20 Stunden Vorlesen im Monat (etwa zwei Romane)."
+        }
+      }
+    },
+    "fb2-online": {
+      "title": "FB2-Dateien online lesen",
+      "description": "Öffnen Sie ein DRM-freies FB2- oder FBZ-E-Book in Ihrem Browser, mit Markierungen, Notizen und Ihrer Leseposition auf jedem Gerät. Hören Sie mit, mit Vorlesen auf dem eigenen Gerät.",
+      "h1": "FB2-Dateien in Ihrem Browser lesen",
+      "lede": "Fügen Sie ein DRM-freies FB2 oder FBZ hinzu, und es liest sich wie jedes andere Buch, mit Ihrer Leseposition auf jedem Gerät, auf dem Sie sich anmelden.",
+      "support": {
+        "s01": "Im Browser lesen",
+        "s02": "Markierungen und Notizen",
+        "s03": "Vorlesen mit Mitlesen"
+      },
+      "sections": {
+        "s01": {
+          "heading": "FB2 und FBZ, direkt geöffnet",
+          "body": {
+            "p01": "FB2 und seine gezippte Form FBZ öffnen sich ohne Umwandlung. Das Buch erscheint im selben Leser wie ein EPUB, mit Ihrem eigenen Design, Ihrer Schriftgröße, Ihren Markierungen und Notizen."
+          }
+        },
+        "s02": {
+          "heading": "Ihre Leseposition auf jedem Gerät",
+          "body": {
+            "p01": "Ihre Leseposition wird beim Lesen gespeichert, sodass Sie auf einem Laptop anfangen und auf einem Smartphone weitermachen können."
+          }
+        },
+        "s03": {
+          "heading": "Mitlesen",
+          "body": {
+            "p01": "Ein FB2 kann von einer von 75 neuronalen Stimmen in 24 Sprachen vorgelesen werden, im eigenen Browser erzeugt. Die App bietet die Stimmen an, die zur Sprache des Buchs passen."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Kann ich FB2 online kostenlos lesen?",
+          "a": "Ja, heute schon. Melden Sie sich mit Google an und fügen Sie ein DRM-freies FB2 oder FBZ hinzu. Es gibt einen kostenlosen Tarif, und Mitglied kostet $6 im Monat. Ein kostenloses Konto umfasst bis zu fünf Bücher und 20 Stunden Vorlesen im Monat (etwa zwei Romane)."
+        },
+        "f02": {
+          "q": "Wird damit ein Buch in einer anderen Sprache vorgelesen?",
+          "a": "Ja, in 24 Sprachen: Die App erkennt die Sprache des Buchs und bietet die passenden Stimmen an. In anderen Sprachen als Englisch werden Zahlen und Abkürzungen so gelesen, wie sie geschrieben stehen. Ein Buch in einer Sprache ohne Stimme können Sie trotzdem lesen."
+        },
+        "f03": {
+          "q": "Funktioniert es auf einem Smartphone?",
+          "a": "Lesen funktioniert in jedem modernen Browser, auch auf Smartphones. Das Erzeugen des Vorlesens braucht einen aktuellen Browser."
+        }
+      }
+    },
+    "pdf-online": {
+      "title": "PDF-Bücher online lesen",
+      "description": "Lesen Sie ein PDF als Buch in Ihrem Browser, mit umbrechendem Text, einem Lese-Design und gespeicherter Leseposition.",
+      "h1": "PDFs als Bücher in Ihrem Browser lesen",
+      "lede": "Für PDFs, die überwiegend aus Text bestehen. Der Leser holt den Text heraus und setzt ihn als Absätze, sodass er sich an Ihren Bildschirm anpasst, statt dass Sie zoomen und schieben müssen.",
+      "support": {
+        "s01": "Im Browser lesen",
+        "s02": "Vorlesen mit Mitlesen"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Zuerst der Text",
+          "body": {
+            "p01": "Text wird aus dem PDF gesammelt, in Absätze gegliedert und dann im selben Leser wie ein E-Book angezeigt. Das passt eher zu Romanen, Essays und Aufsätzen als zu Formularen, Folien oder Seiten mit komplizierten Layouts."
+          }
+        },
+        "s02": {
+          "heading": "Gescannte Seiten sind die Grenze",
+          "body": {
+            "p01": "Ein gescanntes PDF ist ein Bild einer Seite ohne Text. Hat ein PDF zu wenig Text zum Lesen, sagt die App das deutlich, statt ein leeres Buch zu erzeugen."
+          }
+        },
+        "s03": {
+          "heading": "Aufwendige Layouts sind die Grenze",
+          "body": {
+            "p01": "Bei aufwendigen Layouts kann es holprig werden. Ein EPUB desselben Buchs liest sich meist besser, wenn Sie eines haben, weil es als Text geschrieben ist und nicht als Seiten gesetzt."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Kann ich ein gescanntes PDF lesen?",
+          "a": "Nein. Ein gescanntes PDF hat keinen Text zum Lesen. Die App sagt Ihnen, wenn ein PDF zu wenig Text hat."
+        },
+        "f02": {
+          "q": "Kann ein PDF vorgelesen werden?",
+          "a": "Ja. Es wird aus dem Text vorgelesen, der aus dem PDF herausgeholt wird, daher hängt die Qualität davon ab, wie sauber dieser Text herauskommt."
+        },
+        "f03": {
+          "q": "Ist es kostenlos?",
+          "a": "Es gibt einen kostenlosen Tarif, und Mitglied kostet $6 im Monat. Ein kostenloses Konto umfasst bis zu fünf Bücher und 20 Stunden Vorlesen im Monat (etwa zwei Romane)."
+        }
+      }
+    },
+    "cbz-comics-online": {
+      "title": "CBZ- und CBR-Comics online lesen",
+      "description": "Öffnen Sie DRM-freie CBZ- und CBR-Comicarchive in Ihrem Browser und lesen Sie sie auf jedem Gerät. Comics werden gelesen, nicht vorgelesen.",
+      "h1": "CBZ- und CBR-Comics in Ihrem Browser lesen",
+      "lede": "Fügen Sie ein CBZ- oder CBR-Comicarchiv hinzu und lesen Sie es im Browser auf dem Gerät, auf dem Sie sich anmelden. Comics werden als die Bilder angezeigt, die sie sind.",
+      "support": {
+        "s01": "Im Browser lesen",
+        "s02": "Vorlesen"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Seiten als Bilder",
+          "body": {
+            "p01": "Eine CBZ- oder CBR-Datei ist ein Bündel von Seitenbildern, und der Leser zeigt sie so, wie sie sind. Nichts wird in Text umgewandelt."
+          }
+        },
+        "s02": {
+          "heading": "Ein Regal für alles",
+          "body": {
+            "p01": "Comics stehen in derselben Bibliothek wie Ihre E-Books, sodass Sie alles an einem Ort aufbewahren und auf einem Laptop, Tablet oder Smartphone öffnen können."
+          }
+        },
+        "s03": {
+          "heading": "Kein Vorlesen",
+          "body": {
+            "p01": "Vorlesen braucht Text, und ein Comic besteht aus Bildern, daher werden Comics gelesen und nicht vorgelesen. Für E-Books ist Vorlesen in EPUB, MOBI, AZW3, FB2 und PDF verfügbar."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Kann ich CBR ebenso lesen wie CBZ?",
+          "a": "Ja. CBZ- und CBR-Comics öffnen sich als Bilder."
+        },
+        "f02": {
+          "q": "Ist es kostenlos?",
+          "a": "Es gibt einen kostenlosen Tarif, und Mitglied kostet $6 im Monat. Ein kostenloses Konto umfasst bis zu fünf Bücher und 20 Stunden Vorlesen im Monat (etwa zwei Romane)."
+        },
+        "f03": {
+          "q": "Müssen Comics DRM-frei sein?",
+          "a": "Ja. Es öffnen sich nur DRM-freie Dateien."
+        }
+      }
+    },
+    "epub-to-audiobook": {
+      "title": "Ein EPUB in ein Hörbuch verwandeln",
+      "description": "Lassen Sie jedes DRM-freie E-Book mit einer von 75 neuronalen Stimmen in 24 Sprachen vorlesen, auf Ihrem eigenen Gerät erzeugt. Lesen Sie Wort für Wort mit und exportieren Sie ein M4B mit Kapitelmarken.",
+      "h1": "Ein EPUB in ein Hörbuch verwandeln",
+      "lede": "Fügen Sie ein DRM-freies E-Book hinzu, wählen Sie eine Stimme und starten Sie. Das Vorlesen wird in Ihrem eigenen Browser erzeugt, nicht auf unseren Servern, und Sie können mit dem Zuhören beginnen, bevor das ganze Buch fertig ist.",
+      "support": {
+        "s01": "Im Browser lesen",
+        "s02": "Vorlesen mit Mitlesen",
+        "s03": "Als eine M4B-Datei exportieren"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Auf Ihrem Gerät erzeugt, nicht auf unseren Servern",
+          "body": {
+            "p01": "Die Stimme läuft in Ihrem Browser auf dem Prozessor Ihres Geräts, und deshalb fallen für uns keine Kosten pro Zeichen an (zehn englische Stimmen nutzen stattdessen die Grafikkarte). Beim ersten Mal lädt der Browser die gewählte Stimme herunter, in der Regel etwa 63 MB; die zehn Grafikkarten-Stimmen teilen sich einen einzigen Download von 400 MB."
+          }
+        },
+        "s02": {
+          "heading": "Zuhören, während es erzeugt wird",
+          "body": {
+            "p01": "Das Vorlesen beginnt beim ersten Abschnitt, sodass Sie alles bisher Erzeugte anhören können, während der Rest noch arbeitet. Sobald einige Abschnitte fertig sind, schätzt das Audio Studio die verbleibende Zeit anhand des Tempos dieses Durchlaufs."
+          }
+        },
+        "s03": {
+          "heading": "Das Audio mitnehmen",
+          "body": {
+            "p01": "Exportieren Sie ein fertiges Buch als eine M4B-Datei mit Kapitelmarken. Sie spielt in Hörbuch-Playern und in VLC ab, auch offline. Audio, das auf unserem Server liegt, spielt auf jedem Gerät, auf dem Sie sich anmelden."
+          }
+        },
+        "s04": {
+          "heading": "Was Sie brauchen",
+          "body": {
+            "p01": "Zum Erzeugen des Vorlesens braucht es einen aktuellen Browser, auch Safari. Das Anhören bereits erzeugten Vorlesens funktioniert in jedem modernen Browser. Die 75 Stimmen decken 24 Sprachen ab, darunter Englisch mit US- und UK-Akzent; die zehn Grafikkarten-Stimmen brauchen einen Browser mit WebGPU (Chrome, Edge oder Safari ab 26). Das Buch muss DRM-frei sein."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Wie lange dauert das Erzeugen eines Vorlesens?",
+          "a": "Das hängt von Ihrem Gerät, der Stimme und der Länge des Buches ab. Sobald einige Abschnitte fertig sind, schätzt das Audio Studio die verbleibende Zeit, und Sie können anhören, was bereits erzeugt ist, während es arbeitet."
+        },
+        "f02": {
+          "q": "Warum ist das Vorlesen kostenlos?",
+          "a": "Die Stimme läuft auf Ihrem eigenen Gerät statt auf unseren Servern, daher fallen für uns keine Kosten pro Zeichen für die Stimme an. Es gibt einen kostenlosen Tarif, und Mitglied kostet $6 im Monat. Ein kostenloses Konto umfasst bis zu fünf Bücher und 20 Stunden Vorlesen im Monat, etwa zwei Romane. Ein Buch in einer anderen Stimme erneut zu erzeugen, zählt ebenfalls dazu."
+        },
+        "f03": {
+          "q": "Kann ich unterwegs oder im Auto zuhören?",
+          "a": "Ja. Audio, das auf dem Server liegt, spielt auf jedem Gerät, auf dem Sie sich anmelden, und eine exportierte M4B-Datei spielt in Hörbuch-Playern. Auf Smartphones und in Autos, die Medieninformationen anzeigen, zeigen der Sperrbildschirm und das Armaturenbrett das Buch und das Kapitel."
+        },
+        "f04": {
+          "q": "Öffnen sich meine Kindle- oder Amazon-Bücher?",
+          "a": "Nein. Bücher aus dem Kindle-Store sind mit Amazon-DRM gesperrt, und diese App öffnet nur DRM-freie Dateien. Verkauft ein Shop einen DRM-freien Download desselben Buches, funktioniert diese Datei."
+        }
+      }
+    },
+    "read-aloud-ebooks": {
+      "title": "Vorgelesene E-Books mit Wortmarkierung",
+      "description": "Lassen Sie jedes DRM-freie E-Book vorlesen, während jedes gesprochene Wort im Text unterstrichen wird. Ändern Sie das Tempo, ohne die Tonhöhe zu ändern.",
+      "h1": "E-Books, die vorlesen und mitlaufen",
+      "lede": "Drücken Sie auf Abspielen, und die Stimme liest, während die Seite mitläuft. Der gesprochene Satz leuchtet, das gesprochene Wort ist unterstrichen, und das Buch bewegt sich nicht.",
+      "support": {
+        "s01": "Im Browser lesen",
+        "s02": "Wort-für-Wort-Mitlesen",
+        "s03": "Markierungen und Notizen"
+      },
+      "sections": {
+        "s01": {
+          "heading": "Text und Stimme bleiben zusammen",
+          "body": {
+            "p01": "Die Markierung wird über die eigene Formatierung des Buches gelegt, daher verschiebt sich nichts, während sie wandert. Ihre Leseposition wird in jedem Fall gespeichert, egal ob Sie gelesen oder zugehört haben."
+          }
+        },
+        "s02": {
+          "heading": "Ihr Tempo",
+          "body": {
+            "p01": "Ändern Sie die Geschwindigkeit, und die Tonhöhe bleibt gleich. Pausieren Sie, wann immer Sie möchten, und setzen Sie an der Stelle fort, an der Sie aufgehört haben."
+          }
+        },
+        "s03": {
+          "heading": "Jedes Buch, das Ihnen gehört",
+          "body": {
+            "p01": "Mitlesen funktioniert mit DRM-freien E-Books in EPUB, MOBI, AZW3 und FB2 sowie mit PDFs. Der Store hat die kostenlosen Bücher von Project Gutenberg, um es auszuprobieren."
+          }
+        },
+        "s04": {
+          "heading": "Stimmen und Grenzen",
+          "body": {
+            "p01": "Es gibt 75 neuronale Stimmen in 24 Sprachen, und die App bietet die an, die zur Sprache des Buchs passen. Das Erzeugen von Vorlesen braucht einen aktuellen Browser, auch Safari. Das Anhören bereits erzeugten Vorlesens funktioniert in jedem modernen Browser."
+          }
+        }
+      },
+      "faq": {
+        "f01": {
+          "q": "Kann ich es ohne Konto ausprobieren?",
+          "a": "Ja. Das Beispielbuch läuft mit Mitlesen und braucht kein Konto und keinen Upload."
+        },
+        "f02": {
+          "q": "Sind die Stimmen menschlich?",
+          "a": "Nein. Es sind neuronale Text-zu-Sprache-Stimmen, die in Ihrem Browser laufen. Es gibt keinen menschlichen Sprecher."
+        },
+        "f03": {
+          "q": "Ist es kostenlos?",
+          "a": "Es gibt einen kostenlosen Tarif, und Mitglied kostet $6 im Monat. Ein kostenloses Konto umfasst bis zu fünf Bücher und 20 Stunden Vorlesen im Monat (etwa zwei Romane)."
+        }
+      }
+    }
+  }
+}

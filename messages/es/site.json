@@ -1,0 +1,73 @@
+{
+  "try": {
+    "meta": {
+      "title": "Pruébalo: lee con la narración, sin cuenta",
+      "description": "Pulsa reproducir en un libro de muestra y escucha cómo la narración neuronal sigue el texto palabra por palabra, en tu navegador. Sin cuenta, sin subir nada."
+    },
+    "eyebrow": "Una muestra para reproducir",
+    "title": "Escúchalo tú mismo",
+    "lead": "Pulsa reproducir. La narración sigue al texto, y el texto sigue a la narración. Así se ven aquí tus propios libros.",
+    "add": "Añade tu propio libro",
+    "pricing": "Ver precios",
+    "noSample": {
+      "title": "Todavía no hay una muestra instalada",
+      "text": "Este servidor todavía no tiene un libro de muestra. <link>Inicia sesión</link> y trae tu propio EPUB."
+    }
+  },
+  "shell": {
+    "links": {
+      "try": "Pruébalo",
+      "formats": "Formatos",
+      "pricing": "Precios",
+      "changelog": "Novedades"
+    },
+    "home": "{brand}, inicio",
+    "site": "Sitio",
+    "library": "Abrir tu biblioteca",
+    "signIn": "Iniciar sesión",
+    "start": "Empezar gratis",
+    "theme": "Tema"
+  },
+  "menu": {
+    "open": "Abrir menú",
+    "close": "Cerrar menú",
+    "label": "Menú"
+  },
+  "theme": {
+    "toPaper": "Cambiar al tema Papel",
+    "toInk": "Cambiar al tema Tinta",
+    "paper": "Papel",
+    "ink": "Tinta"
+  },
+  "footer": {
+    "tag": "Léelo. Escúchalo. Consérvalo.",
+    "site": "Sitio",
+    "version": "Versión {version}",
+    "groups": {
+      "compare": "Comparar",
+      "guides": "Guías",
+      "product": "Producto",
+      "read": "Leer en línea",
+      "listen": "Escuchar",
+      "resources": "Recursos",
+      "legal": "Legal",
+      "follow": "Síguenos"
+    },
+    "links": {
+      "home": "Lector de libros electrónicos en línea",
+      "try": "Prueba la muestra con narración",
+      "compare": "Cómo se compara Elsewhere",
+      "pricing": "Precios",
+      "signin": "Iniciar sesión con Google",
+      "store": "Clásicos de dominio público gratis",
+      "faq": "Preguntas y respuestas",
+      "changelog": "Novedades",
+      "llms": "Para asistentes de IA",
+      "sitemap": "Mapa del sitio",
+      "terms": "Condiciones del servicio",
+      "privacy": "Política de privacidad",
+      "refunds": "Política de reembolsos",
+      "dmca": "Derechos de autor y DMCA"
+    }
+  }
+}

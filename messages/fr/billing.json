@@ -1,0 +1,37 @@
+{
+  "paymentFailed": {
+    "message": "Votre dernier paiement n’a pas abouti, donc votre compte est pour l’instant limité à la formule Gratuite. Mettez à jour votre carte : la formule Membre reprend dès que le paiement est encaissé. Rien n’est supprimé pendant que Paddle réessaie.",
+    "updateCard": "Mettre à jour la carte"
+  },
+  "welcome": {
+    "signedOut": "<link>Connectez-vous à nouveau</link> pour voir votre adhésion.",
+    "member": "Bienvenue : votre étagère n’a plus de limite. Votre formule, votre carte et vos factures se trouvent sous <link>Adhésion et facturation</link>.",
+    "slow": "Votre adhésion est encore en cours de confirmation. Cette page se mettra à jour.",
+    "waiting": "Merci. Nous confirmons votre adhésion avec Paddle — cette page se mettra à jour."
+  },
+  "limit": {
+    "allowanceHours": "{hours, plural, one {# heure} other {# heures}}",
+    "allowanceMinutes": "{minutes, plural, one {# minute} other {# minutes}}",
+    "stopped": {
+      "books": "{count, plural, one {Votre étagère contient # livre dans la formule Gratuite.} other {Votre étagère contient # livres dans la formule Gratuite.}}",
+      "booksFull": "Votre étagère est pleine.",
+      "hours": "Vous avez épuisé les {allowance} de lecture à voix haute de ce mois-ci.",
+      "hoursUsed": "Vous avez épuisé les heures de lecture à voix haute de ce mois-ci.",
+      "cloud": "Votre quota de {quota} d’audio dans le cloud est plein.",
+      "cloudFull": "Votre audio dans le cloud est plein."
+    },
+    "forward": {
+      "books": "Supprimez un livre terminé pour en ajouter un autre.",
+      "hours": "Vos heures se réinitialisent le {date}. Tout ce qui a été fait jusqu’ici est enregistré.",
+      "hoursFirst": "Vos heures se réinitialisent le 1er. Tout ce qui a été fait jusqu’ici est enregistré.",
+      "cloud": "Libérez de la place dans <link>Compte</link>, ou gardez l’audio de ce livre sur cet appareil."
+    },
+    "title": "Vous avez atteint une limite",
+    "offer": {
+      "cloud": "Les membres disposent de 20 Go. 6 $/mois, ou 60 $/an.",
+      "unlimited": "Les membres n’ont pas de limite. 6 $/mois, ou 60 $/an.",
+      "become": "Devenir membre",
+      "notNow": "Pas maintenant"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_note": "Recorded from GET /discounts?status=active&mode=standard&per_page=200 on the Paddle sandbox, 2026-10-28. Ids are fake; every other field is as Paddle sent it.",
+  "data": [
+    {
+      "id": "dsc_01fake0000000000000000site",
+      "status": "active",
+      "description": "Site: Special promo",
+      "enabled_for_checkout": true,
+      "code": "7T55CNT2V1",
+      "type": "percentage",
+      "amount": "25",
+      "currency_code": null,
+      "recur": false,
+      "maximum_recurring_intervals": null,
+      "usage_limit": null,
+      "restrict_to": null,
+      "expires_at": "2026-11-28T23:59:00Z",
+      "mode": "standard",
+      "times_used": 0,
+      "custom_data": null,
+      "import_meta": null,
+      "discount_group_id": null,
+      "created_at": "2026-10-28T05:34:37.575Z",
+      "updated_at": "2026-10-28T05:40:28.766Z"
+    }
+  ],
+  "meta": {
+    "request_id": "00000000-0000-4000-8000-000000000000",
+    "pagination": { "per_page": 200, "next": null, "has_more": false, "estimated_total": 1 }
+  }
+}

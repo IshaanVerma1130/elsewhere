@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "定价",
+    "description": "免费方案可容纳五本书；会员则无限书籍和无限朗读。"
+  },
+  "title": "定价",
+  "lead": "朗读在你自己的设备上运行，因此对我们的成本很低。你付费的是存储空间。",
+  "invalidCode": "该代码已失效。",
+  "billing": "账单",
+  "monthly": "月付",
+  "yearly": "年付",
+  "comingSoon": "即将推出",
+  "free": {
+    "name": "免费",
+    "always": "永久",
+    "start": "开始阅读",
+    "items": {
+      "books": "书架上可容纳 5 本书",
+      "narration": "每月 20 小时朗读",
+      "cloud": "云端 1 GB 音频",
+      "voices": "所有声音，所有格式"
+    }
+  },
+  "member": {
+    "name": "会员",
+    "was": "原价 ",
+    "now": "现价 ",
+    "perYear": " / 年",
+    "perMonth": " / 月",
+    "billedYearly": "按年计费。赠送两个月。",
+    "become": "成为会员",
+    "items": {
+      "books": "无限书籍",
+      "narration": "无限朗读",
+      "cloud": "云端 20 GB 音频",
+      "room": "随时为你的新书留出空间"
+    }
+  },
+  "note": {
+    "usd": "价格以美元计。",
+    "terms": "税费在结账时计算。可随时取消。",
+    "refunds": "退款政策"
+  },
+  "promo": {
+    "labelPercent": "使用代码 {code}，享 {percent}% 折扣",
+    "labelFlat": "使用代码 {code}，减免 {amount}",
+    "appliesFirstPayment": "适用于你的首次付款。",
+    "appliesForever": "只要你是会员，持续有效。",
+    "appliesFirst": {
+      "month": "适用于你的{count, plural, other {前 # 个月}}。",
+      "year": "适用于你的{count, plural, other {前 # 年}}。"
+    },
+    "then": {
+      "month": "随后为每月 <b>{price}</b>。",
+      "year": "随后为每年 <b>{price}</b>。"
+    },
+    "renewsAt": {
+      "month": "续费时为每月 <b>{price}</b>。",
+      "year": "续费时为每年 <b>{price}</b>。"
+    },
+    "renewsDiscounted": "续费时按折后价格计费。"
+  },
+  "alreadyMember": "你已经是会员，无需再购买。欢迎回来。",
+  "yourPlan": "你的方案",
+  "checkoutFailed": "结账页面未能打开。请稍后再试。",
+  "manageBilling": "管理账单"
+}

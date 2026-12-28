@@ -1,0 +1,37 @@
+{
+  "paymentFailed": {
+    "message": "Tu último pago no se completó, así que tu cuenta usa por ahora los límites del plan Gratis. Actualiza tu tarjeta y Miembro volverá cuando se cobre el pago. Mientras Paddle reintenta el cobro, no se elimina nada.",
+    "updateCard": "Actualizar tarjeta"
+  },
+  "welcome": {
+    "signedOut": "<link>Inicia sesión de nuevo</link> para ver tu membresía.",
+    "member": "Bienvenido: tu estante ya no tiene límite. Tu plan, tu tarjeta y tus facturas están en <link>Membresía y facturación</link>.",
+    "slow": "Tu membresía todavía se está confirmando. Esta página se actualizará.",
+    "waiting": "Gracias. Estamos confirmando tu membresía con Paddle; esta página se actualizará."
+  },
+  "limit": {
+    "allowanceHours": "{hours, plural, one {# hora} other {# horas}}",
+    "allowanceMinutes": "{minutes, plural, one {# minuto} other {# minutos}}",
+    "stopped": {
+      "books": "{count, plural, one {Tu estante admite # libro en el plan Gratis.} other {Tu estante admite # libros en el plan Gratis.}}",
+      "booksFull": "Tu estante está lleno.",
+      "hours": "Has usado la lectura en voz alta de {allowance} de este mes.",
+      "hoursUsed": "Has usado las horas de lectura en voz alta de este mes.",
+      "cloud": "Tu audio en la nube ({quota}) está lleno.",
+      "cloudFull": "Tu audio en la nube está lleno."
+    },
+    "forward": {
+      "books": "Elimina un libro terminado para añadir otro.",
+      "hours": "Tus horas se restablecen el {date}. Todo lo creado hasta ahora está guardado.",
+      "hoursFirst": "Tus horas se restablecen el día 1. Todo lo creado hasta ahora está guardado.",
+      "cloud": "Libera espacio en <link>Cuenta</link>, o conserva el audio de este libro en este dispositivo."
+    },
+    "title": "Has llegado a un límite",
+    "offer": {
+      "cloud": "Los miembros tienen 20 GB. $6/mes, o $60/año.",
+      "unlimited": "Los miembros no tienen límite. $6/mes, o $60/año.",
+      "become": "Hazte miembro",
+      "notNow": "Ahora no"
+    }
+  }
+}

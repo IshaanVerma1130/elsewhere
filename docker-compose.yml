@@ -1,0 +1,200 @@
+# What both app containers share: everything but the build, name and port.
+x-app-common: &app-common
+  restart: unless-stopped
+  # Compose's default is 10s, then SIGKILL. On SIGTERM Next stops
+  # accepting connections and waits for the requests already running
+  # (start-server's cleanup), so a book upload or a rendition save that
+  # started before a deploy finishes instead of being cut off. Long
+  # enough for a large upload; a deploy that has nothing in flight does
+  # not wait at all.
+  stop_grace_period: 60s
+  depends_on:
+    postgres:
+      condition: service_healthy
+    # Starts the whole catalogue stack with the app. service_started and
+    # not healthy: search is optional, and an app that waited on it
+    # would stay down whenever the catalogue was.
+    gutendex-catalog:
+      condition: service_started
+  env_file: .env
+  environment:
+    # Overrides .env: the app reaches the catalogue API over the compose
+    # network, never over the internet.
+    GUTENDEX_URL: http://gutendex:8000
+    # The Store's search index (docker/gutendex/store_index.sql), read
+    # straight from the catalogue's own database. The app's database is not
+    # involved. When it cannot be reached the app falls back to GUTENDEX_URL.
+    GUTENDEX_DATABASE_URL: postgres://gutendex:${GUTENDEX_DB_PASSWORD:-gutendex}@gutendex-db:5432/gutendex
+    DATABASE_URL: postgres://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@postgres:5432/${POSTGRES_DB:-audiobook}
+    # Book images and any audio kept on the server live here. Overrides
+    # whatever .env sets, so the volume below is always what's mounted.
+    LOCAL_STORAGE_DIR: /data/storage
+    # The rotating file log, which /logs and GET /api/logs read. On a
+    # volume so it survives a redeploy.
+    LOG_DIR: /data/logs
+  volumes:
+    - storage-data:/data/storage
+    - log-data:/data/logs
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: audiobook-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: ${POSTGRES_DB:-audiobook}
+      # Consumed by the init script to create the integration-test database.
+      POSTGRES_TEST_DB: ${POSTGRES_TEST_DB:-audiobook_test}
+    ports:
+      # Loopback by default: Docker publishes on every interface otherwise,
+      # and its firewall rules bypass ufw.
+      - "${POSTGRES_PORT:-127.0.0.1:5432}:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./docker/postgres/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-audiobook}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  # The catalogue's own Postgres, apart from the app's: the Store's searches
+  # never compete with the app's queries, and a catalogue import can never
+  # touch the app's data. Sized small and capped: the whole catalogue is
+  # under 400 MB on disk. Internal only, like everything Gutendex.
+  gutendex-db:
+    image: postgres:17-alpine
+    container_name: audiobook-gutendex-db
+    restart: unless-stopped
+    command:
+      - postgres
+      - -c
+      - shared_buffers=128MB
+      - -c
+      - effective_cache_size=256MB
+      - -c
+      - work_mem=8MB
+      - -c
+      - maintenance_work_mem=64MB
+      - -c
+      - max_connections=40
+    environment:
+      POSTGRES_USER: gutendex
+      POSTGRES_PASSWORD: ${GUTENDEX_DB_PASSWORD:-gutendex}
+      POSTGRES_DB: gutendex
+    volumes:
+      - gutendex-pgdata:/var/lib/postgresql/data
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gutendex -d gutendex"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  # Project Gutenberg catalogue API (Gutendex), for "Find free books".
+  # Internal only: no `ports:`, so it is reachable as http://gutendex:8000
+  # from the app and from nothing outside the compose network. Its data is
+  # in gutendex-db above; docker/gutendex/bootstrap_db.py makes sure the
+  # database and role exist on every start.
+  gutendex: &gutendex
+    build:
+      context: docker/gutendex
+    image: audiobook-gutendex
+    container_name: audiobook-gutendex
+    restart: unless-stopped
+    init: true
+    depends_on:
+      gutendex-db:
+        condition: service_healthy
+    environment:
+      DATABASE_HOST: gutendex-db
+      DATABASE_PORT: "5432"
+      DATABASE_NAME: gutendex
+      DATABASE_USER: gutendex
+      DATABASE_PASSWORD: ${GUTENDEX_DB_PASSWORD:-gutendex}
+      # Used once per start, to make sure the database and role exist. In
+      # gutendex-db the gutendex role is the server's own superuser.
+      POSTGRES_ADMIN_USER: gutendex
+      POSTGRES_ADMIN_PASSWORD: ${GUTENDEX_DB_PASSWORD:-gutendex}
+    volumes:
+      - gutendex-data:/app/catalog_files
+    # Four gunicorn workers (serve.sh) fit well inside this.
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/', timeout=4)"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  # Imports the catalogue (~75k books, from Project Gutenberg's RDF
+  # archive) on first run; after that, at night, new books weekly and
+  # download counts monthly (docker/gutendex/refresh.sh). The same image as
+  # above. REFRESH_HOUR is in the container's time zone (UTC unless TZ is set).
+  gutendex-catalog:
+    <<: *gutendex
+    container_name: audiobook-gutendex-catalog
+    command: ["refresh.sh"]
+    # Started, not healthy: refresh.sh waits for the API itself. A catalogue
+    # that is slow to come up must not be what keeps anything else down.
+    depends_on:
+      gutendex:
+        condition: service_started
+    # A refresh unpacks and parses the whole RDF archive; more room than
+    # the API, still bounded.
+    mem_limit: 1536m
+    healthcheck:
+      disable: true
+
+  app:
+    <<: *app-common
+    # Named so scripts/deploy.sh can copy the build's static files out of
+    # it; compose would pick the same name in /opt/audiobook, but only by
+    # deriving it from the directory.
+    image: audiobook-app
+    build:
+      context: .
+      # NEXT_PUBLIC_* is inlined at build time, so this has to reach
+      # the BUILD, not just the container's environment. See the
+      # Dockerfile. Its value comes from this directory's .env, which
+      # compose reads for interpolation.
+      args:
+        NEXT_PUBLIC_SENTRY_DSN: ${NEXT_PUBLIC_SENTRY_DSN:-}
+    container_name: audiobook-app
+    ports:
+      - "${APP_PORT:-127.0.0.1:3000}:3000"
+
+  # The second copy of the app. A deploy recreates one container at a time
+  # while the other keeps answering, and Caddy sends each request to
+  # whichever is up (deploy/vps/Caddyfile). Off unless COMPOSE_PROFILES
+  # contains "replica": the Pi and a laptop run the one container. Same
+  # image as app, which deploy.sh builds once.
+  app2:
+    <<: *app-common
+    image: audiobook-app
+    container_name: audiobook-app2
+    profiles: ["replica"]
+    ports:
+      - "${APP2_PORT:-127.0.0.1:3001}:3000"
+
+  # The third copy, for the same reason as app2 and under the same profile.
+  # The box has four cores and one Node process answers on one event loop
+  # at a time; three leave the fourth to Postgres and Caddy.
+  app3:
+    <<: *app-common
+    image: audiobook-app
+    container_name: audiobook-app3
+    profiles: ["replica"]
+    ports:
+      - "${APP3_PORT:-127.0.0.1:3002}:3000"
+
+volumes:
+  postgres-data:
+  gutendex-data:
+  gutendex-pgdata:
+  storage-data:
+  log-data:

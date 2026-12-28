@@ -1,0 +1,73 @@
+{
+  "try": {
+    "meta": {
+      "title": "Probieren Sie es aus: Vorlesen zum Mitlesen, ohne Konto",
+      "description": "Spielen Sie ein Beispielbuch ab und hören Sie, wie neuronales Vorlesen den Text Wort für Wort in Ihrem Browser verfolgt. Kein Konto, kein Upload."
+    },
+    "eyebrow": "Eine Probe zum Abspielen",
+    "title": "Hören Sie selbst",
+    "lead": "Drücken Sie Abspielen. Das Vorlesen folgt dem Text, und der Text folgt dem Vorlesen. So sehen Ihre eigenen Bücher hier aus.",
+    "add": "Eigenes Buch hinzufügen",
+    "pricing": "Preise ansehen",
+    "noSample": {
+      "title": "Noch keine Probe installiert",
+      "text": "Auf diesem Server gibt es noch kein Beispielbuch. <link>Melden Sie sich an</link> und bringen Sie stattdessen ein eigenes EPUB mit."
+    }
+  },
+  "shell": {
+    "links": {
+      "try": "Ausprobieren",
+      "formats": "Formate",
+      "pricing": "Preise",
+      "changelog": "Änderungsprotokoll"
+    },
+    "home": "{brand}, Startseite",
+    "site": "Website",
+    "library": "Ihre Bibliothek öffnen",
+    "signIn": "Anmelden",
+    "start": "Kostenlos starten",
+    "theme": "Design"
+  },
+  "menu": {
+    "open": "Menü öffnen",
+    "close": "Menü schließen",
+    "label": "Menü"
+  },
+  "theme": {
+    "toPaper": "Zum Design Papier wechseln",
+    "toInk": "Zum Design Tinte wechseln",
+    "paper": "Papier",
+    "ink": "Tinte"
+  },
+  "footer": {
+    "tag": "Lesen. Hören. Behalten.",
+    "site": "Website",
+    "version": "Version {version}",
+    "groups": {
+      "compare": "Vergleiche",
+      "guides": "Ratgeber",
+      "product": "Produkt",
+      "read": "Online lesen",
+      "listen": "Hören",
+      "resources": "Ressourcen",
+      "legal": "Rechtliches",
+      "follow": "Folgen"
+    },
+    "links": {
+      "home": "Online-E-Book-Reader",
+      "try": "Die Mitlese-Probe ausprobieren",
+      "compare": "Wie sich Elsewhere vergleicht",
+      "pricing": "Preise",
+      "signin": "Mit Google anmelden",
+      "store": "Kostenlose Klassiker, gemeinfrei",
+      "faq": "Fragen und Antworten",
+      "changelog": "Änderungsprotokoll",
+      "llms": "Für KI-Assistenten",
+      "sitemap": "Sitemap",
+      "terms": "Nutzungsbedingungen",
+      "privacy": "Datenschutzerklärung",
+      "refunds": "Erstattungsrichtlinie",
+      "dmca": "Urheberrecht und DMCA"
+    }
+  }
+}

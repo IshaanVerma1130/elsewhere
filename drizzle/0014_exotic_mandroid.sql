@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX "renditions_storage_key_uq" ON "audio_renditions" USING btree ("storage_key") WHERE "audio_renditions"."storage_key" is not null;

@@ -1,0 +1,5 @@
+/* The theme switch: a quiet round button for the header (and /signin). It sits
+   inside .lp pages and on the older pages, so it reads the shared token names. */
+.lp-theme { flex: none; display: inline-grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 50%; background: transparent; color: var(--ink-soft); cursor: pointer; transition: background 0.3s, color 0.3s; }
+.lp-theme:hover { background: var(--paper-sunk, var(--ground-sunk)); color: var(--ink); }
+.lp-theme svg { width: 18px; height: 18px; }

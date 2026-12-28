@@ -1,0 +1,246 @@
+/* "How it compares." (Compare.tsx). Imported by the component.
+
+   One table for every visitor. Two layouts of it:
+
+   - From `md` (768px) up, the table fits its column: the wrapper does not
+     scroll, so it is not a scroll container, and each row's view()
+     timeline tracks the page's own scroll. Rows fade in as they enter,
+     where view timelines are supported and motion is not reduced; else
+     they stand. Nothing is pinned.
+   - Below `md`, the wrapper scrolls sideways. The row headers and our
+     column are sticky on the left; the five other columns share what is
+     left, one at a time, snapping (scroll-snap-type: x mandatory). The
+     "1 of 5" under it follows the scroll. */
+
+/* ---- Marks and notes ---- */
+.cmp-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-family: var(--font-literata), Georgia, serif;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+.cmp-mark--yes { color: var(--series-ready); }
+.cmp-mark--partial { color: var(--series-paused); }
+.cmp-mark--no { color: var(--series-failed); }
+.cmp-mark--unknown { color: var(--ink-faint); }
+
+.cmp-mark__icon {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.cmp-mark__half {
+  fill: currentColor;
+  stroke: none;
+}
+
+.cmp-note {
+  display: block;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  text-wrap: pretty;
+}
+.cmp-mark + .cmp-note { margin-top: 0.25rem; }
+.cmp-note.cmp-note--brief { display: none; }
+/* A column too narrow for the full line carries the brief one: every
+   phone column, and the six columns of a tablet-width table. */
+@media (max-width: 1023px) {
+  .cmp-note[data-has-brief] { display: none; }
+  .cmp-note.cmp-note--brief { display: block; }
+}
+
+/* ---- The table ---- */
+.cmp-wrap {
+  /* Positioned, so it is the containing block of the cells' sr-only
+     "Not confirmed" (absolutely placed). Unpositioned, their containing
+     block was outside the phone's scroller: each stood at its cell's place
+     in the scrolled table, past the scroller's edge, and widened the whole
+     page sideways. */
+  position: relative;
+  max-width: 100%;
+  min-width: 0;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-control, 8px);
+  /* Rounds the header's corners. Clip, not hidden: hidden would make the
+     wrapper a scroll container and stall the rows' view() timelines. */
+  overflow: clip;
+}
+.cmp-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+}
+.cmp-col-head { width: 10rem; }
+@media (min-width: 1024px) {
+  .cmp-col-head { width: 11.5rem; }
+}
+
+.cmp-table th,
+.cmp-table td {
+  padding: 0.875rem 0.875rem;
+  vertical-align: top;
+  border-bottom: 1px solid var(--rule);
+  background: var(--ground);
+}
+.cmp-table tbody tr:last-child > * { border-bottom: 0; }
+.cmp-table thead th,
+.cmp-table thead .cmp-table__corner {
+  font-family: var(--font-literata), Georgia, serif;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--ground-sunk);
+}
+.cmp-table tbody th {
+  font-family: var(--font-literata), Georgia, serif;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink);
+  text-wrap: balance;
+}
+/* Ours is set apart by a tint, not by colour alone: it is also the first
+   column and named in the caption. The tints are opaque, so a sticky
+   column covers what scrolls beneath it. */
+.cmp-table td[data-ours] {
+  background: color-mix(in oklab, var(--series-reading) 7%, var(--ground));
+}
+.cmp-table thead th[data-ours] {
+  color: var(--series-reading);
+  background: color-mix(in oklab, var(--series-reading) 12%, var(--ground-sunk));
+}
+
+/* Rows fade in as they scroll into view. Wide screens only: below `md`
+   the wrapper is the nearest scroll container, and it does not scroll
+   vertically, so a view() timeline there would never advance. */
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .cmp-table tbody tr {
+      animation: cmp-row-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+  }
+}
+@keyframes cmp-row-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* The pager and the edge fade belong to the phone's snap. */
+.cmp-pager { display: none; }
+.cmp-frame { margin-top: 2.5rem; }
+@media (min-width: 640px) { .cmp-frame { margin-top: 3rem; } }
+
+/* ---- Phone: ours pinned left, theirs one at a time ---- */
+@media (max-width: 767px) {
+  .cmp-wrap {
+    --cmp-head-w: 5.5rem;
+    --cmp-ours-w: 7rem;
+    --cmp-fixed-w: calc(var(--cmp-head-w) + var(--cmp-ours-w));
+    container-type: inline-size;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline-start: var(--cmp-fixed-w);
+    -webkit-overflow-scrolling: touch;
+  }
+  /* Each of their columns is whatever the two pinned ones leave. */
+  .cmp-table {
+    --cmp-theirs-w: max(6rem, calc(100cqi - var(--cmp-fixed-w) - 1.25rem));
+    width: calc(var(--cmp-fixed-w) + 5 * var(--cmp-theirs-w));
+  }
+  .cmp-col-head { width: var(--cmp-head-w); }
+  .cmp-col-ours { width: var(--cmp-ours-w); }
+  .cmp-col-theirs { width: var(--cmp-theirs-w); }
+
+  .cmp-table th,
+  .cmp-table td { padding: 0.625rem 0.625rem; }
+  .cmp-table thead th,
+  .cmp-table thead .cmp-table__corner { font-size: 0.8125rem; }
+  .cmp-table tbody th { font-size: 0.8125rem; }
+  .cmp-note { font-size: 0.8125rem; line-height: 1.4; }
+  .cmp-mark { font-size: 0.75rem; }
+
+  .cmp-table tbody th,
+  .cmp-table thead .cmp-table__corner {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+  }
+  .cmp-table [data-ours] {
+    position: sticky;
+    left: var(--cmp-head-w);
+    z-index: 2;
+    box-shadow: 1px 0 0 var(--rule);
+  }
+  .cmp-table thead th[data-theirs] { scroll-snap-align: start; }
+
+  /* A sliver of the next app shows at the right edge, and a fade says there is more. */
+  .cmp-frame { position: relative; margin-top: 0.75rem; }
+  .cmp-frame::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 2.5rem;
+    border-radius: 0 0.5rem 0.5rem 0;
+    background: linear-gradient(to right, transparent, var(--ground) 85%);
+    opacity: 0.9;
+    pointer-events: none;
+    transition: opacity 0.3s;
+  }
+  .cmp-frame[data-end]::after { opacity: 0; }
+
+  /* Which app is showing, with a button either side. Sticks under the page's bar while the table is read. */
+  .cmp-pager {
+    position: sticky;
+    top: 4.25rem;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-top: 1.75rem;
+    padding: 0.5rem 0;
+    background: var(--ground);
+    font-size: 0.9375rem;
+  }
+  .cmp-pager p { margin: 0; text-align: center; }
+  .cmp-pager button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    flex: none;
+    border-radius: 999px;
+    color: var(--ink);
+    background: var(--ground-sunk);
+    box-shadow: inset 0 0 0 1px var(--rule-strong);
+  }
+  .cmp-pager button:disabled { opacity: 0.35; }
+  .cmp-pager svg { width: 1.25rem; height: 1.25rem; }
+}
+
+/* ---- Sources ---- */
+.cmp-sources summary { width: fit-content; }
+.cmp-sources ul { max-width: 48rem; }

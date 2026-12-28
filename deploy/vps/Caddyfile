@@ -1,0 +1,88 @@
+{
+	servers {
+		# Cloudflare's ranges, kept current by cloudflare-ips.sh.
+		import /etc/caddy/cloudflare-proxies.conf
+		client_ip_headers CF-Connecting-IP
+	}
+}
+
+__DOMAIN__ {
+	tls /etc/caddy/origin.pem /etc/caddy/origin.key
+
+	encode zstd gzip
+
+	# One JSON line per request to the journal (journalctl -u caddy): status,
+	# total time ("duration"), and the CF-Ray header, which ties a slow
+	# request here to the one Cloudflare saw. Cookie and Authorization are
+	# redacted by Caddy itself.
+	log
+
+	header {
+		Strict-Transport-Security "max-age=63072000; includeSubDomains"
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		X-Frame-Options SAMEORIGIN
+		-Server
+	}
+
+	# Build assets are served from a directory that every deploy adds to and
+	# none replaces (scripts/deploy.sh, publish_static). A tab opened before
+	# a deploy still asks for the old build's hashed chunks, and the new
+	# container does not have them: they were a 404 until the user reloaded.
+	# Names are content-hashed, so the union of builds is safe to serve.
+	# pass_thru hands anything not on disk to the app, so a file the
+	# directory lacks is no worse than before.
+	#
+	# The three headers repeat what next.config.ts and Next send on these
+	# files. COOP and COEP matter beyond caching: the MP3 encoder worker is
+	# bundled under /_next/static, and a worker script without COEP is
+	# refused on a cross-origin-isolated page.
+	route {
+		@static path /_next/static/*
+		header @static {
+			>Cache-Control "public, max-age=31536000, immutable"
+			>Cross-Origin-Opener-Policy same-origin
+			>Cross-Origin-Embedder-Policy require-corp
+		}
+		file_server @static {
+			root /srv/audiobook-static
+			pass_thru
+		}
+
+		# Three app containers, replaced one at a time by a deploy
+		# (scripts/deploy.sh, roll), so two are always up. Least-conn
+		# sends each request to the container with the fewest in flight,
+		# which keeps a slow page (the Store) from queuing behind its own
+		# turn; a probe of /api/health every 5s takes a
+		# container out of the list while it restarts, and fail_duration
+		# does the same at once for one that just refused a connection.
+		# A request that still lands on a container that is going away is
+		# retried on the other (a refused connection sent nothing, so it
+		# is safe for any method), and one already running on it finishes:
+		# the container drains on SIGTERM (stop_grace_period in
+		# docker-compose.yml). lb_try_duration is the backstop for the
+		# moment both are down, a crash or the first deploy: Caddy holds
+		# the request up to 30s, under Cloudflare's 100s origin timeout.
+		#
+		# The rate limiter keys on x-real-ip; without the trusted ranges
+		# above the "client" is a Cloudflare edge shared by every reader
+		# behind it.
+		reverse_proxy 127.0.0.1:3000 127.0.0.1:3001 127.0.0.1:3002 {
+			header_up X-Real-IP {client_ip}
+			lb_policy least_conn
+			lb_try_duration 30s
+			lb_try_interval 100ms
+			health_uri /api/health
+			health_interval 5s
+			health_timeout 3s
+			fail_duration 5s
+		}
+	}
+}
+
+# Cloudflare's origin certificate covers the wildcard, so the origin can
+# send www to the apex itself.
+www.__DOMAIN__ {
+	tls /etc/caddy/origin.pem /etc/caddy/origin.key
+	redir https://__DOMAIN__{uri} permanent
+}

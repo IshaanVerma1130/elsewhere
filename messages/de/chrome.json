@@ -1,0 +1,63 @@
+{
+  "language": {
+    "label": "Sprache"
+  },
+  "headBack": {
+    "library": "Bibliothek",
+    "home": "Startseite",
+    "back": "Zurück",
+    "to": {
+      "library": "Zurück zur Bibliothek",
+      "home": "Zurück zur Startseite",
+      "book": "Zurück zum Buch",
+      "store": "Zurück zum Store",
+      "settings": "Zurück zu den Einstellungen",
+      "account": "Zurück zum Konto",
+      "logs": "Zurück zu den Protokollen",
+      "sample": "Zurück zur Probe",
+      "last": "Zurück zur letzten Seite"
+    }
+  },
+  "libraryStoreTabs": {
+    "label": "Bücher",
+    "library": "Bibliothek",
+    "store": "Store"
+  },
+  "sheet": {
+    "close": "Schließen"
+  },
+  "theme": {
+    "label": "Seitenfarbe",
+    "grounds": {
+      "light": "Papier",
+      "newsprint": "Zeitungspapier",
+      "warm": "Warm",
+      "dark": "Tinte",
+      "night": "Nacht",
+      "lamplight": "Lampenlicht"
+    }
+  },
+  "signOut": {
+    "action": "Abmelden",
+    "title": "Von {name} abmelden?",
+    "audioStays": "Audio, das auf diesem Gerät erzeugt wurde, bleibt in diesem Browser. Sie erreichen es wieder, wenn Sie sich im selben Browser erneut anmelden.",
+    "stillGenerating": "Ein Buch wird noch erzeugt. Beim Abmelden wird das zuerst angehalten. Alles, was bisher erzeugt wurde, bleibt erhalten.",
+    "cancel": "Abbrechen",
+    "stopping": "Wird angehalten…",
+    "signingOut": "Wird abgemeldet…",
+    "stopAndSignOut": "Anhalten und abmelden"
+  },
+  "profileMenu": {
+    "account": "Konto",
+    "settings": "Einstellungen",
+    "member": "Mitglied",
+    "free": "Kostenlos",
+    "upgrade": "Zu Mitglied wechseln",
+    "usageUnavailable": "Ihre Nutzung ist gerade nicht verfügbar.",
+    "meters": {
+      "narration": "Vorlesen in diesem Monat",
+      "cloudAudio": "Audio in der Cloud",
+      "books": "Bücher"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "listenFromHere": "Von hier aus anhören",
+  "colours": {
+    "yellow": "Gelb",
+    "green": "Grün",
+    "blue": "Blau",
+    "pink": "Rosa",
+    "purple": "Lila"
+  },
+  "frontMatter": {
+    "title": "Einleitende Seiten",
+    "notNarrated": "Diese Seiten werden nicht vorgelesen.",
+    "narrateFrom": "Ab hier vorlesen",
+    "narrateFailed": "Der Beginn des Vorlesens konnte nicht geändert werden. Versuche es erneut.",
+    "narrateBusy": "Audio wird erstellt. Warte, bis es fertig ist."
+  },
+  "narrationRail": {
+    "currentLine": "Aktuelle Zeile"
+  },
+  "bookNote": {
+    "label": "Notiz {label}"
+  },
+  "formatNote": {
+    "pdf": "PDF. Der Text wurde aus dem Seitenlayout gelesen, daher kann eine Überschrift, eine Fußnote oder eine zweispaltige Seite an der falschen Stelle erscheinen.",
+    "comic": "Ein Comic: Seine Seiten sind Bilder, deshalb wird er hier gelesen, aber nicht vorgelesen."
+  },
+  "noteAnchor": {
+    "label": "Notiz: {preview}"
+  },
+  "playFromHere": {
+    "label": "Von hier aus abspielen"
+  },
+  "bookmarkButton": {
+    "added": "Lesezeichen gesetzt",
+    "removed": "Lesezeichen entfernt",
+    "noText": "Auf dieser Seite gibt es keinen Text für ein Lesezeichen",
+    "failed": "Das Lesezeichen konnte nicht gespeichert werden",
+    "remove": "Lesezeichen entfernen",
+    "add": "Diese Seite mit Lesezeichen versehen"
+  },
+  "marksIndex": {
+    "noAudio": "Einige dieser Stellen haben auf diesem Gerät kein Audio und können hier nicht angehört werden.",
+    "filter": "Notizen filtern",
+    "all": "Alle {count}",
+    "jump": "Dorthin springen",
+    "kindChip": {
+      "highlight": "Markiert {count}",
+      "underline": "Unterstrichen {count}"
+    },
+    "colourChip": {
+      "yellow": "Gelb {count}",
+      "green": "Grün {count}",
+      "blue": "Blau {count}",
+      "pink": "Rosa {count}",
+      "purple": "Lila {count}"
+    }
+  },
+  "chapterNav": {
+    "contents": "Inhalt",
+    "narrationHere": "Das Vorlesen ist hier",
+    "voicing": {
+      "none": "Nicht vorgelesen",
+      "partial": "Teilweise vorgelesen, {done} von {total} Stellen",
+      "ready": "Vorgelesen"
+    }
+  },
+  "markPopover": {
+    "editMark": "Markierung bearbeiten",
+    "markPassage": "Diese Stelle markieren",
+    "highlight": "Markieren",
+    "removeHighlight": "Markierung entfernen",
+    "underline": "Unterstreichen",
+    "removeUnderline": "Unterstreichung entfernen",
+    "editNote": "Notiz bearbeiten",
+    "addNote": "Notiz hinzufügen",
+    "removeMark": "Markierung entfernen",
+    "remove": "Entfernen",
+    "close": "Schließen",
+    "note": "Notiz",
+    "notePlaceholder": "Woran wollten Sie sich erinnern?",
+    "saveNote": "Notiz speichern"
+  },
+  "highlight": {
+    "noteTitle": "Notiz zu dieser Stelle",
+    "passageQuote": "„{words}“",
+    "noAudio": "Für diese Stelle gibt es noch kein Audio",
+    "backToNarration": "Zurück zum Vorlesen"
+  },
+  "bookmarks": {
+    "today": "Heute",
+    "title": "Lesezeichen",
+    "titleCount": "Lesezeichen · {count}",
+    "emptyTitle": "Noch keine Lesezeichen",
+    "emptyBody": "Drücken Sie die Lesezeichen-Schaltfläche, um die Seite zu markieren, auf der Sie gerade sind, so viele, wie Sie möchten. Sie sammeln sich hier in der Reihenfolge des Buches.",
+    "remove": "Lesezeichen entfernen: {label}"
+  },
+  "notes": {
+    "title": "Notizen & Markierungen",
+    "titleCount": "Notizen & Markierungen · {count}",
+    "emptyTitle": "Noch nichts markiert",
+    "emptyBody": "Wählen Sie beliebige Wörter im Buch aus, um sie zu markieren, zu unterstreichen oder eine Notiz daneben zu schreiben. Alles, was Sie markieren, sammelt sich hier.",
+    "preparing": "Wird vorbereitet…",
+    "download": "Notizen herunterladen",
+    "failed": "Die Notizen konnten nicht gespeichert werden. Versuchen Sie es erneut oder wählen Sie Markdown."
+  },
+  "contents": {
+    "title": "Inhalt",
+    "openingPages": "Einleitende Seiten",
+    "through": "{percent}% gelesen"
+  },
+  "pageIndicator": {
+    "goTo": "Zu Seite springen",
+    "label": "Seite {page} von {total}",
+    "valueTextIn": "Seite {page} von {total}, {chapter}",
+    "ofTotal": "{page} von {total}",
+    "release": "Loslassen, um dorthin zu gelangen",
+    "printed": "Gedruckte Seite",
+    "printedPlaceholder": "z. B. 47",
+    "noSuchPage": "Keine Seite „{label}“ in diesem Buch."
+  },
+  "chrome": {
+    "bar": "Leser",
+    "library": "Bibliothek",
+    "contents": "Inhalt",
+    "notes": "Notizen",
+    "notesCount": "Notizen, {count}",
+    "bookmarks": "Lesezeichen",
+    "bookmarksCount": "Lesezeichen, {count}",
+    "themesSettings": "Designs & Einstellungen",
+    "audio": "Audio",
+    "menuList": "Lesermenü",
+    "contentsPercent": "· {percent}%",
+    "menu": "Menü",
+    "closeMenu": "Menü schließen"
+  },
+  "settings": {
+    "themesTitle": "Designs & Einstellungen",
+    "customise": "Anpassen",
+    "smaller": "Kleinerer Text",
+    "larger": "Größerer Text",
+    "theme": "Design",
+    "view": "Ansicht",
+    "scroll": "Scrollen",
+    "page": "Seite",
+    "spread": "Doppelseite",
+    "pages": "Seiten",
+    "formatting": "Formatierung",
+    "backToThemes": "Zurück zu den Designs",
+    "themes": "Designs",
+    "text": "Text",
+    "font": "Schrift",
+    "bold": "Fettschrift",
+    "layout": "Layout",
+    "lineSpacing": "Zeilenabstand",
+    "leading": {
+      "tight": "Eng",
+      "standard": "Normal",
+      "loose": "Weit"
+    },
+    "margins": "Ränder",
+    "margin": {
+      "narrow": "Schmal",
+      "standard": "Normal",
+      "wide": "Breit"
+    },
+    "justify": "Blocksatz",
+    "listening": "Anhören",
+    "highlightWord": "Das gesprochene Wort markieren",
+    "keyboard": "Tastatur",
+    "shortcut": {
+      "playPause": "Abspielen oder pausieren",
+      "sentence": "Vorheriger oder nächster Satz",
+      "chapter": "Vorheriges oder nächstes Kapitel",
+      "menu": "Menü anzeigen",
+      "page": "Vorherige oder nächste Seite"
+    },
+    "reset": "Auf Standard zurücksetzen",
+    "saveFailed": "Das konnte nicht gespeichert werden. Ihre vorherige Einstellung ist wieder da."
+  },
+  "imageZoom": {
+    "in": "Vergrößern",
+    "out": "Verkleinern",
+    "reset": "Zoom zurücksetzen"
+  },
+  "pages": {
+    "previous": "Vorherige Seite",
+    "next": "Nächste Seite"
+  },
+  "pane": {
+    "empty": "Dieses Buch hat noch keinen Text zum Anzeigen."
+  }
+}

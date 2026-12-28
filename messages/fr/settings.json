@@ -1,0 +1,120 @@
+{
+  "page": {
+    "title": "Réglages",
+    "appearance": {
+      "title": "Apparence",
+      "body": "La couleur de la page sur laquelle vous lisez. Elle est conservée dans ce navigateur."
+    },
+    "language": {
+      "title": "Langue",
+      "body": "La langue de l'interface. Elle est conservée dans ce navigateur."
+    },
+    "defaultVoice": {
+      "title": "Voix par défaut",
+      "body": "La voix avec laquelle commence un nouveau livre. Les livres déjà configurés gardent la leur, et vous pouvez toujours en choisir une autre pour n’importe quel livre."
+    },
+    "readingView": {
+      "title": "Affichage de lecture",
+      "body": "Comment chaque livre s’ouvre. Un livre dont vous changez depuis son menu Aa garde son propre affichage. Pages tourne une double page à la fois sur grand écran, et une page à la fois sur téléphone."
+    },
+    "install": {
+      "title": "Installer l’application",
+      "body": "Ouvrez {name} depuis votre écran d’accueil ou votre dock, dans sa propre fenêtre."
+    },
+    "tour": {
+      "title": "Visite",
+      "body": "La courte visite de la bibliothèque et du lecteur que vous avez vue lors de votre première connexion."
+    },
+    "feedback": {
+      "title": "Retour",
+      "body": "Dites-nous ce qui est cassé ou manquant. Vous pouvez joindre des captures d’écran ou un court enregistrement d’écran.",
+      "send": "Envoyer un retour"
+    },
+    "accountNote": "Votre formule, vos données, votre stockage dans le cloud et la déconnexion se trouvent dans <link>Compte</link>."
+  },
+  "apiKey": {
+    "saveFailed": "Échec de l’enregistrement",
+    "title": "Voix Gemini",
+    "intro": "Nécessaire seulement lorsque ce serveur lit à voix haute avec Gemini au lieu de votre navigateur. La clé est stockée chiffrée et n’est plus jamais affichée. Laissez vide pour utiliser la clé du serveur, s’il en a une.",
+    "saved": "Enregistrée : <masked>{key}</masked>",
+    "none": "Aucune clé enregistrée.",
+    "label": "Clé d’API Gemini",
+    "save": "Enregistrer",
+    "remove": "Retirer"
+  },
+  "defaultVoice": {
+    "saved": "Enregistré. Les nouveaux livres commenceront avec cette voix.",
+    "failed": "Impossible d’enregistrer. Réessayez."
+  },
+  "view": {
+    "label": "Affichage par défaut",
+    "options": {
+      "pages": {
+        "label": "Pages",
+        "hint": "Tournées une page à la fois"
+      },
+      "scroll": {
+        "label": "Défilement",
+        "hint": "Une colonne, qui défile sur la page"
+      }
+    },
+    "failed": "Impossible d’enregistrer. Votre choix précédent est rétabli."
+  },
+  "onboarding": {
+    "title": "Comment souhaitez-vous lire ?",
+    "intro": "Chaque livre s’ouvre ainsi. Vous pouvez changer n’importe quel livre depuis son menu Aa, et modifier ce réglage dans les Réglages.",
+    "phoneNote": "Pages nécessite un écran plus large ; sur téléphone, les livres défilent toujours.",
+    "failed": "Impossible d’enregistrer. Réessayez.",
+    "continue": "Continuer"
+  },
+  "cloud": {
+    "title": "Stockage dans le cloud",
+    "intro": "Ce que ce compte conserve dans le cloud, sur les {quota} qui lui sont attribués.",
+    "empty": "Aucun livre n’est stocké dans le cloud.",
+    "row": {
+      "otherBrowser": "Certains passages ont été générés dans un autre navigateur.",
+      "needs": "Besoin de {needed} · {free} libre.",
+      "busy": "Ce livre est déjà en cours de déplacement ou de génération vers le cloud.",
+      "notCloud": "L’audio de ce livre n’est plus dans le cloud. Rien n’a été supprimé.",
+      "deleteFailed": "L’audio n’a pas pu être supprimé.",
+      "unreachable": "Impossible de joindre le serveur. Rien n’a été supprimé.",
+      "moving": "Déplacement vers cet appareil · {done} sur {total}",
+      "confirm": "Supprimer l’audio de ce livre dans le cloud ? Cette action est irréversible.",
+      "deleting": "Suppression…",
+      "deletePermanently": "Supprimer définitivement",
+      "keep": "Le garder",
+      "movingShort": "Déplacement…",
+      "move": "Déplacer vers cet appareil",
+      "deleteAudio": "Supprimer l’audio"
+    }
+  },
+  "data": {
+    "deleteFailed": "Impossible de supprimer le compte. Rien n’a été retiré.",
+    "unreachable": "Impossible de joindre le serveur. Rien n’a été retiré.",
+    "yourData": {
+      "title": "Vos données",
+      "bodyEmail": "Tout ce que ce service conserve sur {email} : votre bibliothèque, le texte de chaque livre et l’endroit où vous en étiez. L’audio n’est pas inclus : il se trouve dans ce navigateur, et « Exporter en M4B » sur une page de livre est la façon de l’en sortir.",
+      "bodyYou": "Tout ce que ce service conserve sur vous : votre bibliothèque, le texte de chaque livre et l’endroit où vous en étiez. L’audio n’est pas inclus : il se trouve dans ce navigateur, et « Exporter en M4B » sur une page de livre est la façon de l’en sortir.",
+      "download": "Télécharger mes données"
+    },
+    "delete": {
+      "title": "Supprimer le compte",
+      "body": "Cela supprime tout sur le serveur : vos livres, leur texte et tout audio stocké dans le cloud. L’audio enregistré dans ce navigateur est aussi effacé ; l’audio de vos autres appareils y reste jusqu’à ce que vous l’effaciez. Cette action est irréversible : téléchargez d’abord vos données si vous voulez en garder une partie.",
+      "memberNote": "Votre adhésion est résiliée dès maintenant. Le reste de cette période n’est pas remboursé, sauf s’il tombe dans le cadre de la <link>politique de remboursement</link>.",
+      "confirmLabel": "Tapez « {word} » pour confirmer",
+      "button": "Supprimer mon compte"
+    },
+    "sheet": {
+      "title": "Supprimer votre compte ?",
+      "doneTitle": "Compte supprimé",
+      "doneBody": "Votre compte et tout ce qui se trouvait sur le serveur ont disparu. Redirection vers la page de connexion.",
+      "body": "Cela supprime vos livres, leur texte, l’endroit où vous en étiez et tout audio stocké dans le cloud, puis le compte lui-même. L’audio enregistré dans ce navigateur est aussi effacé.",
+      "bodyMember": "Cela supprime vos livres, leur texte, l’endroit où vous en étiez et tout audio stocké dans le cloud, puis le compte lui-même. Votre adhésion est d’abord résiliée. L’audio enregistré dans ce navigateur est aussi effacé.",
+      "irreversible": "Cette action est irréversible.",
+      "goToSignIn": "Aller à la connexion",
+      "deleting": "Suppression…",
+      "delete": "Supprimer",
+      "notNow": "Pas maintenant"
+    }
+  }
+}

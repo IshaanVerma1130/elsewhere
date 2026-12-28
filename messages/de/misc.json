@@ -1,0 +1,192 @@
+{
+  "feedback": {
+    "label": "Feedback",
+    "tooMany": "Sie haben schon einige gesendet. Versuchen Sie es in ein paar Minuten noch einmal.",
+    "sendFailed": "Ihr Feedback konnte nicht gesendet werden. Versuchen Sie es gleich noch einmal.",
+    "unreachable": "Der Server konnte nicht erreicht werden. Ihre Nachricht ist noch da.",
+    "thanks": "Vielen Dank",
+    "sentBody": "Ihr Feedback ist auf dem Weg zu uns. Falls wir etwas nachfragen müssen, schreiben wir an die Adresse in Ihrem Konto.",
+    "close": "Schließen",
+    "title": "Feedback senden",
+    "intro": "Etwas ist kaputt, etwas fehlt, etwas gefällt. Ein Screenshot oder eine kurze Bildschirmaufnahme hilft.",
+    "fieldLabel": "Ihr Feedback",
+    "placeholder": "Was ist passiert, oder was möchten Sie sehen?",
+    "remove": "{name} entfernen",
+    "attach": "Bilder oder Videos anhängen",
+    "limits": "Bis zu {count} Dateien, zusammen 24 MB.",
+    "cancel": "Abbrechen",
+    "sending": "Wird gesendet…"
+  },
+  "tour": {
+    "library": {
+      "addBook": {
+        "title": "Ein Buch hinzufügen",
+        "body": "Ziehen Sie ein Buch, das Ihnen gehört, hierher, oder wählen Sie eines von diesem Computer. Es wird in Abschnitte geteilt und zum Lesen aufbereitet."
+      },
+      "freeBooks": {
+        "title": "Oder finden Sie ein kostenloses",
+        "body": "Stöbern Sie im Store in den gemeinfreien Büchern von Project Gutenberg, und fügen Sie mit einem Tipp eines hinzu."
+      },
+      "account": {
+        "title": "Ihr Konto",
+        "body": "Ihr Tarif und was davon übrig ist, die Einstellungen für Ihre Stimme und wo Ihr Audio gespeichert wird, sowie die Seitenfarbe: Papier, Warm, Zeitungspapier, Tinte, Nacht oder Lampenlicht."
+      }
+    },
+    "reader": {
+      "reading": {
+        "title": "Hier lesen",
+        "body": "Tippen Sie auf eine Stelle mit Audio, um von dort aus zu hören. Die gerade gelesene Zeile wird über die Seite hinweg verfolgt."
+      },
+      "menu": {
+        "title": "Inhalt, Notizen und Designs",
+        "body": "Gehen Sie an den Anfang der Seite, oder tippen Sie auf einem Telefon auf die Seite, um das Menü wieder einzublenden."
+      },
+      "player": {
+        "title": "Anhören",
+        "body": "Machen Sie dieses Buch zu einem Hörbuch, dann spielen Sie es ab, überspringen Sie einen Satz, ändern Sie die Geschwindigkeit oder stellen Sie einen Schlaftimer ein."
+      }
+    },
+    "themes": {
+      "themesTiles": {
+        "title": "Seite wählen",
+        "body": "Jedes Design ist ein Untergrund und eine Schriftfarbe zum Lesen. Es begleitet Sie in jedes Buch."
+      },
+      "themesSize": {
+        "title": "Textgröße",
+        "body": "Kleiner oder größer, für jedes Buch. Die Seite behält Ihre Stelle, wenn der Text umbricht."
+      },
+      "themesCustomise": {
+        "title": "Anpassen",
+        "body": "Schrift, Fettschrift, Zeilenabstand und Ränder."
+      }
+    },
+    "studio": {
+      "studioVoice": {
+        "title": "Stimme wählen",
+        "body": "Spielen Sie eine Probe ab, um sie zu hören. Die Stimme liest das ganze Buch, erzeugt direkt hier in Ihrem Browser."
+      },
+      "studioStorage": {
+        "title": "Wo das Audio gespeichert wird",
+        "body": "In Ihrem Konto, um auf jedem Gerät zu hören, oder nur in diesem Browser."
+      },
+      "studioStart": {
+        "title": "Das Hörbuch erzeugen",
+        "body": "Es beginnt auf der ersten Seite. Sie können innerhalb einer Minute zuhören, während der Rest erzeugt wird."
+      },
+      "studioProgress": {
+        "title": "Audio wird erzeugt",
+        "body": "Wie viel bisher fertig ist. Lassen Sie diesen Tab offen; wenn Sie ihn schließen, geht es beim nächsten Mal von hier aus weiter."
+      },
+      "studioStop": {
+        "title": "Jederzeit anhalten",
+        "body": "Was erzeugt wurde, bleibt. Sie können später dort weitermachen, wo Sie angehalten haben."
+      },
+      "studioMore": {
+        "title": "Weitere Optionen",
+        "body": "Stimme ändern, Audio verschieben oder sichern, exportieren oder löschen."
+      }
+    },
+    "count": "{current} von {total}",
+    "skip": "Rundgang überspringen",
+    "back": "Zurück",
+    "done": "Fertig",
+    "next": "Weiter",
+    "label": "Rundgang",
+    "replay": "Rundgang wiederholen",
+    "unreachable": "Der Server konnte nicht erreicht werden. Versuchen Sie es erneut."
+  },
+  "install": {
+    "installed": "Installiert. Öffnen Sie es über Ihren Startbildschirm oder das Dock.",
+    "action": "App installieren",
+    "short": "Installieren",
+    "title": "{name} installieren",
+    "close": "Schließen",
+    "intro": "Es öffnet sich in einem eigenen Fenster. Die Installation erlaubt ihm nicht, im Hintergrund zu erzeugen: Wenn Sie wegwechseln, wird es angehalten, und „Fortsetzen“ macht dort weiter, wo es aufgehört hat.",
+    "now": "Jetzt installieren",
+    "fromMenu": "Ihr Browser installiert Apps über sein Menü.",
+    "howLabel": "So installieren Sie",
+    "tabs": {
+      "iphone": "iPhone / iPad",
+      "android": "Android",
+      "laptop": "Laptop"
+    },
+    "safariOnly": "Das kann nur Safari. Öffnen Sie diese Seite zuerst in Safari.",
+    "steps": {
+      "iphone": {
+        "lead": "In Safari:",
+        "share": "Tippen Sie in der Symbolleiste auf die Teilen-Schaltfläche.",
+        "addToHome": "Scrollen Sie nach unten, und wählen Sie „Zum Home-Bildschirm“.",
+        "add": "Tippen Sie auf „Hinzufügen“."
+      },
+      "android": {
+        "lead": "In Chrome:",
+        "menu": "Tippen Sie oben rechts auf das Menü mit den drei Punkten.",
+        "install": "Wählen Sie „App installieren“ oder „Zum Startbildschirm hinzufügen“.",
+        "confirm": "Tippen Sie auf „Installieren“."
+      }
+    },
+    "laptop": {
+      "chrome": "Klicken Sie rechts in der Adressleiste auf das Installationssymbol, oder öffnen Sie das Menü mit den drei Punkten, dann Streamen, speichern und teilen und Seite als App installieren.",
+      "edge": "Klicken Sie in der Adressleiste auf das Installationssymbol, oder öffnen Sie das Menü, dann Apps und Diese Website als App installieren.",
+      "safariName": "Safari auf dem Mac (Sonoma oder neuer)",
+      "safari": "Wählen Sie in der Menüleiste Ablage und dann Zum Dock hinzufügen.",
+      "firefox": "Firefox kann keine Web-Apps auf einem Computer installieren. Verwenden Sie Chrome oder Edge."
+    }
+  },
+  "welcome": {
+    "meta": {
+      "title": "Willkommen"
+    },
+    "title": "Willkommen",
+    "thanks": "Danke.",
+    "back": "Zurück zu Ihrem Regal"
+  },
+  "error": {
+    "title": "Diese Seite konnte nicht geladen werden",
+    "retry": "Erneut versuchen",
+    "back": "Zurück zur Bibliothek",
+    "safe": "Ihre Stelle im Buch und das Audio in diesem Browser sind sicher. Ein erneuter Versuch klappt meistens.",
+    "reference": "Referenz {digest}"
+  },
+  "support": {
+    "meta": {
+      "title": "Support"
+    },
+    "title": "Support",
+    "billing": {
+      "heading": "Abrechnung und Ihr Tarif",
+      "body": "Ihr Tarif, Ihre Karte, Zahlungen und Rechnungen finden Sie auf der <account>Kontoseite</account>. Dort können Sie Ihre Karte aktualisieren, zwischen monatlich und jährlich wechseln und kündigen. Eine Kündigung wirkt zum Ende des bezahlten Zeitraums."
+    },
+    "refunds": {
+      "heading": "Erstattungen",
+      "body": "Sie können innerhalb von 14 Tagen nach Ihrer ersten Zahlung anfragen. Stellen Sie die Anfrage im Bereich Zahlungen auf Ihrer <account>Kontoseite</account>. Was danach mit Ihrem Konto geschieht, regelt die <policy>Erstattungsrichtlinie</policy>."
+    },
+    "data": {
+      "heading": "Ihre Bücher und Daten",
+      "body": "Den Export Ihrer Daten, das Löschen des Cloud-Audios und das Löschen Ihres Kontos finden Sie auf der <account>Kontoseite</account>. Audio, das im Browser gespeichert ist, bleibt dort. Exportieren Sie das Audio eines Buches als M4B aus dem Audio Studio, bevor Sie es entfernen."
+    },
+    "write": {
+      "heading": "Schreiben Sie uns",
+      "body": "Erzählen Sie uns, was passiert ist und was Sie erwartet haben. Ein Screenshot hilft. Wir antworten an die E-Mail-Adresse Ihres Kontos, oder schreiben Sie an <mail>diese Adresse</mail>.",
+      "send": "Nachricht senden"
+    }
+  },
+  "changelog": {
+    "meta": {
+      "title": "Änderungsprotokoll",
+      "description": "Was sich in {name} geändert hat, Version für Version."
+    },
+    "title": "Änderungsprotokoll",
+    "lead": "Was sich in {name} geändert hat, Version für Version. Neue Einträge erscheinen hier am Tag ihrer Veröffentlichung.",
+    "english": "Die Einträge unten sind auf Englisch verfasst.",
+    "latestIs": "Die neueste ist <b>v{version}</b>",
+    "jump": "Zu einer Version springen",
+    "release": "Version",
+    "latest": "Neueste",
+    "highlights": "Neuerungen",
+    "kinds": {
+      "new": "Neu",
+      "fixed": "Behoben"
+    }
+  }
+}

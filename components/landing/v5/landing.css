@@ -1,0 +1,102 @@
+/*
+ * The shared frame of the public pages around the home page (/try, /signin,
+ * /read/*, /pricing, the legal pages and the footer). Everything is scoped
+ * under .lp so none of it leaks into the reader. It wears the app's own
+ * tokens and Literata, like the home page; its colour is the house binding.
+ */
+.lp {
+  /* The app's own tokens (app/globals.css): the grounds, ink, rules, focus and
+     the Paper and Ink themes all come from <html data-theme>, so these pages
+     and the home page and reader are one material. Only the house binding and
+     foil are set here. */
+  --paper: var(--ground);
+  --paper-raised: var(--ground);
+  --paper-sunk: var(--ground-sunk);
+  --lp-font-display: var(--font-literata);
+  --lp-font-sans: var(--font-literata);
+  --accent: light-dark(#24493a, #c4bfb6);
+  --cloth: light-dark(#24493a, #34312e);
+  --on-cloth: #f7f3ea;
+  --foil: #d9b867;
+  --foil-text: #f0dba3;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+  --shadow-lift: 0 1px 2px rgb(0 0 0 / 0.08), 0 8px 24px rgb(0 0 0 / 0.08);
+
+  font-optical-sizing: auto;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--lp-font-sans), system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: clip;
+  isolation: isolate;
+  -webkit-font-smoothing: antialiased;
+}
+.lp *, .lp *::before, .lp *::after { box-sizing: border-box; }
+.lp :where(a) { color: inherit; text-decoration: none; }
+.lp :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.lp h1, .lp h2, .lp h3 { font-family: var(--lp-font-display), Georgia, serif; font-weight: 500; margin: 0; letter-spacing: -0.025em; text-wrap: balance; }
+.lp p { margin: 0; text-wrap: pretty; }
+.lp-wrap { width: min(1180px, 100% - 32px); margin-inline: auto; }
+@media (min-width: 900px) { .lp-wrap { width: min(1180px, 100% - 96px); } }
+.lp-sec { padding-block: clamp(72px, 12vw, 160px); position: relative; }
+.lp-h2 { font-size: clamp(2.25rem, 5.4vw, 4rem); line-height: 1; }
+.lp-lead { font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.55; color: var(--ink-soft); max-width: 36em; }
+
+/* Buttons: Liquid Glass, the same material as the app's (DESIGN.md): the
+   page's own paper warmed toward its ink at 60%, blurred and brightened,
+   an ink hairline in place of a rim, and a soft contact shadow. No bright
+   top edge or gel. The prominent button (ink) is 86% so their
+   labels hold 4.5:1. A section on cloth sets --a to a white veil. */
+.lp-btn { --a: color-mix(in oklab, color-mix(in oklab, var(--ink) 6%, var(--paper)) 60%, transparent); --txt: var(--ink);
+  position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 600 15px/20px var(--lp-font-sans), system-ui, sans-serif; letter-spacing: 0.005em; border: 0; border-radius: 999px; padding: 15px 30px; cursor: pointer; color: var(--txt);
+  background: var(--a);
+  -webkit-backdrop-filter: blur(24px) saturate(1.8) brightness(1.04); backdrop-filter: blur(24px) saturate(1.8) brightness(1.04);
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--txt) 14%, transparent), 0 14px 26px -14px rgb(28 24 20 / 0.4);
+  transition: transform 0.45s var(--ease-out), box-shadow 0.45s var(--ease-out), filter 0.3s; }
+.lp-btn::before { content: none; }
+.lp-btn:hover { transform: translateY(-1px); filter: brightness(1.05); }
+.lp-btn:active { transform: translateY(1px) scale(0.985); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--txt) 14%, transparent), 0 6px 14px -10px rgb(28 24 20 / 0.4); }
+@media (prefers-reduced-transparency: reduce) { .lp-btn { -webkit-backdrop-filter: none; backdrop-filter: none; } }
+.lp-btn.ink { --a: color-mix(in oklab, var(--ink) 86%, transparent); --txt: var(--ground); }
+.lp-btn.quiet { --a: color-mix(in oklab, color-mix(in oklab, var(--ink) 6%, var(--paper)) 40%, transparent); }
+
+/* Reveal on scroll: opacity + transform only */
+.lp [data-rise] { opacity: 0; transform: translateY(28px); transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out); transition-delay: var(--d, 0ms); }
+.lp [data-rise].in { opacity: 1; transform: none; }
+.lp:not(.js-on) [data-rise] { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .lp *, .lp *::before, .lp *::after { animation: none !important; transition-duration: 0.01ms !important; }
+  .lp [data-rise] { opacity: 1; transform: none; }
+}
+
+/* ───────── Header: boxy at the top, floating pill once scrolled ───────── */
+.lp-head { position: fixed; z-index: 50; top: 0; left: 50%; width: 100%; translate: -50% 0; background: var(--paper-raised); border-radius: 0; box-shadow: 0 1px 0 var(--rule); transition: width 0.7s var(--ease-out), top 0.7s var(--ease-out), border-radius 0.7s var(--ease-out), box-shadow 0.7s var(--ease-out), padding 0.7s var(--ease-out), background 0.5s; padding: 14px 16px; }
+.lp-head-in { display: flex; align-items: center; gap: 28px; width: 100%; max-width: 1180px; margin-inline: auto; }
+.lp-head.pill { top: 14px; width: min(860px, 100% - 24px); border-radius: 999px; box-shadow: 0 0 0 1px var(--rule), var(--shadow-float); padding: 8px 8px 8px 22px; background: rgb(255 250 240 / 0.92); backdrop-filter: blur(14px) saturate(1.4); }
+.lp-brand { display: inline-flex; align-items: center; gap: 10px; font: 500 21px/1 var(--lp-font-display), Georgia, serif; letter-spacing: -0.02em; white-space: nowrap; }
+.lp-brand img { border-radius: 22%; }
+.lp-links { display: none; gap: 26px; margin-inline: auto; font: 600 14px/20px var(--lp-font-sans), system-ui, sans-serif; color: var(--ink-soft); }
+.lp-links a { position: relative; white-space: nowrap; padding-block: 4px; transition: color 0.3s; }
+.lp-links a:hover { color: var(--ink); }
+.lp-links a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1.5px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 0.5s var(--ease-out); }
+.lp-links a:hover::after { transform: scaleX(1); }
+.lp-head-cta { margin-left: auto; display: flex; align-items: center; gap: 14px; }
+.lp-signin { font: 600 14px/20px var(--lp-font-sans), system-ui, sans-serif; color: var(--ink-soft); display: none; }
+.lp-head .lp-btn { padding: 11px 22px; font-size: 14px; white-space: nowrap; }
+@media (min-width: 820px) { .lp-links { display: flex; } .lp-head-cta { margin-left: 0; } .lp-signin { display: inline; } }
+
+/* Small screens: looser tracking and leading so the type stays crisp */
+@media (max-width: 600px) {
+  .lp { font-size: 16px; }
+  .lp h1, .lp h2, .lp h3 { letter-spacing: -0.015em; }
+  .lp-h2 { font-size: clamp(2rem, 9.4vw, 2.5rem); line-height: 1.04; }
+  .lp-lead { font-size: 1.0625rem; line-height: 1.55; }
+  .lp-sec { padding-block: 72px; }
+  .lp-btn { padding: 15px 24px; }
+}

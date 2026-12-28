@@ -1,0 +1,111 @@
+name: Build app image
+
+# Builds the app image for one commit and one architecture and pushes it to
+# GHCR as ghcr.io/<owner>/audiobook-app:<sha>-<arch>. The deploy workflows
+# call this first and the box only pulls the result: a `next build` on the
+# box that serves readers saturated its CPU for minutes and made requests
+# take up to 28s while it ran.
+#
+# Each commit is built once per architecture. A tag that already exists is
+# reused, so redeploying or rolling back to a commit built before costs no
+# build at all.
+
+on:
+  workflow_call:
+    inputs:
+      ref:
+        description: Full commit sha to build
+        required: true
+        type: string
+      arch:
+        description: amd64 (the VPS) or arm64 (the Pi)
+        required: true
+        type: string
+      runs-on:
+        description: Runner labels, as JSON
+        required: true
+        type: string
+      sentry-dsn:
+        # NEXT_PUBLIC_* is inlined into the client bundle at build time, so
+        # it cannot come from the box's .env the way everything else does.
+        # Public by design: it ships in every page's JavaScript.
+        description: NEXT_PUBLIC_SENTRY_DSN to bake in, or empty
+        required: false
+        type: string
+        default: ''
+    outputs:
+      image:
+        description: The pushed image, without the tag
+        value: ${{ jobs.image.outputs.image }}
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  image:
+    runs-on: ${{ fromJSON(inputs.runs-on) }}
+    timeout-minutes: 30
+    outputs:
+      image: ${{ steps.name.outputs.image }}
+    steps:
+      - id: name
+        # GHCR names must be lowercase; the account name is not.
+        run: |
+          owner=$(printf '%s' '${{ github.repository_owner }}' | tr '[:upper:]' '[:lower:]')
+          echo "image=ghcr.io/$owner/audiobook-app" >> "$GITHUB_OUTPUT"
+          echo "tag=ghcr.io/$owner/audiobook-app:${{ inputs.ref }}-${{ inputs.arch }}" >> "$GITHUB_OUTPUT"
+
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - id: exists
+        run: |
+          if docker manifest inspect '${{ steps.name.outputs.tag }}' > /dev/null 2>&1; then
+            echo "built=true" >> "$GITHUB_OUTPUT"
+            echo "${{ steps.name.outputs.tag }} already built" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - if: steps.exists.outputs.built != 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+
+      - if: steps.exists.outputs.built != 'true'
+        uses: docker/setup-buildx-action@v3
+
+      - if: steps.exists.outputs.built != 'true'
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/${{ inputs.arch }}
+          push: true
+          tags: ${{ steps.name.outputs.tag }}
+          build-args: |
+            NEXT_PUBLIC_SENTRY_DSN=${{ inputs.sentry-dsn }}
+          # One manifest per push. Provenance attestations would add an
+          # untagged version to the package for every build, and private
+          # package storage is metered.
+          provenance: false
+          # The Actions cache, not the registry, so the cache does not count
+          # against package storage either. Scoped per architecture: the
+          # layers differ.
+          cache-from: type=gha,scope=${{ inputs.arch }}
+          cache-to: type=gha,scope=${{ inputs.arch }},mode=max
+
+  # Old images go, newest kept: enough to roll back a few deploys per
+  # architecture without the package growing for ever.
+  # A failure here must not hold up the deploy that called this.
+  prune:
+    needs: image
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/delete-package-versions@v5
+        with:
+          package-name: audiobook-app
+          package-type: container
+          min-versions-to-keep: 10

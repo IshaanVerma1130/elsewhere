@@ -1,0 +1,192 @@
+{
+  "feedback": {
+    "label": "Feedback",
+    "tooMany": "You have sent a few already. Try again in a few minutes.",
+    "sendFailed": "Could not send your feedback. Try again in a moment.",
+    "unreachable": "Could not reach the server. Your message is still here.",
+    "thanks": "Thank you",
+    "sentBody": "Your feedback is on its way to us. If we need to ask anything, we will write to the address on your account.",
+    "close": "Close",
+    "title": "Send feedback",
+    "intro": "Something broken, something missing, something good. A screenshot or a short screen recording helps.",
+    "fieldLabel": "Your feedback",
+    "placeholder": "What happened, or what would you like to see?",
+    "remove": "Remove {name}",
+    "attach": "Attach images or videos",
+    "limits": "Up to {count} files, 24 MB together.",
+    "cancel": "Cancel",
+    "sending": "Sending…"
+  },
+  "tour": {
+    "library": {
+      "addBook": {
+        "title": "Add a book",
+        "body": "Drop in a book you own, or choose one from this computer. It is split into passages and laid out to read."
+      },
+      "freeBooks": {
+        "title": "Or find a free one",
+        "body": "Browse Project Gutenberg's public-domain books in the Store, and add one in a tap."
+      },
+      "account": {
+        "title": "Your account",
+        "body": "Your plan and what is left of it, Settings for your voice and where your audio is kept, and the page colour: Paper, Warm, Newsprint, Ink, Night or Lamplight."
+      }
+    },
+    "reader": {
+      "reading": {
+        "title": "Read here",
+        "body": "Tap a passage that has audio to listen from it. The line being read is followed down the page."
+      },
+      "menu": {
+        "title": "Contents, notes and themes",
+        "body": "Move to the top of the page, or tap the page on a phone, to bring the menu back."
+      },
+      "player": {
+        "title": "Listen",
+        "body": "Make this book an audiobook, then play, skip a sentence, change speed or set a sleep timer."
+      }
+    },
+    "themes": {
+      "themesTiles": {
+        "title": "Choose a page",
+        "body": "Each theme is a ground and an ink for reading in. It follows you into every book."
+      },
+      "themesSize": {
+        "title": "Text size",
+        "body": "Smaller or larger, for every book. The page keeps your place as the text reflows."
+      },
+      "themesCustomise": {
+        "title": "Customise",
+        "body": "Font, bold text, line spacing and margins."
+      }
+    },
+    "studio": {
+      "studioVoice": {
+        "title": "Pick a voice",
+        "body": "Play a sample to hear it. The voice reads the whole book, made right here in your browser."
+      },
+      "studioStorage": {
+        "title": "Where the audio is kept",
+        "body": "In your account, to listen on any device, or only in this browser."
+      },
+      "studioStart": {
+        "title": "Make the audiobook",
+        "body": "It starts from the first page. You can listen within a minute while the rest is made."
+      },
+      "studioProgress": {
+        "title": "Making audio",
+        "body": "How much is made so far. Keep this tab open; if you close it, it carries on from here next time."
+      },
+      "studioStop": {
+        "title": "Stop any time",
+        "body": "What is made stays. Continue later from where it stopped."
+      },
+      "studioMore": {
+        "title": "More options",
+        "body": "Change the voice, move or back up the audio, export it, or delete it."
+      }
+    },
+    "count": "{current} of {total}",
+    "skip": "Skip tour",
+    "back": "Back",
+    "done": "Done",
+    "next": "Next",
+    "label": "Tour",
+    "replay": "Replay tour",
+    "unreachable": "Could not reach the server. Try again."
+  },
+  "install": {
+    "installed": "Installed. Open it from your home screen or dock.",
+    "action": "Install app",
+    "short": "Install",
+    "title": "Install {name}",
+    "close": "Close",
+    "intro": "It opens in its own window. Installing does not let it generate in the background: if you switch away it pauses, and Resume picks up where it left off.",
+    "now": "Install now",
+    "fromMenu": "Your browser installs apps from its menu.",
+    "howLabel": "How to install",
+    "tabs": {
+      "iphone": "iPhone / iPad",
+      "android": "Android",
+      "laptop": "Laptop"
+    },
+    "safariOnly": "Only Safari can do this. Open this page in Safari first.",
+    "steps": {
+      "iphone": {
+        "lead": "In Safari:",
+        "share": "Tap the Share button in the toolbar.",
+        "addToHome": "Scroll down and choose Add to Home Screen.",
+        "add": "Tap Add."
+      },
+      "android": {
+        "lead": "In Chrome:",
+        "menu": "Tap the three-dot menu at the top right.",
+        "install": "Choose Install app, or Add to Home screen.",
+        "confirm": "Tap Install."
+      }
+    },
+    "laptop": {
+      "chrome": "Click the install icon at the right end of the address bar, or open the three-dot menu, then Cast, save and share, then Install page as app.",
+      "edge": "Click the install icon in the address bar, or open the menu, then Apps, then Install this site as an app.",
+      "safariName": "Safari on a Mac (Sonoma or later)",
+      "safari": "In the menu bar, choose File, then Add to Dock.",
+      "firefox": "It cannot install web apps on a computer. Use Chrome or Edge."
+    }
+  },
+  "welcome": {
+    "meta": {
+      "title": "Welcome"
+    },
+    "title": "Welcome",
+    "thanks": "Thank you.",
+    "back": "Back to your shelf"
+  },
+  "error": {
+    "title": "This page didn’t load",
+    "retry": "Try again",
+    "back": "Back to Library",
+    "safe": "Your place in the book and the audio in this browser are safe. Trying again usually works.",
+    "reference": "Reference {digest}"
+  },
+  "support": {
+    "meta": {
+      "title": "Support"
+    },
+    "title": "Support",
+    "billing": {
+      "heading": "Billing and your plan",
+      "body": "Your plan, card, payments and invoices are on the <account>account page</account>. You can update your card, switch between monthly and yearly, and cancel there. A cancel takes effect at the end of the period you have paid for."
+    },
+    "refunds": {
+      "heading": "Refunds",
+      "body": "You can ask within 14 days of your first payment. Ask from the Payments section of your <account>account page</account>. The <policy>refund policy</policy> says what happens to your account afterwards."
+    },
+    "data": {
+      "heading": "Your books and data",
+      "body": "Exporting your data, clearing cloud audio and deleting your account are on the <account>account page</account>. Audio saved in your browser stays there; export a book’s audio as an M4B from its Audio Studio before you remove it."
+    },
+    "write": {
+      "heading": "Write to us",
+      "body": "Tell us what happened and what you expected. A screenshot helps. We answer at the email your account uses, or write to <mail>the address</mail>.",
+      "send": "Send a message"
+    }
+  },
+  "changelog": {
+    "meta": {
+      "title": "Changelog",
+      "description": "What changed in {name}, release by release."
+    },
+    "title": "Changelog",
+    "lead": "What changed in {name}, release by release. New lines land here the day they ship.",
+    "english": "The entries below are written in English.",
+    "latestIs": "Latest is <b>v{version}</b>",
+    "jump": "Jump to a release",
+    "release": "Release",
+    "latest": "Latest",
+    "highlights": "Highlights",
+    "kinds": {
+      "new": "New",
+      "fixed": "Fixed"
+    }
+  }
+}

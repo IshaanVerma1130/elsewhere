@@ -1,0 +1,192 @@
+{
+  "listenFromHere": "Écouter à partir d’ici",
+  "colours": {
+    "yellow": "Jaune",
+    "green": "Vert",
+    "blue": "Bleu",
+    "pink": "Rose",
+    "purple": "Violet"
+  },
+  "frontMatter": {
+    "title": "Pages liminaires",
+    "notNarrated": "Ces pages ne sont pas lues à voix haute.",
+    "narrateFrom": "Lire à partir d’ici",
+    "narrateFailed": "Impossible de modifier le début de la narration. Réessayez.",
+    "narrateBusy": "L’audio est en cours de création. Attendez la fin."
+  },
+  "narrationRail": {
+    "currentLine": "Ligne en cours"
+  },
+  "bookNote": {
+    "label": "Note {label}"
+  },
+  "formatNote": {
+    "pdf": "PDF. Le texte a été lu à partir de la mise en page, donc un titre, une note de bas de page ou une page à deux colonnes peut se retrouver au mauvais endroit.",
+    "comic": "Une bande dessinée : ses pages sont des images, elle est donc lue ici mais pas lue à voix haute."
+  },
+  "noteAnchor": {
+    "label": "Note : {preview}"
+  },
+  "playFromHere": {
+    "label": "Lire à partir d’ici"
+  },
+  "bookmarkButton": {
+    "added": "Signet ajouté",
+    "removed": "Signet retiré",
+    "noText": "Pas de texte sur cette page à marquer",
+    "failed": "Le signet n’a pas pu être enregistré",
+    "remove": "Retirer le signet",
+    "add": "Ajouter un signet à cette page"
+  },
+  "marksIndex": {
+    "noAudio": "Certains de ces passages n’ont pas d’audio sur cet appareil, donc ils ne peuvent pas être écoutés ici.",
+    "filter": "Filtrer les notes",
+    "all": "Tout {count}",
+    "jump": "Aller au passage",
+    "kindChip": {
+      "highlight": "Surligné {count}",
+      "underline": "Souligné {count}"
+    },
+    "colourChip": {
+      "yellow": "Jaune {count}",
+      "green": "Vert {count}",
+      "blue": "Bleu {count}",
+      "pink": "Rose {count}",
+      "purple": "Violet {count}"
+    }
+  },
+  "chapterNav": {
+    "contents": "Sommaire",
+    "narrationHere": "La lecture à voix haute est ici",
+    "voicing": {
+      "none": "Non lu à voix haute",
+      "partial": "Partiellement lu, {done} passages sur {total}",
+      "ready": "Lu à voix haute"
+    }
+  },
+  "markPopover": {
+    "editMark": "Modifier la marque",
+    "markPassage": "Marquer ce passage",
+    "highlight": "Surligner",
+    "removeHighlight": "Retirer le surlignage",
+    "underline": "Souligner",
+    "removeUnderline": "Retirer le soulignage",
+    "editNote": "Modifier la note",
+    "addNote": "Ajouter une note",
+    "removeMark": "Retirer la marque",
+    "remove": "Retirer",
+    "close": "Fermer",
+    "note": "Note",
+    "notePlaceholder": "Qu’est-ce que vous vouliez retenir ?",
+    "saveNote": "Enregistrer la note"
+  },
+  "highlight": {
+    "noteTitle": "Note sur ce passage",
+    "passageQuote": "« {words} »",
+    "noAudio": "Pas encore d’audio pour ce passage",
+    "backToNarration": "Retour à la lecture à voix haute"
+  },
+  "bookmarks": {
+    "today": "Aujourd’hui",
+    "title": "Signets",
+    "titleCount": "Signets · {count}",
+    "emptyTitle": "Pas encore de signets",
+    "emptyBody": "Appuyez sur le bouton signet pour marquer la page où vous êtes, autant de fois que vous le souhaitez. Ils se rassemblent ici, dans l’ordre du livre.",
+    "remove": "Retirer le signet : {label}"
+  },
+  "notes": {
+    "title": "Notes et surlignages",
+    "titleCount": "Notes et surlignages · {count}",
+    "emptyTitle": "Rien de marqué pour l’instant",
+    "emptyBody": "Sélectionnez des mots du livre pour les surligner, les souligner ou écrire une note à côté. Tout ce que vous marquez se rassemble ici.",
+    "preparing": "Préparation…",
+    "download": "Télécharger les notes",
+    "failed": "Les notes n’ont pas pu être enregistrées. Réessayez, ou choisissez Markdown."
+  },
+  "contents": {
+    "title": "Sommaire",
+    "openingPages": "Pages liminaires",
+    "through": "{percent} % parcouru"
+  },
+  "pageIndicator": {
+    "goTo": "Aller à la page",
+    "label": "Page {page} sur {total}",
+    "valueTextIn": "Page {page} sur {total}, {chapter}",
+    "ofTotal": "{page} sur {total}",
+    "release": "Relâcher pour y aller",
+    "printed": "Page imprimée",
+    "printedPlaceholder": "p. ex. 47",
+    "noSuchPage": "Aucune page « {label} » dans ce livre."
+  },
+  "chrome": {
+    "bar": "Lecteur",
+    "library": "Bibliothèque",
+    "contents": "Sommaire",
+    "notes": "Notes",
+    "notesCount": "Notes, {count}",
+    "bookmarks": "Signets",
+    "bookmarksCount": "Signets, {count}",
+    "themesSettings": "Thèmes et réglages",
+    "audio": "Audio",
+    "menuList": "Menu du lecteur",
+    "contentsPercent": "· {percent} %",
+    "menu": "Menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "settings": {
+    "themesTitle": "Thèmes et réglages",
+    "customise": "Personnaliser",
+    "smaller": "Texte plus petit",
+    "larger": "Texte plus grand",
+    "theme": "Thème",
+    "view": "Affichage",
+    "scroll": "Défilement",
+    "page": "Page",
+    "spread": "Double page",
+    "pages": "Pages",
+    "formatting": "Mise en forme",
+    "backToThemes": "Retour aux thèmes",
+    "themes": "Thèmes",
+    "text": "Texte",
+    "font": "Police",
+    "bold": "Texte en gras",
+    "layout": "Mise en page",
+    "lineSpacing": "Interligne",
+    "leading": {
+      "tight": "Serré",
+      "standard": "Normal",
+      "loose": "Large"
+    },
+    "margins": "Marges",
+    "margin": {
+      "narrow": "Étroites",
+      "standard": "Normales",
+      "wide": "Larges"
+    },
+    "justify": "Justifier le texte",
+    "listening": "Écoute",
+    "highlightWord": "Mettre en évidence le mot prononcé",
+    "keyboard": "Clavier",
+    "shortcut": {
+      "playPause": "Lecture ou pause",
+      "sentence": "Phrase précédente ou suivante",
+      "chapter": "Chapitre précédent ou suivant",
+      "menu": "Afficher le menu",
+      "page": "Page précédente ou suivante"
+    },
+    "reset": "Rétablir les valeurs par défaut",
+    "saveFailed": "Impossible d’enregistrer. Votre réglage précédent est rétabli."
+  },
+  "imageZoom": {
+    "in": "Zoom avant",
+    "out": "Zoom arrière",
+    "reset": "Réinitialiser le zoom"
+  },
+  "pages": {
+    "previous": "Page précédente",
+    "next": "Page suivante"
+  },
+  "pane": {
+    "empty": "Ce livre n’a pas encore de texte à afficher."
+  }
+}

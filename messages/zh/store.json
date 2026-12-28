@@ -1,0 +1,203 @@
+{
+  "search": {
+    "placeholder": "搜索书名和作者"
+  },
+  "genres": {
+    "novels": "小说",
+    "adventure": "冒险",
+    "children": "儿童与青少年",
+    "crime-mystery": "犯罪与悬疑",
+    "sci-fi-fantasy": "科幻与奇幻",
+    "romance": "爱情",
+    "poetry": "诗歌",
+    "philosophy": "哲学与伦理",
+    "historical-novels": "历史小说",
+    "short-stories": "短篇小说",
+    "humour": "幽默",
+    "classics": "文学经典",
+    "biographies": "传记",
+    "plays": "戏剧",
+    "mythology": "神话与民间传说",
+    "essays": "随笔、书信与演讲",
+    "religion": "宗教与精神",
+    "travel": "游记",
+    "british-literature": "英国文学",
+    "american-literature": "美国文学",
+    "french-literature": "法国文学",
+    "german-literature": "德国文学",
+    "russian-literature": "俄国文学",
+    "history-modern": "近代史",
+    "history-american": "美国史",
+    "history-european": "欧洲史",
+    "history-british": "英国史",
+    "history-ancient": "古代史",
+    "history-medieval": "中世纪史",
+    "history-warfare": "军事史",
+    "nature": "自然、园艺与动物",
+    "art": "艺术",
+    "music": "音乐",
+    "architecture": "建筑",
+    "science-biology": "生物学",
+    "science-physics": "物理学",
+    "engineering": "工程与技术",
+    "health": "健康与医学",
+    "psychology": "心理学",
+    "politics": "政治",
+    "law": "法律与犯罪学",
+    "sociology": "社会学",
+    "education": "教学与教育",
+    "archaeology": "考古与人类学",
+    "how-to": "实用指南",
+    "cooking": "烹饪与饮品",
+    "sports": "体育与爱好",
+    "journals": "日记与日志",
+    "reference": "参考资料",
+    "mathematics": "数学",
+    "chemistry": "化学",
+    "economics": "经济学",
+    "business": "商业与管理",
+    "history-early-modern": "近代早期史",
+    "history-royalty": "王室",
+    "journalism": "新闻、媒体与写作",
+    "language": "语言与交流",
+    "fashion": "时尚",
+    "nutrition": "营养",
+    "old-age": "老年",
+    "environment": "环境问题"
+  },
+  "languages": {
+    "en": "英语",
+    "fr": "法语",
+    "de": "德语",
+    "es": "西班牙语",
+    "it": "意大利语",
+    "pt": "葡萄牙语",
+    "nl": "荷兰语",
+    "fi": "芬兰语",
+    "la": "拉丁语"
+  },
+  "sorts": {
+    "popular": "阅读最多",
+    "newest": "最新添加",
+    "oldest": "最早添加"
+  },
+  "filters": {
+    "title": "筛选",
+    "titleWithCount": "筛选 · {count}",
+    "clearAll": "全部清除",
+    "genre": "类型",
+    "allGenres": "全部类型",
+    "fewerGenres": "收起类型",
+    "moreGenres": "更多类型",
+    "subject": "主题：{subject}",
+    "clearSubject": "清除主题 {subject}",
+    "language": "语言",
+    "anyLanguage": "任何语言",
+    "sort": "排序",
+    "era": "作者年代",
+    "eraPicks": {
+      "ancient": "古代",
+      "medieval": "中世纪",
+      "from1500": "1500–1800",
+      "from1800": "1800 年代",
+      "from1900": "1900 年代"
+    },
+    "from": "起",
+    "to": "止",
+    "fromEra": "起始年代",
+    "toEra": "结束年代",
+    "year": "年份",
+    "ad": "公元",
+    "bc": "公元前",
+    "apply": "应用",
+    "yearRange": "请输入公元前 3000 年至公元 2100 年之间的年份。",
+    "fromAfterTo": "“起”晚于“止”。",
+    "yearBc": "公元前 {year} 年",
+    "authorsTo": "作者截至 {year} 年",
+    "authorsFrom": "作者始于 {year} 年",
+    "authorsBetween": "作者 {from}–{to}",
+    "searchChip": "“{query}”"
+  },
+  "results": {
+    "count": "{count, plural, other {# 本书}}",
+    "removeFilter": "移除筛选：{label}",
+    "noMatchQuery": "没有与“{query}”匹配的书籍。",
+    "noMatch": "没有符合这些筛选条件的书籍。",
+    "loading": "加载中…",
+    "loadFailed": "无法加载更多。请重试。",
+    "loadMore": "加载更多"
+  },
+  "cover": {
+    "label": "{title}{hasAuthor, select, yes {，{author}} other {}}{inLibrary, select, yes {（已在你的书库中）} other {}}",
+    "inLibrary": "已在你的书库中",
+    "unknownAuthor": "作者未知"
+  },
+  "unavailable": {
+    "message": "书店目前无法使用。你的书库不受影响。",
+    "retry": "重试"
+  },
+  "gutenbergDown": {
+    "message": "这些书的来源 Project Gutenberg 目前没有响应。暂时无法把书加入你的书库，封面也可能无法显示。已在书库中的内容仍可正常使用。"
+  },
+  "shelf": {
+    "failed": "无法加载此书架。",
+    "seeAll": "查看全部"
+  },
+  "wantToRead": {
+    "label": "想读",
+    "saved": "已保存到想读",
+    "saveFailed": "无法保存。请重试。",
+    "removeFailed": "无法移除。请重试。"
+  },
+  "nav": {
+    "signIn": "登录"
+  },
+  "chrome": {
+    "finding": "正在查找书籍…"
+  },
+  "addButton": {
+    "inLibrary": "已在你的书库中 · 打开",
+    "addingTitle": "正在添加 {title}",
+    "adding": "正在添加…",
+    "addingPercent": "正在添加… {percent}%",
+    "resume": "继续添加",
+    "seeOptions": "查看选项",
+    "tryAgain": "再试一次",
+    "failed": "无法添加。",
+    "add": "添加到书库"
+  },
+  "page": {
+    "title": "书店",
+    "heading": "来自 Project Gutenberg 的免费书籍"
+  },
+  "meta": {
+    "title": "来自 Project Gutenberg 的免费书籍",
+    "description": "浏览数以万计来自 Project Gutenberg 的免费公共领域书籍，并在你的浏览器中阅读或收听。"
+  },
+  "shelves": {
+    "newest": "Project Gutenberg 最新加入的书籍"
+  },
+  "bookMeta": {
+    "titleBy": "在线免费阅读《{title}》，作者 {author}",
+    "title": "在线免费阅读《{title}》",
+    "descriptionBy": "《{title}》，作者 {author}，来自 Project Gutenberg，可免费获取。可在浏览器中阅读，也可收听跟随文字的朗读。",
+    "description": "《{title}》，来自 Project Gutenberg，可免费获取。可在浏览器中阅读，也可收听跟随文字的朗读。"
+  },
+  "bookPage": {
+    "translatedBy": "译者：{names}",
+    "stats": "{languages} · {downloads, plural, other {<n>#</n> 次下载}}",
+    "signInToAdd": "登录后可添加到你的书库",
+    "about": "关于本书",
+    "genres": "类型",
+    "subjects": "主题",
+    "moreBy": "{author} 的更多作品",
+    "moreIn": "{genre} 中的更多书籍",
+    "gutenbergLink": "在 Project Gutenberg 查看"
+  },
+  "readingLists": {
+    "title": "阅读书单",
+    "description": "Project Gutenberg 自己的阅读书单：按主题分类的书架，从动物、犯罪到战争与科学。",
+    "lead": "Project Gutenberg 的阅读书单，按主题分组。选择一个书架，即可在书店中查看其中的书。",
+    "link": "阅读书单"
+  }
+}

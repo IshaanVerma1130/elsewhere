@@ -1,0 +1,1 @@
+ALTER TABLE "chapters" ADD COLUMN "blocks" jsonb DEFAULT '[]'::jsonb NOT NULL;

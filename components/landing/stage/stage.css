@@ -1,0 +1,22 @@
+/* The box a landing demo plays the real reader in (ReaderStage.tsx).
+   Imported by the component, like compare.css.
+
+   Two elements, not one. The outer box is the containing block: a
+   transform makes it the box `position: fixed` resolves against, so the
+   reader's fixed running head and transport sit on the stage instead of
+   the window, and `contain: layout paint` keeps them from painting or
+   laying out past its edges. The inner box is what scrolls. Put the
+   overflow on the transformed box itself and its fixed children become
+   ordinary content of the scroller, and scroll away with the text. */
+.reader-stage {
+  contain: layout paint;
+  transform: translateZ(0);
+}
+.reader-stage-scroller {
+  overflow: hidden;
+  height: 100%;
+}
+.reader-stage-scroller[data-scrollable] {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}

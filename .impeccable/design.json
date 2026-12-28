@@ -1,0 +1,1112 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-03T00:00:00.000Z",
+  "title": "Design System: Elsewhere",
+  "extensions": {
+    "colorMeta": {
+      "paper-ground": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f4f1ea",
+        "tonalRamp": [
+          "#15130f",
+          "#4b463d",
+          "#665f52",
+          "#b4ab99",
+          "#d5cec0",
+          "#e6e0d1",
+          "#e9e4d9",
+          "#f4f1ea"
+        ],
+        "note": "Ramp is Paper's own token set, dark to light."
+      },
+      "paper-ink": {
+        "role": "neutral",
+        "displayName": "Paper ink",
+        "canonical": "#15130f"
+      },
+      "newsprint-ground": {
+        "role": "neutral",
+        "displayName": "Newsprint",
+        "canonical": "#e4e3df",
+        "tonalRamp": [
+          "#1b1b19",
+          "#484844",
+          "#5a5a55",
+          "#a9a8a1",
+          "#cdccc6",
+          "#d6d5d0",
+          "#d8d7d2",
+          "#e4e3df"
+        ]
+      },
+      "warm-ground": {
+        "role": "neutral",
+        "displayName": "Warm",
+        "canonical": "#f1e5cb",
+        "tonalRamp": [
+          "#1f1710",
+          "#54442f",
+          "#6b5a42",
+          "#b49f78",
+          "#d6c6a2",
+          "#e4d5b5",
+          "#e6d8ba",
+          "#f1e5cb"
+        ]
+      },
+      "ink-ground": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1c1c1e",
+        "tonalRamp": [
+          "#141415",
+          "#1c1c1e",
+          "#2c2c2e",
+          "#353537",
+          "#4d4d50",
+          "#96968f",
+          "#aeaeaa",
+          "#ececea"
+        ],
+        "note": "Neutral dark grey with no hue (the grey of Apple Books' dark page); ramp is Ink's own token set, dark to light."
+      },
+      "night-ground": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#000000",
+          "#0a0a09",
+          "#1c1a16",
+          "#26241f",
+          "#3d3a33",
+          "#8c867b",
+          "#a39d92",
+          "#d9d4ca"
+        ]
+      },
+      "lamplight-ground": {
+        "role": "neutral",
+        "displayName": "Lamplight",
+        "canonical": "#2a2118",
+        "tonalRamp": [
+          "#221a12",
+          "#2a2118",
+          "#3a2e22",
+          "#43362a",
+          "#5c4b3a",
+          "#b3976e",
+          "#c9ae84",
+          "#ecd3a6"
+        ]
+      },
+      "state-reading": {
+        "role": "tertiary",
+        "displayName": "Reading blue",
+        "canonical": "#1b4b8f",
+        "perGround": {
+          "light": "#1b4b8f",
+          "newsprint": "#1b4b8f",
+          "warm": "#1b4b8f",
+          "dark": "#6ea3e8",
+          "night": "#6ea3e8",
+          "lamplight": "#8fb3e0"
+        },
+        "pairedWith": "underline on the spoken word; figure flash ring"
+      },
+      "state-ready": {
+        "role": "tertiary",
+        "displayName": "Ready green",
+        "canonical": "#2e6b4f",
+        "perGround": {
+          "light": "#2e6b4f",
+          "newsprint": "#2a6249",
+          "warm": "#2a6249",
+          "dark": "#64b98c",
+          "night": "#64b98c",
+          "lamplight": "#7fbf8f"
+        },
+        "pairedWith": "the word Ready and a check disc"
+      },
+      "state-making": {
+        "role": "tertiary",
+        "displayName": "Making amber",
+        "canonical": "#975500",
+        "perGround": {
+          "light": "#975500",
+          "newsprint": "#8a4d00",
+          "warm": "#8e4e00",
+          "dark": "#f0b240",
+          "night": "#f0b240",
+          "lamplight": "#f2bd55"
+        },
+        "pairedWith": "the words Making audio and a pulsing dot"
+      },
+      "state-failed": {
+        "role": "tertiary",
+        "displayName": "Failed crimson",
+        "canonical": "#9f1239",
+        "perGround": {
+          "light": "#9f1239",
+          "newsprint": "#9f1239",
+          "warm": "#9f1239",
+          "dark": "#f26d8b",
+          "night": "#f26d8b",
+          "lamplight": "#f2879b"
+        },
+        "pairedWith": "the failure stated in words"
+      },
+      "foil": {
+        "role": "secondary",
+        "displayName": "Foil",
+        "canonical": "#d9b867",
+        "note": "Flat gold. Display sizes on deep cloth only, via --stamp (light-dark(#d9b867, #15130f))."
+      },
+      "on-deep-cloth": {
+        "role": "neutral",
+        "displayName": "On deep cloth",
+        "canonical": "#f7f3ea"
+      },
+      "on-bright-cloth": {
+        "role": "neutral",
+        "displayName": "On bright cloth",
+        "canonical": "#15130f"
+      },
+      "cloth-oxblood-deep": {
+        "role": "primary",
+        "displayName": "Oxblood",
+        "canonical": "#6e1f26",
+        "bright": "#d8828a",
+        "note": "House binding: the wordmark's ribbon and app/icon.svg."
+      },
+      "cloth-madder-deep": {
+        "role": "primary",
+        "displayName": "Madder",
+        "canonical": "#8a2e44",
+        "bright": "#e58ea3"
+      },
+      "cloth-rust-deep": {
+        "role": "primary",
+        "displayName": "Rust",
+        "canonical": "#8a3a1e",
+        "bright": "#e59a78"
+      },
+      "cloth-ochre-deep": {
+        "role": "primary",
+        "displayName": "Ochre",
+        "canonical": "#7a4f0e",
+        "bright": "#e0b45c"
+      },
+      "cloth-olive-deep": {
+        "role": "primary",
+        "displayName": "Olive",
+        "canonical": "#4a4f20",
+        "bright": "#bfc27a"
+      },
+      "cloth-bottle-deep": {
+        "role": "primary",
+        "displayName": "Bottle green",
+        "canonical": "#24493a",
+        "bright": "#7fbf9e"
+      },
+      "cloth-teal-deep": {
+        "role": "primary",
+        "displayName": "Teal",
+        "canonical": "#1d5157",
+        "bright": "#79c2c8"
+      },
+      "cloth-navy-deep": {
+        "role": "primary",
+        "displayName": "Navy",
+        "canonical": "#1f3354",
+        "bright": "#8fb0e0"
+      },
+      "cloth-indigo-deep": {
+        "role": "primary",
+        "displayName": "Indigo",
+        "canonical": "#33306b",
+        "bright": "#a8a4e6"
+      },
+      "cloth-plum-deep": {
+        "role": "primary",
+        "displayName": "Plum",
+        "canonical": "#4f2a4a",
+        "bright": "#c99ac0"
+      },
+      "cloth-slate-deep": {
+        "role": "primary",
+        "displayName": "Slate",
+        "canonical": "#3e4a56",
+        "bright": "#a9b6c4",
+        "note": "Neutral cloth: not in CHROMATIC, so never chosen by title hash."
+      },
+      "cloth-charcoal-deep": {
+        "role": "primary",
+        "displayName": "Charcoal",
+        "canonical": "#2f2d2b",
+        "bright": "#c4bfb6",
+        "note": "Neutral cloth: not in CHROMATIC."
+      },
+      "field-edge": {
+        "role": "neutral",
+        "displayName": "Field edge",
+        "canonical": "#837c6e",
+        "perGround": {
+          "light": "#837c6e",
+          "newsprint": "#767570",
+          "warm": "#847357",
+          "dark": "#78787a",
+          "night": "#6c6860",
+          "lamplight": "#8c785e"
+        },
+        "note": "A text field's boundary, one step darker than rule-strong; 3:1 on ground, ground-sunk and ground-active (WCAG 1.4.11). Rules stay decorative."
+      },
+      "series-cut": {
+        "role": "tertiary",
+        "displayName": "Cut orange (legacy --series-cut)",
+        "canonical": "#b43c0b",
+        "note": "On Paper #b43c0b; old-world token name kept (see known gaps)."
+      },
+      "on-foil": {
+        "role": "neutral",
+        "displayName": "On foil",
+        "canonical": "#1c1814",
+        "perGround": {
+          "landing light": "#1c1814",
+          "landing dark": "#17120e"
+        },
+        "note": "Text on gold (--on-foil): 8.5:1 and 10.6:1 on the tag."
+      },
+      "foil-text": {
+        "role": "secondary",
+        "displayName": "Foil text",
+        "canonical": "#f0dba3",
+        "note": "Small foil-coloured text on a cloth, e.g. mock cover titles; 5.2:1 on every cloth the mock-ups use."
+      },
+      "mark-yellow": {
+        "role": "neutral",
+        "displayName": "Yellow wash",
+        "canonical": "#f7e6a8",
+        "perGround": {
+          "light": "#f7e6a8",
+          "newsprint": "#ecd88e",
+          "warm": "#f4dc8c",
+          "dark": "#4a3f18",
+          "night": "#3e3412",
+          "lamplight": "#534216"
+        },
+        "note": "Nudged on Night and Lamplight so ink-soft clears 4.5:1."
+      }
+    },
+    "themes": {
+      "light": {
+        "label": "Paper",
+        "colorScheme": "light",
+        "ground": "#f4f1ea",
+        "ground-sunk": "#e9e4d9",
+        "ground-active": "#e6e0d1",
+        "ink": "#15130f",
+        "ink-soft": "#4b463d",
+        "ink-faint": "#665f52",
+        "ink-dim": "#665f52",
+        "rule": "#d5cec0",
+        "rule-strong": "#b4ab99",
+        "selection": "#d8dfe8",
+        "focus": "#1b4b8f",
+        "marks": [
+          "#f7e6a8",
+          "#cfe6c4",
+          "#c9dcf0",
+          "#f2ccd6",
+          "#ddd0ec"
+        ],
+        "markLines": [
+          "#b98900",
+          "#3f8f57",
+          "#2f6fb5",
+          "#c2537a",
+          "#7a5bbf"
+        ],
+        "field-edge": "#837c6e"
+      },
+      "newsprint": {
+        "label": "Newsprint",
+        "colorScheme": "light",
+        "ground": "#e4e3df",
+        "ground-sunk": "#d6d5d0",
+        "ground-active": "#d8d7d2",
+        "ink": "#1b1b19",
+        "ink-soft": "#484844",
+        "ink-faint": "#5a5a55",
+        "ink-dim": "#5a5a55",
+        "rule": "#cdccc6",
+        "rule-strong": "#a9a8a1",
+        "selection": "#c3ccd6",
+        "focus": "#1b4b8f",
+        "marks": [
+          "#ecd88e",
+          "#c3dbb4",
+          "#bdd0e2",
+          "#e8bdc0",
+          "#d3c3dc"
+        ],
+        "markLines": [
+          "#9c7500",
+          "#3a8650",
+          "#2a68ab",
+          "#b84c73",
+          "#7456b8"
+        ],
+        "field-edge": "#767570"
+      },
+      "warm": {
+        "label": "Warm",
+        "colorScheme": "light",
+        "ground": "#f1e5cb",
+        "ground-sunk": "#e6d8ba",
+        "ground-active": "#e4d5b5",
+        "ink": "#1f1710",
+        "ink-soft": "#54442f",
+        "ink-faint": "#6b5a42",
+        "ink-dim": "#6b5a42",
+        "rule": "#d6c6a2",
+        "rule-strong": "#b49f78",
+        "selection": "#cdd5da",
+        "focus": "#1b4b8f",
+        "marks": [
+          "#f4dc8c",
+          "#cadfb0",
+          "#c3d6e4",
+          "#efc3c0",
+          "#d9c9de"
+        ],
+        "markLines": [
+          "#9c7500",
+          "#3a8650",
+          "#2a68ab",
+          "#b84c73",
+          "#7456b8"
+        ],
+        "field-edge": "#847357"
+      },
+      "dark": {
+        "label": "Ink",
+        "colorScheme": "dark",
+        "ground": "#1c1c1e",
+        "ground-sunk": "#141415",
+        "ground-active": "#2c2c2e",
+        "ink": "#ececea",
+        "ink-soft": "#aeaeaa",
+        "ink-faint": "#96968f",
+        "ink-dim": "#aeaeaa",
+        "rule": "#353537",
+        "rule-strong": "#4d4d50",
+        "selection": "#26303c",
+        "focus": "#6ea3e8",
+        "marks": [
+          "#4a3f18",
+          "#26401f",
+          "#1d3350",
+          "#4a2430",
+          "#38294d"
+        ],
+        "markLines": [
+          "#b98900",
+          "#3f8f57",
+          "#2f6fb5",
+          "#c2537a",
+          "#7a5bbf"
+        ],
+        "field-edge": "#78787a"
+      },
+      "night": {
+        "label": "Night",
+        "colorScheme": "dark",
+        "ground": "#000000",
+        "ground-sunk": "#0a0a09",
+        "ground-active": "#1c1a16",
+        "ink": "#d9d4ca",
+        "ink-soft": "#a39d92",
+        "ink-faint": "#8c867b",
+        "ink-dim": "#a39d92",
+        "rule": "#26241f",
+        "rule-strong": "#3d3a33",
+        "selection": "#232c37",
+        "focus": "#6ea3e8",
+        "marks": [
+          "#3e3412",
+          "#223b1b",
+          "#1a2f4b",
+          "#45202c",
+          "#342548"
+        ],
+        "markLines": [
+          "#b98900",
+          "#3f8f57",
+          "#2f6fb5",
+          "#c2537a",
+          "#7a5bbf"
+        ],
+        "field-edge": "#6c6860"
+      },
+      "lamplight": {
+        "label": "Lamplight",
+        "colorScheme": "dark",
+        "ground": "#2a2118",
+        "ground-sunk": "#221a12",
+        "ground-active": "#3a2e22",
+        "ink": "#ecd3a6",
+        "ink-soft": "#c9ae84",
+        "ink-faint": "#b3976e",
+        "ink-dim": "#c9ae84",
+        "rule": "#43362a",
+        "rule-strong": "#5c4b3a",
+        "selection": "#4a3b2b",
+        "focus": "#e0b46a",
+        "marks": [
+          "#534216",
+          "#36451f",
+          "#2d3b4d",
+          "#5a2f34",
+          "#46344f"
+        ],
+        "markLines": [
+          "#d6a520",
+          "#6fae6a",
+          "#7fa6d6",
+          "#e07c95",
+          "#a98fdc"
+        ],
+        "field-edge": "#8c785e"
+      },
+      "auto": {
+        "label": "Auto",
+        "note": "No data-theme; follows the device between a stored light/dark pair (default Paper/Ink). DARK_THEMES = dark, night, lamplight."
+      }
+    },
+    "clothContrast": {
+      "method": "Computed by hand with the WCAG formula in app/__tests__/theme-tokens.test.ts, rounded to 0.1 (treat as ±0.1). The test asserts floors only: text >= 4.5, foil on deep >= 3, deep edge >= 3 on light/newsprint/warm grounds, bright edge >= 3 on dark/night/lamplight grounds.",
+      "columns": [
+        "textOnDeep",
+        "foilOnDeep",
+        "deepOnPaper",
+        "deepOnWarm",
+        "deepOnNewsprint",
+        "textOnBright",
+        "brightOnInk",
+        "brightOnNight",
+        "brightOnLamplight"
+      ],
+      "oxblood": [
+        10.1,
+        5.8,
+        9.9,
+        8.9,
+        8.7,
+        6.6,
+        6.6,
+        7.5,
+        5.6
+      ],
+      "madder": [
+        7.4,
+        4.3,
+        7.3,
+        6.6,
+        6.4,
+        7.7,
+        7.7,
+        8.7,
+        6.6
+      ],
+      "rust": [
+        7.0,
+        4.1,
+        6.9,
+        6.2,
+        6.0,
+        8.1,
+        8.1,
+        9.2,
+        6.9
+      ],
+      "ochre": [
+        6.4,
+        3.7,
+        6.3,
+        5.7,
+        5.5,
+        9.6,
+        9.6,
+        10.9,
+        8.2
+      ],
+      "olive": [
+        7.8,
+        4.5,
+        7.7,
+        6.9,
+        6.7,
+        9.9,
+        9.9,
+        11.2,
+        8.4
+      ],
+      "bottle": [
+        9.1,
+        5.3,
+        8.9,
+        8.0,
+        7.8,
+        8.7,
+        8.7,
+        9.8,
+        7.4
+      ],
+      "teal": [
+        8.0,
+        4.6,
+        7.9,
+        7.1,
+        6.9,
+        9.2,
+        9.2,
+        10.4,
+        7.8
+      ],
+      "navy": [
+        11.4,
+        6.6,
+        11.2,
+        10.1,
+        9.9,
+        8.4,
+        8.4,
+        9.5,
+        7.1
+      ],
+      "indigo": [
+        10.7,
+        6.2,
+        10.5,
+        9.5,
+        9.2,
+        8.1,
+        8.1,
+        9.1,
+        6.9
+      ],
+      "plum": [
+        10.8,
+        6.2,
+        10.6,
+        9.5,
+        9.3,
+        7.8,
+        7.8,
+        8.9,
+        6.7
+      ],
+      "slate": [
+        8.2,
+        4.7,
+        8.0,
+        7.3,
+        7.1,
+        9.0,
+        9.0,
+        10.2,
+        7.7
+      ],
+      "charcoal": [
+        12.4,
+        7.2,
+        12.2,
+        11.0,
+        10.7,
+        10.1,
+        10.1,
+        11.5,
+        8.6
+      ]
+    },
+    "clothSelection": {
+      "fromCover": "lib/cloth/pick.ts: OKLCH hue vote, chroma-weighted; chroma < 0.045 does not vote; < 12% coloured pixels -> charcoal (mean L < 0.5) or slate.",
+      "fallback": "clothForTitle: FNV-1a hash of the title into the ten CHROMATIC cloths.",
+      "failedCover": "CoverImage falls back to ClothBinding."
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Continue-reading hero title; Literata's opsz axis gives the display cut."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Studio progress readout; the figure in Archivo, the words in Literata at 0.6em."
+      },
+      "title": {
+        "displayName": "Sheet title",
+        "purpose": "Every Sheet header."
+      },
+      "body": {
+        "displayName": "Reading text",
+        "purpose": "The book, in the reader's chosen face: Literata, Hyperlegible, Source Serif or Archivo."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Chrome pills, menu rows, Studio copy, tooltips (12px/500)."
+      },
+      "running-head": {
+        "displayName": "Running head",
+        "purpose": "Book title in italic, separator, chapter upright; separator hidden when a section has no title."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Archivo, tabular: page count, scrubber times, tab and notes counts, speed and time readouts, download counts. Nothing else."
+      },
+      "code": {
+        "displayName": "Machine output",
+        "purpose": "System monospace for /logs and /settings, code listings in books."
+      }
+    },
+    "uiScale": [
+      {
+        "minWidth": "0",
+        "uiScale": 1,
+        "readingScale": "0.95 below 40rem, else 1"
+      },
+      {
+        "minWidth": "80rem",
+        "uiScale": 1,
+        "readingScale": 1.03
+      },
+      {
+        "minWidth": "100rem",
+        "uiScale": 1,
+        "readingScale": 1.07
+      },
+      {
+        "minWidth": "120rem",
+        "uiScale": 1.0625,
+        "readingScale": 1.1
+      },
+      {
+        "minWidth": "150rem",
+        "uiScale": 1.125,
+        "readingScale": 1.18
+      },
+      {
+        "minWidth": "200rem",
+        "uiScale": 1.1875,
+        "readingScale": 1.3
+      }
+    ],
+    "radii": [
+      {
+        "name": "pill",
+        "value": "999px",
+        "purpose": "Every control: every button, the single-line field beside them (library and store search, sort), tooltips, the bar pills. A square icon button becomes a circle. Applied by one unlayered rule keyed on height class (h-7 to h-14)."
+      },
+      {
+        "name": "float",
+        "value": "22px",
+        "purpose": "Popups, menus, cards, sheets, the tour card, the player card. The highlight popup is the exception: a full capsule. A phone bottom sheet rounds only its top corners."
+      },
+      {
+        "name": "control",
+        "value": "8px",
+        "purpose": "Only plain blocks that were never buttons: list rows, wells, segmented controls, progress panels, the Continue-reading band."
+      },
+      {
+        "name": "cover",
+        "value": "2px",
+        "purpose": "Covers, skeleton bars and cover-sized overlays: cut paper and board."
+      },
+      {
+        "name": "full",
+        "value": "9999px",
+        "purpose": "Where the circle is the information: swatches, state dots, the selection check, the switch, slider thumbs, progress tracks."
+      }
+    ],
+    "shadows": [
+      {
+        "name": "float",
+        "value": "0 14px 36px -18px rgb(0 0 0 / 0.45), 0 2px 6px -2px rgb(0 0 0 / 0.08)",
+        "purpose": "--shadow-float: every floating surface (Sheets, player pill and card, account menu, tour card, tooltips, bookmark note, scrubber card, Pages turn buttons, phone menu rows, highlight popup) and a cover lifting on hover; the last layer of the glass recipe."
+      }
+    ],
+    "backdrop": [
+      {
+        "name": "glass",
+        "value": "--glass-fill: color-mix(in oklab, var(--ink) 6%, var(--ground)); --glass-alpha: 60%; background: color-mix(in oklab, var(--glass-fill) var(--glass-alpha), transparent); backdrop-filter: blur(24px) saturate(1.8) brightness(1.04); box-shadow: inset 0 1px 0 var(--glass-spec), inset 0 0 0 1px color-mix(in oklab, var(--ink) 11%, transparent), var(--shadow-float)",
+        "purpose": "Liquid Glass, the one material for anything that floats: the theme's ground warmed 6% toward its ink at 60% opacity, blurred, no top highlight or sheen, 11% ink hairline, then Float. Blur is 34px on sheets and 18px on bordered buttons. Hover raises opacity to 74-78%. Given to every bg-ground shadow-float popup, dialog.sheet and bordered button by the unlayered 'Liquid Glass, applied' rule."
+      },
+      {
+        "name": "glass-cloth",
+        "value": "--glass-fill: var(--cloth); --glass-alpha: 80%; color: var(--on-cloth)",
+        "purpose": "The book's cloth as glass (the narration pill); 80% because cloth-coloured text must hold 4.5:1 over anything."
+      },
+      {
+        "name": "glass-prominent",
+        "value": "--glass-alpha: 86%",
+        "purpose": "Ink fill, failed fill and the lit button: the theme's ink or crimson as tinted glass at 86% for the same contrast reason."
+      },
+      {
+        "name": "glass-solid",
+        "value": "prefers-reduced-transparency: --glass-alpha: 100%; no backdrop-filter support: --glass-alpha: 94%",
+        "purpose": "Fallbacks: solid where the reader asks for less transparency, 94% where the browser has no backdrop blur."
+      },
+      {
+        "name": "sheet-backdrop",
+        "value": "color-mix(in srgb, var(--ink) 30%, transparent)",
+        "purpose": "Behind unanchored sheets; anchored sheets leave the page undimmed."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Every arrival."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.65, 0, 0.35, 1)",
+        "purpose": "Wipes: m-print, m-transport, m-ground."
+      },
+      {
+        "name": "ease-in",
+        "value": "cubic-bezier(0.55, 0, 1, 0.45)",
+        "purpose": "Sheets leaving."
+      },
+      {
+        "name": "dur-press",
+        "value": "120ms",
+        "purpose": "Press feedback."
+      },
+      {
+        "name": "dur-state",
+        "value": "220ms",
+        "purpose": "State changes, popovers."
+      },
+      {
+        "name": "dur-move",
+        "value": "380ms",
+        "purpose": "Sheet exit, cover lift."
+      },
+      {
+        "name": "dur-arrive",
+        "value": "560ms",
+        "purpose": "Sheet open, entrances."
+      },
+      {
+        "name": "dur-print",
+        "value": "820ms",
+        "purpose": "The transport laid down."
+      },
+      {
+        "name": "shift",
+        "value": "1; 0 under prefers-reduced-motion",
+        "purpose": "Multiplies every travel distance; fades and colour changes remain."
+      },
+      {
+        "name": "open-book",
+        "value": "view-transition opening-book: group 760ms cubic-bezier(0.32, 0.72, 0, 1); cover fades from 30%; shelf out 260ms; text in 620ms after 140ms",
+        "purpose": "Cover flies into a fixed 2:3, 125vh frame. None under reduced motion."
+      },
+      {
+        "name": "theme-wipe",
+        "value": "m-ground 620ms ease-in-out",
+        "purpose": "New ground laid top to bottom; a fade under reduced motion."
+      },
+      {
+        "name": "pages-turn",
+        "value": "transform 460ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Spread slide; reduced motion and long jumps: 220ms fade from 0.35 opacity."
+      },
+      {
+        "name": "stagger",
+        "value": "55ms per item from 60ms, capped at 8",
+        "purpose": "Lists arriving."
+      },
+      {
+        "name": "glide",
+        "value": "not measured",
+        "purpose": "Scroll glide to a target line (lib/reader/glide.ts)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "md",
+        "value": "48rem",
+        "note": "Pages view, side and anchored sheets, foot-band centre."
+      },
+      {
+        "name": "lg",
+        "value": "64rem",
+        "note": "Shelf covers 10.5rem."
+      },
+      {
+        "name": "xl-scale",
+        "value": "80rem / 100rem / 120rem / 150rem / 200rem"
+      }
+    ],
+    "contrastFloors": [
+      {
+        "name": "text",
+        "value": "4.5:1",
+        "note": "Text ramp, ink-dim, ink on every wash, selection and active row, every ground; cloth text."
+      },
+      {
+        "name": "graphic",
+        "value": "3:1",
+        "note": "Making and ready fills, mark lines, cloth edges, foil on deep cloth."
+      }
+    ],
+    "accessibleNameContract": [
+      "Play",
+      "Pause",
+      "Show player controls",
+      "Hide player controls",
+      "Player",
+      "Previous chapter",
+      "Next chapter",
+      "Previous sentence",
+      "Next sentence",
+      "Next sentence (not made yet)",
+      "Seek",
+      "Playback speed",
+      "Set a sleep timer",
+      "Sleep timer, on",
+      "Go to page",
+      "Page n of m",
+      "Previous page",
+      "Next page",
+      "Reader",
+      "Contents",
+      "Notes",
+      "Notes, n",
+      "Bookmarks",
+      "Bookmarks, n",
+      "Bookmark this page",
+      "Themes & settings",
+      "Audio",
+      "Menu",
+      "Close menu",
+      "Reader menu",
+      "Close",
+      "Audio made",
+      "Choose a voice (radiogroup)",
+      "Voice model download",
+      "Dismiss"
+    ],
+    "accessibleNameNote": "VoiceSelector (default id 'voice') exists but is not mounted by any production component; the Studio uses the Choose a voice radiogroup.",
+    "rasters": [
+      {
+        "file": "app/icon.svg",
+        "origin": "Vector source: ribbon flag, #6e1f26 on #f4f1ea."
+      },
+      {
+        "file": "app/apple-icon.png, public/icons/icon-192.png, icon-512.png, icon-maskable-512.png",
+        "origin": "Rasterised from app/icon.svg, not model-generated; redrawn in 1e4eb6a (2026-10-19)."
+      },
+      {
+        "file": "app/og-art.jpg",
+        "origin": "Image-model artwork for the landing share card, e56adb2 (2026-10-05); text-free; type set by app/opengraph-image.tsx; prompt not recorded."
+      }
+    ],
+    "knownGaps": [
+      "On a phone the \"Back to the narration\" pill stacks above the foot band and can cover text (residual from PR #244).",
+      "The Contents sheet's scrollbar touches its border.",
+      "Paper's foot band samples slightly warmer than the page.",
+      "The library footer links don't align to the 40px content edge.",
+      "Disabled \"Download my notes\" is signalled by lightness only.",
+      "`og-art.jpg` has no recorded prompt.",
+      "Safari has a known, unfixed generation hang (PRODUCT.md).",
+      "The landing page is not yet in this world: it keeps its own warm dark palette (#17120e) rather than the neutral Ink ground, but its buttons are the same Liquid Glass (`.lp-btn`).",
+      "Liquid Glass reaches buttons and popups through height and class selectors; a bordered control with no height class (a multi-line row) stays a rectangle, and the Apple Books menu's footer row of icon pills and its progress-fill row are not built.",
+      "The glass player pill and the landing scene's text were checked by eye and by arithmetic, not by a scanner.",
+      "Residual old-world names: the state tokens are still `--series-*`, with `--series-cut`, `--series-paused` and `--series-finished` defined; `.band-hatch` hatches reserved space in cut orange; comments in `globals.css` and `PageIndicator.tsx` still describe bands, \"both views\" and a frosted indicator. `.legal h2` and `.legal a` use `var(--reading)`, which no ground defines."
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The Studio's and the tour's committing action: the theme's ink as tinted glass (86%), ground text, a capsule.",
+      "html": "<button class=\"ds-btn-primary\">Start</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; height: 44px; padding: 0 20px; border: 0; border-radius: 999px; color: var(--ground, #f4f1ea); font-family: Literata, Georgia, serif; font-size: 0.9375rem; font-weight: 600; cursor: pointer; background: linear-gradient(to bottom, rgb(255 255 255 / 0.18), transparent 62%), color-mix(in oklab, var(--ink, #15130f) 86%, transparent); backdrop-filter: blur(24px) saturate(1.8) brightness(1.04); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.3), inset 0 0 0 1px color-mix(in oklab, var(--ink, #15130f) 11%, transparent), 0 14px 36px -18px rgb(0 0 0 / 0.45), 0 2px 6px -2px rgb(0 0 0 / 0.08); transition: opacity 220ms cubic-bezier(0.16,1,0.3,1), transform 120ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary:hover { opacity: 0.9; } .ds-btn-primary:active { transform: scale(0.97); } .ds-btn-primary:disabled { opacity: 0.4; } .ds-btn-primary:focus-visible { outline: 2px solid var(--focus, #1b4b8f); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Stop, and other non-committing Studio actions: glass (60%, blurred 18px), ink text, a capsule with an inset hairline instead of a border.",
+      "html": "<button class=\"ds-btn-secondary\">Stop</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; height: 44px; padding: 0 20px; border: 0; border-radius: 999px; color: var(--ink, #15130f); font-family: Literata, Georgia, serif; font-size: 0.9375rem; font-weight: 600; cursor: pointer; background: linear-gradient(to bottom, rgb(255 255 255 / 0.5), transparent 62%), color-mix(in oklab, color-mix(in oklab, var(--ink, #15130f) 6%, var(--ground, #f4f1ea)) 60%, transparent); backdrop-filter: blur(18px) saturate(1.8) brightness(1.04); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.8), inset 0 0 0 1px color-mix(in oklab, var(--ink, #15130f) 11%, transparent), 0 14px 36px -18px rgb(0 0 0 / 0.45), 0 2px 6px -2px rgb(0 0 0 / 0.08); transition: background-color 220ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-secondary:hover { background: linear-gradient(to bottom, rgb(255 255 255 / 0.6), transparent 62%), color-mix(in oklab, color-mix(in oklab, var(--ink, #15130f) 6%, var(--ground, #f4f1ea)) 78%, transparent); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--focus, #1b4b8f); outline-offset: 2px; }"
+    },
+    {
+      "name": "Chrome Pill",
+      "kind": "nav",
+      "refersTo": "chrome-pill",
+      "description": "The reader bar's controls: Library, Contents, Notes, Aa, Audio. Quiet by default: a borderless 32px capsule that takes a ground-sunk fill on hover.",
+      "html": "<button class=\"ds-pill\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M3 5h18M3 12h12M3 19h8\"/></svg>Contents</button>",
+      "css": ".ds-pill { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: var(--ink-soft, #4b463d); font-family: Literata, Georgia, serif; font-size: 13px; cursor: pointer; transition: background-color 220ms, color 220ms; } .ds-pill:hover { background: var(--ground-sunk, #e9e4d9); color: var(--ink, #15130f); } .ds-pill:focus-visible { outline: 2px solid var(--focus, #1b4b8f); outline-offset: 2px; }"
+    },
+    {
+      "name": "Player Pill",
+      "kind": "custom",
+      "refersTo": "player-pill",
+      "description": "The transport at rest: a neutral glass capsule (60%), ink text (dark on pale glass on light grounds, cream on dark glass on dark ones), round play button, title and tabular time.",
+      "html": "<div class=\"ds-player\"><button class=\"ds-player-play\" aria-label=\"Play\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M7 4l13 8-13 8z\"/></svg></button><span class=\"ds-player-title\">Chapter 3</span><span class=\"ds-player-time\">12:04</span></div>",
+      "css": ".ds-player { display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 12px 0 6px; border-radius: 999px; color: var(--ink, #15130f); background: linear-gradient(to bottom, rgb(255 255 255 / 0.5), transparent 62%), color-mix(in oklab, color-mix(in oklab, var(--ink, #15130f) 6%, var(--ground, #f4f1ea)) 60%, transparent); backdrop-filter: blur(24px) saturate(1.8) brightness(1.04); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.8), inset 0 0 0 1px color-mix(in oklab, var(--ink, #15130f) 11%, transparent), 0 14px 36px -18px rgb(0 0 0 / 0.45), 0 2px 6px -2px rgb(0 0 0 / 0.08); font-family: Literata, Georgia, serif; } .ds-player-play { display: grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: 999px; background: var(--ink, #15130f); color: var(--ground, #f4f1ea); cursor: pointer; transition: transform 200ms cubic-bezier(0.16,1,0.3,1); } .ds-player-play:hover { transform: scale(1.05); } .ds-player-play:focus-visible { outline: 2px solid var(--focus, #1b4b8f); outline-offset: 2px; } .ds-player-title { font-size: 13px; font-weight: 600; } .ds-player-time { font-family: Archivo, ui-sans-serif, sans-serif; font-size: 12px; opacity: 0.7; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Sheet",
+      "kind": "card",
+      "refersTo": "sheet",
+      "description": "The one floating panel: Liquid Glass at 60% blurred 34px, 22px corners, float shadow, title left and Close right.",
+      "html": "<div class=\"ds-sheet\"><div class=\"ds-sheet-head\"><h2>Contents</h2><button class=\"ds-sheet-close\" aria-label=\"Close\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg></button></div><div class=\"ds-sheet-body\">Chapter one</div></div>",
+      "css": ".ds-sheet { width: 23.75rem; border: 0; border-radius: 22px; color: var(--ink, #15130f); background: linear-gradient(to bottom, rgb(255 255 255 / 0.5), transparent 62%), color-mix(in oklab, color-mix(in oklab, var(--ink, #15130f) 6%, var(--ground, #f4f1ea)) 60%, transparent); backdrop-filter: blur(34px) saturate(1.8) brightness(1.04); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.8), inset 0 0 0 1px color-mix(in oklab, var(--ink, #15130f) 11%, transparent), 0 14px 36px -18px rgb(0 0 0 / 0.45), 0 2px 6px -2px rgb(0 0 0 / 0.08); overflow: hidden; } .ds-sheet-head { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; border-bottom: 1px solid var(--rule, #d5cec0); } .ds-sheet-head h2 { margin: 0; font-family: Literata, Georgia, serif; font-size: 1.0625rem; font-weight: 500; letter-spacing: -0.005em; } .ds-sheet-close { display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 999px; background: transparent; color: var(--ink-soft, #4b463d); cursor: pointer; } .ds-sheet-close:hover { background: var(--ground-sunk, #e9e4d9); color: var(--ink, #15130f); } .ds-sheet-close:focus-visible { outline: 2px solid var(--focus, #1b4b8f); outline-offset: 2px; } .ds-sheet-body { padding: 16px 20px 24px; font-family: Literata, Georgia, serif; }"
+    },
+    {
+      "name": "Highlight Popup",
+      "kind": "custom",
+      "refersTo": "sheet",
+      "description": "The menu over a selection or a mark: a full-capsule glass bar after Apple's selection menu. Five colour swatches, a rule, underline, note; 32px circles.",
+      "html": "<div class=\"ds-hl\"><button class=\"ds-swatch\" style=\"background:#f7e6a8\" aria-label=\"Yellow\"></button><button class=\"ds-swatch\" style=\"background:#cfe6c4\" aria-label=\"Green\"></button><button class=\"ds-swatch\" style=\"background:#c9dcf0\" aria-label=\"Blue\"></button><button class=\"ds-swatch\" style=\"background:#f2ccd6\" aria-label=\"Pink\"></button><button class=\"ds-swatch\" style=\"background:#ddd0ec\" aria-label=\"Purple\"></button><span class=\"ds-hl-rule\"></span><button class=\"ds-hl-btn\" aria-label=\"Underline\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M6 4v7a6 6 0 0012 0V4M4 21h16\"/></svg></button><button class=\"ds-hl-btn\" aria-label=\"Note\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M4 4h16v12H8l-4 4z\"/></svg></button></div>",
+      "css": ".ds-hl { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; color: var(--ink, #15130f); background: linear-gradient(to bottom, rgb(255 255 255 / 0.5), transparent 62%), color-mix(in oklab, color-mix(in oklab, var(--ink, #15130f) 6%, var(--ground, #f4f1ea)) 60%, transparent); backdrop-filter: blur(24px) saturate(1.8) brightness(1.04); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.8), inset 0 0 0 1px color-mix(in oklab, var(--ink, #15130f) 11%, transparent), 0 14px 36px -18px rgb(0 0 0 / 0.45), 0 2px 6px -2px rgb(0 0 0 / 0.08); } .ds-swatch { width: 24px; height: 24px; border: 0; border-radius: 9999px; cursor: pointer; box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--ink, #15130f) 20%, transparent); } .ds-swatch:focus-visible, .ds-hl-btn:focus-visible { outline: 2px solid var(--focus, #1b4b8f); outline-offset: 2px; } .ds-hl-rule { width: 1px; height: 20px; background: var(--rule-strong, #b4ab99); margin: 0 4px; } .ds-hl-btn { display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 999px; background: transparent; color: var(--ink, #15130f); cursor: pointer; } .ds-hl-btn:hover { background: var(--ground-sunk, #e9e4d9); }"
+    },
+    {
+      "name": "Reader Menu Row",
+      "kind": "nav",
+      "refersTo": "button-secondary",
+      "description": "The phone reader menu, after Apple Books: one glass capsule per row, stacked with a 6px gap, label left and a count or glyph right.",
+      "html": "<div class=\"ds-menu\"><button class=\"ds-menu-row\"><span>Contents</span><span class=\"ds-menu-val\">34%</span></button><button class=\"ds-menu-row\"><span>Bookmark this page</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M6 3h12v18l-6-4-6 4z\"/></svg></button></div>",
+      "css": ".ds-menu { display: flex; flex-direction: column; gap: 6px; width: 16rem; } .ds-menu-row { display: flex; align-items: center; justify-content: space-between; height: 44px; padding: 0 18px; border: 0; border-radius: 999px; color: var(--ink, #15130f); font-family: Literata, Georgia, serif; font-size: 15px; cursor: pointer; background: linear-gradient(to bottom, rgb(255 255 255 / 0.5), transparent 62%), color-mix(in oklab, color-mix(in oklab, var(--ink, #15130f) 6%, var(--ground, #f4f1ea)) 60%, transparent); backdrop-filter: blur(24px) saturate(1.8) brightness(1.04); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.8), inset 0 0 0 1px color-mix(in oklab, var(--ink, #15130f) 11%, transparent), 0 14px 36px -18px rgb(0 0 0 / 0.45), 0 2px 6px -2px rgb(0 0 0 / 0.08); } .ds-menu-val { font-family: Archivo, ui-sans-serif, sans-serif; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--ink-soft, #4b463d); } .ds-menu-row:hover { background: linear-gradient(to bottom, rgb(255 255 255 / 0.6), transparent 62%), color-mix(in oklab, color-mix(in oklab, var(--ink, #15130f) 6%, var(--ground, #f4f1ea)) 78%, transparent); } .ds-menu-row:focus-visible { outline: 2px solid var(--focus, #1b4b8f); outline-offset: 2px; }"
+    },
+    {
+      "name": "Cloth Binding",
+      "kind": "card",
+      "refersTo": "cloth-oxblood-deep",
+      "description": "A coverless book lettered in its cloth: foil title, stamped double rule, author at the foot.",
+      "html": "<div class=\"ds-binding\"><span class=\"ds-binding-frame\"></span><p class=\"ds-binding-title\">Middlemarch</p><span class=\"ds-binding-rule\"></span><p class=\"ds-binding-author\">George Eliot</p></div>",
+      "css": ".ds-binding { position: relative; display: flex; flex-direction: column; width: 9rem; aspect-ratio: 2 / 3; padding: 11% 9%; border-radius: 2px; background: #6e1f26; text-align: center; box-sizing: border-box; transition: transform 380ms cubic-bezier(0.16,1,0.3,1), box-shadow 380ms cubic-bezier(0.16,1,0.3,1); } .ds-binding:hover { transform: translateY(-3px); box-shadow: 0 14px 36px -18px rgb(0 0 0 / 0.45), 0 2px 6px -2px rgb(0 0 0 / 0.08); } .ds-binding-frame { position: absolute; inset: 5%; border: 1px solid #d9b867; opacity: 0.6; pointer-events: none; } .ds-binding-title { position: relative; margin: 0; font-family: Literata, Georgia, serif; font-size: 1.2rem; font-weight: 700; line-height: 1.15; color: #d9b867; } .ds-binding-rule { display: block; margin: 9% auto; width: 25%; height: 1px; background: #d9b867; opacity: 0.7; } .ds-binding-author { margin: auto 0 0; font-family: Literata, Georgia, serif; font-size: 0.8125rem; color: #f7f3ea; }"
+    },
+    {
+      "name": "Ribbon",
+      "kind": "custom",
+      "refersTo": "cloth-oxblood-deep",
+      "description": "The one place mark: a swallowtail silk bookmark in the book's cloth.",
+      "html": "<svg class=\"ds-ribbon\" viewBox=\"0 0 12 36\" aria-hidden=\"true\"><path d=\"M0 0H12V36L6 30.5L0 36Z\" fill=\"currentColor\"/><path d=\"M0 2.5H12\" stroke=\"#000\" stroke-opacity=\"0.18\"/></svg>",
+      "css": ".ds-ribbon { width: 10px; height: 28px; color: #6e1f26; }"
+    },
+    {
+      "name": "Pages Turn Button",
+      "kind": "button",
+      "refersTo": "pages-turn",
+      "description": "A glass circle at the spread's outer edge, shown as the pointer nears.",
+      "html": "<button class=\"ds-turn\" aria-label=\"Next page\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M9 6l6 6-6 6\"/></svg></button>",
+      "css": ".ds-turn { display: grid; place-items: center; width: 48px; height: 48px; border: 0; border-radius: 999px; color: var(--ink, #15130f); background: linear-gradient(to bottom, rgb(255 255 255 / 0.5), transparent 62%), color-mix(in oklab, color-mix(in oklab, var(--ink, #15130f) 6%, var(--ground, #f4f1ea)) 60%, transparent); backdrop-filter: blur(24px) saturate(1.8) brightness(1.04); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.8), inset 0 0 0 1px color-mix(in oklab, var(--ink, #15130f) 11%, transparent), 0 14px 36px -18px rgb(0 0 0 / 0.45), 0 2px 6px -2px rgb(0 0 0 / 0.08); cursor: pointer; transition: opacity 300ms cubic-bezier(0.16,1,0.3,1), transform 120ms; } .ds-turn:hover { background: linear-gradient(to bottom, rgb(255 255 255 / 0.6), transparent 62%), color-mix(in oklab, color-mix(in oklab, var(--ink, #15130f) 6%, var(--ground, #f4f1ea)) 78%, transparent); } .ds-turn:active { transform: scale(0.97); } .ds-turn:focus-visible { outline: 2px solid var(--focus, #1b4b8f); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Clothbound Edition",
+    "overview": "Every book is a bound edition. The reading app refuses two defaults at once: the neutral void with chrome bolted to the window's edges, and the bookish cream-and-serif costume. Its grounds are quiet, authored paper and ink sets; the only full-strength colour anywhere is each book's own cloth, snapped to one of twelve measured swatches and worn wherever that book appears: its cover or generated binding, the \"Continue reading\" hero, the ribbon that marks its place.\n\nThe reader recedes. The text column is centred; the chrome is laid on that column's own edges, never the window's; a faint italic running head is the only thing that always stays; and while narration plays the chrome steps back by fading. The book's own cleaned HTML and CSS are rendered as they were published, and everything the app paints onto them (the narrated sentence, the spoken word, marks, selection, search hits) is a CSS Custom Highlight over a range, so nothing in the book's DOM is rewritten and the text never moves.\n\nOne family carries every word: Literata, with its opsz axis giving the display cut to headings and the wordmark. Archivo survives only as the face of numerals that change in place. One material, one shadow, three edges: the system is small on purpose, and the cloth is what makes each screen different. Everything that floats over the page, from a button to a menu to a sheet, is the same Liquid Glass.",
+    "keyCharacteristics": [
+      "Colour at full strength only in a book's cloth; grounds and chrome are neutral sets.",
+      "Literata for every word; Archivo for changing numerals only; sentence case everywhere.",
+      "Liquid Glass, after Apple's: every button, popup, menu and sheet is a neutral body at 60% opacity, blurred and rimmed. Three edges: a capsule for controls, 22px for floats, 2px for covers.",
+      "The read plane never moves: chrome fades, highlights repaint, nothing reflows.",
+      "Six designed grounds plus Auto, each a complete token set measured against WCAG, text fields included (3:1 edge)."
+    ],
+    "rules": [
+      {
+        "name": "The Cloth Is the Colour Rule",
+        "body": "Full-strength colour belongs to a book's cloth and nowhere else. Chrome, grounds and controls stay in the neutral set; a new surface that wants colour takes the book's cloth or none.",
+        "section": "colors"
+      },
+      {
+        "name": "The Measured Swatch Rule",
+        "body": "A cloth enters the palette only when its text, its foil and its edge pass on every ground it can land on. A cover's own colour is never lifted raw; it is snapped to a swatch.",
+        "section": "colors"
+      },
+      {
+        "name": "The Never Colour Alone Rule",
+        "body": "Every state pairs its colour with a word or a shape: Making with a pulsing dot and \"Making audio\", Ready with a check and \"Ready\", Paused with a pause glyph and \"Paused\", the spoken word with an underline rather than a hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Every word is Literata. Archivo appears only on a numeral readout; a heading, a title, a button or a label set in Archivo is a defect.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "No uppercase, no tracked labels, no kickers or eyebrows. A section is named in sentence case at its own size and weight.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Readout Rule",
+        "body": "Every number that changes in place carries `.tnum` (tabular-nums), so it does not jitter as it ticks.",
+        "section": "typography"
+      },
+      {
+        "name": "The Read Plane Never Moves Rule",
+        "body": "The text being read never translates, scales or reflows. The narration changes lightness only; chrome steps back by dimming, never by moving; nothing the reader taps may sit on the words.",
+        "section": "layout"
+      },
+      {
+        "name": "The Column Edge Rule",
+        "body": "Reader chrome is positioned from `--col-left` and `--col-width`, never from the window's edges.",
+        "section": "layout"
+      },
+      {
+        "name": "The One Float Rule",
+        "body": "A floating surface is glass and takes `--shadow-float`. No other elevation exists.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Sixty Percent Rule",
+        "body": "Glass is 60% opaque for controls and light popups. Surfaces that carry text to read (sheets, menus, cards) are 90%, because a 60% body let a book's cloth band show through under the words. Cloth glass is 80% and prominent buttons 86%, for contrast. A new floating surface takes the recipe; it never takes a solid ground.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Glass Is Neutral Rule",
+        "body": "Glass is tinted by the theme's own ground and ink, never by an accent; the only colour it may take is a book's cloth. It stays solid (100%) where the reader asks for reduced transparency, and 94% where the browser has no backdrop blur.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** take colour from the book's cloth (`.cloth` + `clothStyle(id)`, then `--cloth`, `--on-cloth`, `--stamp`), and only there.",
+      "**Do** add a cloth only after it passes the theme-tokens test on all six grounds: text ≥4.5:1, foil ≥3:1, edge ≥3:1.",
+      "**Do** set every word in Literata and every changing numeral in Archivo with `.tnum`.",
+      "**Do** build every floating surface as Liquid Glass: `bg-ground shadow-float rounded-float` gets the recipe from the end of `globals.css`, and `glass` is for a control built on it directly. New panels go on `Sheet`.",
+      "**Do** make a control a capsule (give it a height class, h-7 to h-14) and a float 22px (`rounded-float`); `rounded-cover` (2px) for covers.",
+      "**Do** give a text field its `--field-edge` border (`border-field-edge`), 3:1 on every ground.",
+      "**Do** put text on gold in `--on-foil` and small gold-coloured text on a cloth in `--foil-text`.",
+      "**Do** lay reader chrome on `--col-left` / `--col-width`.",
+      "**Do** paint onto book text with CSS Custom Highlights over ranges.",
+      "**Do** pair every state colour with its word or shape.",
+      "**Do** read brand strings from `lib/brand.ts`."
+    ],
+    "donts": [
+      "**Don't** move, scale or reflow the text being read; chrome dims instead.",
+      "**Don't** rewrite the book's DOM to highlight, mark or narrate.",
+      "**Don't** make a floating surface solid, or glass at anything but 60% (80% cloth, 86% prominent) without a measured reason.",
+      "**Don't** set uppercase or letter-spaced labels, kickers or eyebrows; use sentence case.",
+      "**Don't** use Archivo for headings, titles, buttons or labels.",
+      "**Don't** put foil on small text or on bright cloth.",
+      "**Don't** lift a cover's raw colour into the UI; snap it to a swatch.",
+      "**Don't** derive internal ids (the `'audiobook-audio'` database, `audiobook:*` events, storage keys) from the brand.",
+      "**Don't** bring back series colour bands and band words, the per-chunk Mark Field, the margin narration cursor, a floating \"Making audio for …\" dock, a Spines view, the reader's cloth headband (a colour bar nobody could read), or a button that is not a capsule.",
+      "**Don't** put a border on a quiet control that sits on the page's own ground; take the fill on hover instead. A bordered button is a glass button.",
+      "**Don't** border a text field with `rule` or `rule-strong`; they are decorative and sit near 2:1."
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "upgrade": {
+    "done": "Die Formatierung wurde aktualisiert. Das Buch wird jetzt so dargestellt, wie es eingerichtet war, und Ihr Audio und Ihre Notizen befinden sich dort, wo sie waren.",
+    "intro": "Dieses Buch wurde hinzugefügt, bevor {brand} die eigene Satzgestaltung eines Buches speicherte. Wählen Sie seine Datei erneut aus, um sie zu übernehmen. Es ändert sich nur etwas, wenn der Text der Datei dem Text dieses Buches entspricht.",
+    "reading": "Datei wird gelesen · <n>{percent}%</n>",
+    "button": "Formatierung aktualisieren"
+  },
+  "page": {
+    "opening": "Buch wird geöffnet…",
+    "unnarratable": "Comics werden gelesen, nicht vorgelesen: Auf ihren Seiten gibt es keine Wörter, die in Audio umgewandelt werden könnten.",
+    "pdfNote": "Das Vorlesen von PDFs ist neu. Der Text wird von der Seite abgelesen, daher kann eine Überschrift oder eine laufende Kopfzeile zusammen mit dem Fließtext vorgelesen werden."
+  }
+}

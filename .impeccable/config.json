@@ -1,0 +1,56 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "monospace']",
+        "createdAt": "2026-10-12T19:44:37.342Z",
+        "reason": "Claude: lib/epub/survey.ts names a CSS declaration found in surveyed books, not a UI font"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "monospace'\\'' : null",
+        "files": [
+          "lib/book/css-clean.ts"
+        ],
+        "createdAt": "2026-10-19T04:15:40.883Z",
+        "reason": "claude: CSS sanitizer keeps a book's monospace for code listings; not app UI type"
+      },
+      {
+        "rule": "layout-transition",
+        "value": "*",
+        "files": [
+          "components/landing/v5/home.css"
+        ],
+        "createdAt": "2026-11-03T20:19:03.419Z",
+        "reason": "owner-approved header: a plain bar that morphs into a floating pill on scroll (design system and the brief the owner pasted); one fixed element, so no page reflow. The only layout transition in this file"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "sans-serif\">",
+        "createdAt": "2026-11-04T08:31:04.737Z",
+        "reason": "False positive: a generic system font stack inside an HTML email (email clients cannot load DESIGN.md web fonts). The parser captured the closing quote and tag as the family name."
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "lib/pdf/html.ts"
+        ],
+        "createdAt": "2026-11-10T15:41:06.962Z",
+        "reason": "agent: not a broken image. The stored markup carries data-ew-img, the key the reader sets the real src from when it draws (lib/book/clean.ts, HtmlChapter.tsx); verified loading in Chrome"
+      },
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "lib/pdf/__tests__/structure.test.ts"
+        ],
+        "createdAt": "2026-11-10T15:41:06.979Z",
+        "reason": "agent: test fixture asserting the same data-ew-img markup that lib/pdf/html.ts writes"
+      }
+    ]
+  }
+}

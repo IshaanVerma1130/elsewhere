@@ -1,0 +1,87 @@
+{
+  "footer": {
+    "label": "Rechtliches",
+    "terms": "Nutzungsbedingungen",
+    "privacy": "Datenschutz",
+    "refunds": "Erstattungen",
+    "copyright": "Urheberrecht",
+    "support": "Support"
+  },
+  "page": {
+    "eyebrow": "Rechtliches",
+    "updated": "Zuletzt aktualisiert am {date}",
+    "navLabel": "Rechtliche Seiten",
+    "binding": "Der Text dieser Seite liegt auf Englisch vor, und die englische Fassung ist verbindlich."
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "navLabel": "Nutzungsbedingungen",
+    "meta": {
+      "title": "Nutzungsbedingungen"
+    },
+    "headings": {
+      "whatServiceDoes": "Was der Dienst leistet",
+      "yourAccount": "Ihr Konto",
+      "whatYouMay": "Was Sie hochladen dürfen – bitte lesen Sie diesen Abschnitt",
+      "whatYouMay2": "Was Sie nicht tun dürfen",
+      "limits": "Grenzen",
+      "billing": "Abrechnung",
+      "yourContentStays": "Ihre Inhalte bleiben Ihre",
+      "whereYourAudio": "Wo Ihr Audio liegt",
+      "voiceCredits": "Quellenangaben zu den Stimmen",
+      "availability": "Verfügbarkeit",
+      "endingIt": "Beenden",
+      "disclaimersLiability": "Haftungsausschluss und Haftung",
+      "governingLaw": "Anwendbares Recht",
+      "changes": "Änderungen",
+      "contact": "Kontakt"
+    }
+  },
+  "privacy": {
+    "title": "Datenschutz",
+    "navLabel": "Datenschutzerklärung",
+    "meta": {
+      "title": "Datenschutz"
+    },
+    "headings": {
+      "whoResponsible": "Wer verantwortlich ist",
+      "whatStoredOur": "Was auf unserem Server gespeichert wird",
+      "whereYourNarration": "Wo Ihr Vorlesen-Audio liegt",
+      "whatWeDo": "Was wir nicht tun",
+      "cookies": "Cookies",
+      "whoElseCan": "Wer sonst Zugriff hat",
+      "howLongIt": "Wie lange es aufbewahrt wird",
+      "yourRightsOver": "Ihre Rechte an Ihren Daten",
+      "security": "Sicherheit",
+      "children": "Kinder",
+      "changes": "Änderungen"
+    }
+  },
+  "refunds": {
+    "title": "Erstattungsrichtlinie",
+    "navLabel": "Erstattungsrichtlinie",
+    "meta": {
+      "title": "Erstattungen"
+    },
+    "headings": {
+      "refundsRequest": "Erstattungen auf Anfrage",
+      "whatHappensYour": "Was mit Ihrem Konto passiert",
+      "billingQuestions": "Fragen zur Abrechnung"
+    }
+  },
+  "dmca": {
+    "title": "Urheberrecht",
+    "navLabel": "Urheberrecht und DMCA",
+    "meta": {
+      "title": "Urheberrecht"
+    },
+    "headings": {
+      "designatedAgent": "Benannter Vertreter",
+      "whatNoticeMust": "Was eine Mitteilung enthalten muss",
+      "whatWeDo": "Was wir tun",
+      "counterNotification": "Gegendarstellung",
+      "repeatInfringers": "Wiederholte Verletzer",
+      "trademarkOtherComplaints": "Marken- und sonstige Beschwerden"
+    }
+  }
+}

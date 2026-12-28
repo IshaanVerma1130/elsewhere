@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "Precios",
+    "description": "Un plan gratis con espacio para cinco libros, y Miembro para libros y lectura en voz alta sin límite."
+  },
+  "title": "Precios",
+  "lead": "La lectura en voz alta se ejecuta en tu propio dispositivo, así que nos cuesta poco. Pagas por espacio.",
+  "invalidCode": "Ese código ya no es válido.",
+  "billing": "Facturación",
+  "monthly": "Mensual",
+  "yearly": "Anual",
+  "comingSoon": "Próximamente",
+  "free": {
+    "name": "Gratis",
+    "always": "Siempre",
+    "start": "Empieza a leer",
+    "items": {
+      "books": "5 libros en tu estante",
+      "narration": "20 horas de lectura en voz alta al mes",
+      "cloud": "1 GB de audio en la nube",
+      "voices": "Todas las voces, todos los formatos"
+    }
+  },
+  "member": {
+    "name": "Miembro",
+    "was": "Antes ",
+    "now": "Ahora ",
+    "perYear": " / año",
+    "perMonth": " / mes",
+    "billedYearly": "Facturado al año. Dos meses gratis.",
+    "become": "Hazte miembro",
+    "items": {
+      "books": "Libros sin límite",
+      "narration": "Lectura en voz alta sin límite",
+      "cloud": "20 GB de audio en la nube",
+      "room": "Siempre hay espacio para tus próximos libros"
+    }
+  },
+  "note": {
+    "usd": "Precios en USD.",
+    "terms": "Impuestos calculados al pagar. Cancela cuando quieras.",
+    "refunds": "Política de reembolsos"
+  },
+  "promo": {
+    "labelPercent": "Usa el código {code} para un {percent}% de descuento",
+    "labelFlat": "Usa el código {code} para {amount} de descuento",
+    "appliesFirstPayment": "Se aplica a tu primer pago.",
+    "appliesForever": "Se aplica mientras seas miembro.",
+    "appliesFirst": {
+      "month": "Se aplica a {count, plural, one {tu primer mes} other {tus primeros # meses}}.",
+      "year": "Se aplica a {count, plural, one {tu primer año} other {tus primeros # años}}."
+    },
+    "then": {
+      "month": "Después, <b>{price}</b>/mes.",
+      "year": "Después, <b>{price}</b>/año."
+    },
+    "renewsAt": {
+      "month": "Se renueva a <b>{price}</b>/mes.",
+      "year": "Se renueva a <b>{price}</b>/año."
+    },
+    "renewsDiscounted": "Se renueva al precio con descuento."
+  },
+  "alreadyMember": "Ya eres miembro, así que no hay nada que comprar. Bienvenido de nuevo.",
+  "yourPlan": "Tu plan",
+  "checkoutFailed": "No se abrió el pago. Inténtalo de nuevo en un momento.",
+  "manageBilling": "Gestionar facturación"
+}

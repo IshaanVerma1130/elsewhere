@@ -1,0 +1,135 @@
+{
+  "cleanupBanner": {
+    "removed": "Entfernt: {titles}",
+    "audioCleared": "Cloud-Audio gelöscht: {titles}",
+    "dismiss": "Ausblenden"
+  },
+  "shelf": {
+    "tabsLabel": "Regale",
+    "tabs": {
+      "all": "Alle",
+      "want": "Zum Lesen vorgemerkt",
+      "finished": "Fertig"
+    },
+    "sorts": {
+      "recent": "Zuletzt gelesen",
+      "added": "Zuletzt hinzugefügt",
+      "title": "Titel",
+      "author": "Autor"
+    },
+    "searchPlaceholder": "Ihre Bücher durchsuchen",
+    "sortLabel": "Sortieren",
+    "select": "Auswählen",
+    "noMatch": "Keine Bücher passen zu „{query}“.",
+    "emptyAll": "Noch keine Bücher.",
+    "emptyFinished": "Noch nichts fertig. Ein Buch landet hier, wenn die letzte Seite gelesen ist."
+  },
+  "deleteBook": {
+    "confirm": "<b>{title}</b> löschen, samt Text und Notizen? Das kann nicht rückgängig gemacht werden.",
+    "confirmWithAudio": "<b>{title}</b> löschen, samt Text, Notizen und dem gesamten Audio? Das kann nicht rückgängig gemacht werden.",
+    "deleting": "Wird gelöscht…",
+    "deletePermanently": "Endgültig löschen",
+    "keepIt": "Behalten",
+    "delete": "Buch löschen",
+    "failed": "Dieses Buch konnte nicht gelöscht werden. Es wurde nichts entfernt."
+  },
+  "cardRunBar": {
+    "generating": "Audio wird erzeugt"
+  },
+  "emptyShelf": {
+    "title": "Noch nichts im Regal",
+    "body": "Fügen Sie ein Buch hinzu, das Ihnen gehört, dann öffnet es sich hier zum Lesen. Ihre Markierungen, Notizen und Ihre Stelle folgen Ihnen auf jedes Gerät, und Ihr Browser kann es vorlesen.",
+    "browseStore": "Im Store stöbern",
+    "hearFirst": "Erst hören, wie das ist"
+  },
+  "upload": {
+    "formats": "EPUB, MOBI, AZW3, FB2, CBZ, CBR oder PDF",
+    "add": "Buch hinzufügen",
+    "failed": "Fehlgeschlagen",
+    "stage": {
+      "reading": "Wird gelesen",
+      "chapters": "Kapitel werden gesucht",
+      "text": "Text wird übertragen",
+      "images": "Bilder",
+      "ready": "Bereit"
+    },
+    "stageQueued": "{stage} (Buch {at} von {total})",
+    "opens": "Öffnet Dateien: {formats}",
+    "dismiss": "Ausblenden",
+    "duplicate": "<name>{file}</name> – Schon in Ihrem Regal. <link>{title} öffnen</link>",
+    "similar": "<name>{file}</name> wurde hinzugefügt. Sie haben {title} bereits – <link>öffnen Sie es</link>",
+    "skipped": "{count, plural, one {# Datei war kein Buch, das sich öffnen lässt} other {# Dateien waren kein Buch, das sich öffnen lässt}}",
+    "notBook": "Kein Buch: {names}. Dieser Leser öffnet Dateien: {formats}.",
+    "uploadFailed": "Hochladen fehlgeschlagen",
+    "dropToAdd": "Zum Hinzufügen loslassen"
+  },
+  "uploadRing": {
+    "valueText": "{label}, {percent}%"
+  },
+  "card": {
+    "preparing": "Wird vorbereitet",
+    "paused": "Pausiert",
+    "failed": "Fehlgeschlagen",
+    "finished": "Fertig",
+    "inProgress": "In Arbeit",
+    "minutes": "{minutes} Min.",
+    "hours": "{hours} Std.",
+    "hoursMinutes": "{hours} Std. {minutes} Min.",
+    "timeLeft": "{time} übrig",
+    "chapters": "{count, plural, one {# Kapitel} other {# Kapitel}}",
+    "unknownAuthor": "Unbekannter Autor",
+    "label": "{title}{hasAuthor, select, yes {, {author}} other {}}{hasState, select, yes { – {state}} other {}}"
+  },
+  "continueHero": {
+    "label": "Weiterlesen"
+  },
+  "selectBar": {
+    "aBook": "Ein Buch",
+    "confirm": "{count, plural, one {# Buch löschen? Dessen Text, Notizen und das gesamte Audio werden ebenfalls gelöscht. Das kann nicht rückgängig gemacht werden.} other {# Bücher löschen? Deren Texte, Notizen und das gesamte Audio werden ebenfalls gelöscht. Das kann nicht rückgängig gemacht werden.}}",
+    "keepThem": "Behalten",
+    "deleting": "Wird gelöscht: {current} von {total}…",
+    "failed": "{count, plural, one {# konnte nicht gelöscht werden} other {# konnten nicht gelöscht werden}}: <b>{names}</b>. {message}",
+    "dismiss": "Ausblenden",
+    "selected": "{count} ausgewählt",
+    "selectAll": "Alle auswählen",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "label": "Auswahl"
+  },
+  "cardDelete": {
+    "confirm": "<b>{title}</b> und das gesamte Audio löschen?",
+    "delete": "Löschen",
+    "deleteTitle": "{title} löschen",
+    "failed": "Konnte nicht gelöscht werden"
+  },
+  "wantGrid": {
+    "empty": "Bücher, die Sie im Store speichern, erscheinen hier. <link>Im Store stöbern</link>",
+    "remove": "Aus „Zum Lesen vorgemerkt“ entfernen"
+  },
+  "downloads": {
+    "label": "Downloads",
+    "queued": "Wartet auf die anderen",
+    "downloadingOf": "Wird heruntergeladen: {percent}% von {size}",
+    "downloading": "Wird heruntergeladen: {size}",
+    "retrying": "Verbindung verloren. Neuer Versuch ab {size}",
+    "pausedAt": "Angehalten bei {percent}%",
+    "paused": "Angehalten",
+    "adding": "Wird ins Regal gelegt",
+    "addedSimilar": "Hinzugefügt. Sie hatten {title} bereits.",
+    "added": "Ins Regal gelegt",
+    "duplicate": "Schon im Regal",
+    "failed": "Fehlgeschlagen",
+    "open": "Öffnen",
+    "pause": "{title} anhalten",
+    "resume": "{title} fortsetzen",
+    "seeOptions": "Optionen anzeigen",
+    "retry": "{title} erneut versuchen",
+    "dismiss": "{title} ausblenden",
+    "cancel": "{title} abbrechen",
+    "progress": "Fortschritt von {title}"
+  },
+  "page": {
+    "title": "Bibliothek",
+    "opening": "Die Bibliothek wird geöffnet…"
+  }
+}

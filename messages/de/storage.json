@@ -1,0 +1,68 @@
+{
+  "band": {
+    "aria": "Cloud-Speicher: {stored} belegt, {reserved} reserviert, {free} frei von {quota}",
+    "legend": "Belegt {stored} · Reserviert {reserved} · Frei {free}",
+    "of": "von {quota}",
+    "needs": "Benötigt {needed} · {free} frei. Machen Sie {short} frei, um es zu verschieben. <link>Nachsehen, was Platz belegt</link>"
+  },
+  "home": {
+    "legend": "Wo das Audio dieses Buches liegt",
+    "cloud": "Cloud",
+    "device": "Dieses Gerät"
+  },
+  "roll": {
+    "passage": "Stelle {number}"
+  },
+  "transfer": {
+    "block": {
+      "noReservation": "Derzeit ist nichts zum Hochladen reserviert.",
+      "noHome": "Dieses Buch hat derzeit keinen Ort, an dem neues Audio gespeichert werden kann.",
+      "wrongDevice": "Dieses Gerät ist nicht das, das die Reservierung hält.",
+      "reservationExceeded": "Dieses Buch ist über den dafür reservierten Platz hinausgewachsen.",
+      "incomplete": "Einige Stellen haben den Server nicht erreicht und sind nicht mehr in diesem Browser, um sie erneut zu senden.",
+      "generic": "Diese Verschiebung wurde angehalten. Versuchen Sie es gleich noch einmal."
+    },
+    "doneUp": "In der Cloud. Wird auf jedem Gerät abgespielt, auf dem Sie angemeldet sind.",
+    "doneDown": "Auf diesem Gerät. Wird nur hier abgespielt.",
+    "resuming": "{count, plural, one {Wird fortgesetzt · noch # Stelle} other {Wird fortgesetzt · noch # Stellen}}",
+    "headingDown": "Wird auf dieses Gerät verschoben",
+    "headingCloud": "Wird in die Cloud verschoben",
+    "headingUp": "Wird hochgeladen",
+    "bytesOf": "{done} von {total}",
+    "progressBytes": "{heading} · {done} von {total}",
+    "progressBytesEta": "{heading} · {done} von {total} · noch etwa {minutes} Min.",
+    "progressPassages": "{heading} · {count, plural, one {# Stelle gesendet} other {# Stellen gesendet}}",
+    "waiting": "Warten auf eine Verbindung",
+    "freeUp": "Platz freimachen",
+    "keepingHere": "Wird hier behalten…",
+    "keepOnDevice": "Auf diesem Gerät behalten",
+    "cancelUp": "Abbrechen · das Buch bleibt auf diesem Gerät",
+    "cancelDown": "Abbrechen · das Buch bleibt in der Cloud",
+    "dismiss": "Ausblenden"
+  },
+  "backup": {
+    "waitStop": "Halten Sie zuerst die Audioerzeugung an.",
+    "waitTransfer": "Warten Sie, bis die aktuelle Übertragung abgeschlossen ist.",
+    "noAudio": "Dieser Browser hat noch kein Audio für dieses Buch.",
+    "makeFailed": "Die Sicherung konnte nicht erstellt werden.",
+    "claimBusy": "Das Audio ist in diesem Browser wiederhergestellt, aber das Buch wird woanders verschoben oder erzeugt, daher konnte dieser Browser nicht der Speicherort des Buches werden. Beanspruchen Sie ihn, sobald das abgeschlossen ist.",
+    "claimFailed": "Das Audio ist in diesem Browser wiederhergestellt, aber es konnte nicht als Speicherort dieses Buches gesetzt werden. Beanspruchen Sie ihn erneut.",
+    "cannotStore": "Dieser Browser kann kein Audio speichern.",
+    "notBackup": "Diese Datei ist keine Audiosicherung.",
+    "checkFailed": "Dieses Buch konnte vor der Wiederherstellung nicht geprüft werden. Es wurde nichts geschrieben.",
+    "wrongBook": "Diese Sicherung gehört zu „{title}“, nicht zu diesem Buch.",
+    "noMatch": "Nichts in dieser Sicherung passt zu den Stellen dieses Buches.",
+    "heldFailed": "Es konnte nicht geprüft werden, was dieser Browser bereits hat. Es wurde nichts geschrieben.",
+    "stoppedPartway": "Die Wiederherstellung wurde unterwegs angehalten. Was bereits geschrieben wurde, bleibt; versuchen Sie es erneut, um sie abzuschließen.",
+    "collecting": "Wird gesammelt · {done} von {total}",
+    "save": "Sicherung speichern",
+    "restore": "Aus einer Sicherung wiederherstellen",
+    "note": "Nur dieses Buch, nur dieses Konto. Ein gelöschtes Buch wird damit nicht zurückgeholt.",
+    "confirmNamed": "Dieser Browser wird der Speicherort des Buches; {device} wird dafür nicht mehr verwendet.",
+    "confirmUnnamed": "Dieser Browser wird der Speicherort des Buches; der andere Browser wird dafür nicht mehr verwendet.",
+    "chooseFile": "Sicherungsdatei wählen…",
+    "neverMind": "Doch nicht",
+    "restoring": "Wird wiederhergestellt · {done} von {total}",
+    "claimHome": "Diesen Browser als Speicherort beanspruchen"
+  }
+}

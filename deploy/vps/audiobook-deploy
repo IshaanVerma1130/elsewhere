@@ -1,0 +1,71 @@
+#!/bin/sh
+# The only thing the CI deploy key can run. Installed at
+# /usr/local/bin/audiobook-deploy by deploy/vps/setup.sh and pinned in the
+# deploy user's authorized_keys as a forced command, so a leaked key can
+# deploy a commit that is already on main and do nothing else.
+#
+# The sha arrives as SSH_ORIGINAL_COMMAND. The deploy tooling is always
+# main's: main's scripts/deploy.sh runs, and it checks /opt/audiobook out
+# at main, whichever commit of the app is being deployed. An older commit
+# or release (scripts/deploy.sh explains why) then still gets the current
+# compose file, rolling swap and pulled image. The script is copied out
+# first: sh reads a script as it executes, and the reset inside it
+# replaces the file underneath it.
+set -eu
+
+APP_DIR=${APP_DIR:-/opt/audiobook}
+SHA=${SSH_ORIGINAL_COMMAND:-}
+
+case $SHA in
+  *[!0-9a-f]* | '') echo "usage: <40-character commit sha>" >&2; exit 2 ;;
+esac
+[ ${#SHA} -eq 40 ] || { echo "usage: <40-character commit sha>" >&2; exit 2; }
+
+# One deploy at a time, however it was started.
+exec 9>/var/lock/audiobook-deploy.lock
+flock -n 9 || { echo "another deploy is running" >&2; exit 1; }
+
+cd "$APP_DIR"
+# GitHub now and then refuses the box's read-only key for a moment ("Permission
+# denied (publickey)", seen 2026-10-30 and 2026-11-04, gone on the next run), so
+# a failed fetch is tried again before the deploy gives up.
+n=0
+until git fetch --quiet origin main "+refs/heads/release/*:refs/remotes/origin/release/*" "$SHA"; do
+  n=$((n + 1))
+  [ "$n" -lt 4 ] || { echo "git fetch failed $n times" >&2; exit 1; }
+  sleep $((n * 5))
+done
+# main, or a release/* branch: one fix shipped on top of what production
+# runs while main holds work that is not ready.
+ok=
+for r in origin/main $(git for-each-ref --format='%(refname:short)' refs/remotes/origin/release/); do
+  if git merge-base --is-ancestor "$SHA" "$r"; then ok=1; fi
+done
+if [ -z "$ok" ]; then
+  echo "$SHA is not on main or a release/* branch: refusing" >&2
+  exit 1
+fi
+
+script=$(mktemp)
+# The deploy workflow sends a GitHub token on stdin, valid only for its own
+# run, so deploy.sh can pull the image CI built for this commit. The login
+# goes into a directory that is deleted on exit: the box keeps no registry
+# credential. Nothing on stdin (a manual run, `</dev/null`) means no image
+# to pull, and deploy.sh builds here as it used to.
+export DOCKER_CONFIG
+DOCKER_CONFIG=$(mktemp -d)
+trap 'rm -f "$script"; rm -rf "$DOCKER_CONFIG"' EXIT
+token=$(head -c 4096 || true)
+if [ -n "$token" ]; then
+  # Written here, not by `docker login`: login warns on every deploy that the
+  # credentials are stored unencrypted, and the file is deleted on exit anyway.
+  auth=$(printf 'deploy:%s' "$token" | base64 | tr -d '\n')
+  (umask 077 && printf '{"auths":{"ghcr.io":{"auth":"%s"}}}\n' "$auth" > "$DOCKER_CONFIG/config.json")
+  export APP_IMAGE=${APP_IMAGE:-ghcr.io/ishaanverma1130/audiobook-app}
+fi
+git show origin/main:scripts/deploy.sh > "$script"
+
+export BACKUP_DIR=${BACKUP_DIR:-/var/backups/audiobook}
+# Where deploy.sh leaves each build's /_next/static files for Caddy.
+export STATIC_DIR=${STATIC_DIR:-/srv/audiobook-static}
+sh "$script" origin "$SHA" "$(git rev-parse origin/main)"

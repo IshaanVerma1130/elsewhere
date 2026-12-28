@@ -1,0 +1,120 @@
+{
+  "page": {
+    "title": "Einstellungen",
+    "appearance": {
+      "title": "Darstellung",
+      "body": "Die Seitenfarbe, auf der Sie lesen. Sie wird in diesem Browser gespeichert."
+    },
+    "language": {
+      "title": "Sprache",
+      "body": "Die Sprache der Oberfläche. Sie wird in diesem Browser gespeichert."
+    },
+    "defaultVoice": {
+      "title": "Standardstimme",
+      "body": "Die Stimme, mit der ein neues Buch beginnt. Bücher, die Sie bereits eingerichtet haben, behalten ihre Stimme, und Sie können für jedes Buch trotzdem eine andere wählen."
+    },
+    "readingView": {
+      "title": "Leseansicht",
+      "body": "Wie jedes Buch sich öffnet. Ein Buch, das Sie über sein Aa-Menü umstellen, behält seine eigene Ansicht. Seiten blättert auf einem breiten Bildschirm eine Doppelseite um und auf einem Telefon eine Seite."
+    },
+    "install": {
+      "title": "App installieren",
+      "body": "Öffnen Sie {name} über Ihren Startbildschirm oder das Dock, in einem eigenen Fenster."
+    },
+    "tour": {
+      "title": "Rundgang",
+      "body": "Der kurze Rundgang durch Bibliothek und Leser, den Sie bei Ihrer ersten Anmeldung gesehen haben."
+    },
+    "feedback": {
+      "title": "Feedback",
+      "body": "Sagen Sie uns, was kaputt ist oder fehlt. Sie können Screenshots oder eine kurze Bildschirmaufnahme anhängen.",
+      "send": "Feedback senden"
+    },
+    "accountNote": "Ihr Tarif, Ihre Daten, Cloud-Speicher und Abmelden finden Sie unter <link>Konto</link>."
+  },
+  "apiKey": {
+    "saveFailed": "Speichern fehlgeschlagen",
+    "title": "Gemini-Stimmen",
+    "intro": "Nur nötig, wenn dieser Server mit Gemini statt in Ihrem Browser vorliest. Der Schlüssel wird verschlüsselt gespeichert und nie wieder angezeigt. Lassen Sie das Feld leer, um den eigenen Schlüssel des Servers zu verwenden, falls er einen hat.",
+    "saved": "Gespeichert: <masked>{key}</masked>",
+    "none": "Kein Schlüssel gespeichert.",
+    "label": "Gemini-API-Schlüssel",
+    "save": "Speichern",
+    "remove": "Entfernen"
+  },
+  "defaultVoice": {
+    "saved": "Gespeichert. Neue Bücher starten mit dieser Stimme.",
+    "failed": "Konnte nicht gespeichert werden. Versuchen Sie es erneut."
+  },
+  "view": {
+    "label": "Standardansicht",
+    "options": {
+      "pages": {
+        "label": "Seiten",
+        "hint": "Seite für Seite umgeblättert"
+      },
+      "scroll": {
+        "label": "Scrollen",
+        "hint": "Eine Spalte, die über die Seite gescrollt wird"
+      }
+    },
+    "failed": "Das konnte nicht gespeichert werden. Ihre vorherige Auswahl ist wieder da."
+  },
+  "onboarding": {
+    "title": "Wie möchten Sie lesen?",
+    "intro": "Jedes Buch öffnet sich so. Sie können jedes Buch über sein Aa-Menü umstellen und dies in den Einstellungen ändern.",
+    "phoneNote": "Seiten braucht einen breiteren Bildschirm. Auf einem Telefon wird immer gescrollt.",
+    "failed": "Das konnte nicht gespeichert werden. Versuchen Sie es erneut.",
+    "continue": "Weiter"
+  },
+  "cloud": {
+    "title": "Cloud-Speicher",
+    "intro": "Was dieses Konto in der Cloud behält, von den {quota}, die ihm zur Verfügung stehen.",
+    "empty": "In der Cloud sind keine Bücher gespeichert.",
+    "row": {
+      "otherBrowser": "Einige Stellen wurden in einem anderen Browser erzeugt.",
+      "needs": "Benötigt {needed} · {free} frei.",
+      "busy": "Dieses Buch wird bereits verschoben oder in die Cloud erzeugt.",
+      "notCloud": "Das Audio dieses Buches ist nicht mehr in der Cloud. Es wurde nichts gelöscht.",
+      "deleteFailed": "Das Audio konnte nicht gelöscht werden.",
+      "unreachable": "Der Server konnte nicht erreicht werden. Es wurde nichts gelöscht.",
+      "moving": "Wird auf dieses Gerät verschoben · {done} von {total}",
+      "confirm": "Das Cloud-Audio dieses Buches löschen? Das kann nicht rückgängig gemacht werden.",
+      "deleting": "Wird gelöscht…",
+      "deletePermanently": "Endgültig löschen",
+      "keep": "Behalten",
+      "movingShort": "Wird verschoben…",
+      "move": "Auf dieses Gerät verschieben",
+      "deleteAudio": "Audio löschen"
+    }
+  },
+  "data": {
+    "deleteFailed": "Das Konto konnte nicht gelöscht werden. Es wurde nichts entfernt.",
+    "unreachable": "Der Server konnte nicht erreicht werden. Es wurde nichts entfernt.",
+    "yourData": {
+      "title": "Ihre Daten",
+      "bodyEmail": "Alles, was dieser Dienst über {email} speichert: Ihre Bibliothek, den Text jedes Buches und wo Sie stehen geblieben sind. Das Audio ist nicht enthalten. Es liegt in diesem Browser, und „Als M4B exportieren“ auf der Buchseite ist der Weg, es herauszuholen.",
+      "bodyYou": "Alles, was dieser Dienst über Sie speichert: Ihre Bibliothek, den Text jedes Buches und wo Sie stehen geblieben sind. Das Audio ist nicht enthalten. Es liegt in diesem Browser, und „Als M4B exportieren“ auf der Buchseite ist der Weg, es herauszuholen.",
+      "download": "Meine Daten herunterladen"
+    },
+    "delete": {
+      "title": "Konto löschen",
+      "body": "Das löscht alles auf dem Server: Ihre Bücher, deren Text und das gesamte in der Cloud gespeicherte Audio. Audio, das in diesem Browser gespeichert ist, wird ebenfalls gelöscht. Audio auf Ihren anderen Geräten bleibt dort, bis Sie es löschen. Das kann nicht rückgängig gemacht werden. Laden Sie Ihre Daten zuerst herunter, wenn Sie etwas davon behalten möchten.",
+      "memberNote": "Ihre Mitgliedschaft wird jetzt gekündigt. Der Rest dieses Zeitraums wird nicht erstattet, sofern er nicht unter die <link>Erstattungsrichtlinie</link> fällt.",
+      "confirmLabel": "Geben Sie „{word}“ zur Bestätigung ein",
+      "button": "Mein Konto löschen"
+    },
+    "sheet": {
+      "title": "Ihr Konto löschen?",
+      "doneTitle": "Konto gelöscht",
+      "doneBody": "Ihr Konto und alles auf dem Server sind weg. Sie werden zur Anmeldeseite weitergeleitet.",
+      "body": "Das entfernt Ihre Bücher, deren Text, wo Sie stehen geblieben sind, und alles Audio in der Cloud, danach das Konto selbst. Audio, das in diesem Browser gespeichert ist, wird ebenfalls gelöscht.",
+      "bodyMember": "Das entfernt Ihre Bücher, deren Text, wo Sie stehen geblieben sind, und alles Audio in der Cloud, danach das Konto selbst. Ihre Mitgliedschaft wird vorher beendet. Audio, das in diesem Browser gespeichert ist, wird ebenfalls gelöscht.",
+      "irreversible": "Das kann nicht rückgängig gemacht werden.",
+      "goToSignIn": "Zur Anmeldung",
+      "deleting": "Wird gelöscht…",
+      "delete": "Löschen",
+      "notNow": "Nicht jetzt"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "Account"
+  },
+  "page": {
+    "title": "Account"
+  },
+  "meters": {
+    "narration": "Narration this month",
+    "cloud": "Cloud audio",
+    "books": "Books",
+    "noLimit": "No limit",
+    "minutesShort": "{minutes}m",
+    "hoursShort": "{hours}h",
+    "hoursMinutesShort": "{hours}h {minutes}m",
+    "minutesSpoken": "{minutes, plural, one {# minute} other {# minutes}}",
+    "hoursSpoken": "{hours, plural, one {# hour} other {# hours}}",
+    "hoursMinutesSpoken": "{hours, plural, one {# hour} other {# hours}} {minutes, plural, one {# minute} other {# minutes}}",
+    "narrationSpoken": "{used} of {limit}",
+    "cloudValue": "{used} / {quota} GB",
+    "cloudSpoken": "{single, select, yes {{used} of {quota} gigabyte} other {{used} of {quota} gigabytes}}",
+    "booksSpoken": "{count, plural, one {# book} other {# books}}",
+    "booksOfSpoken": "{count} of {limit, plural, one {# book} other {# books}}"
+  },
+  "heading": {
+    "free": "Free",
+    "member": "Member",
+    "freePaused": "{interval, select, year {Free · yearly membership paused} other {Free · monthly membership paused}}",
+    "memberPaused": "{interval, select, year {Member · yearly · paused} other {Member · monthly · paused}}",
+    "memberInterval": "{interval, select, year {Member · yearly} other {Member · monthly}}"
+  },
+  "standing": {
+    "memberLimits": "Your account has Member limits.",
+    "free": "You are on the Free plan.",
+    "endsOn": "Your membership ends on {date}. Until then you keep everything.",
+    "pastDue": "Your last payment did not go through, so you are on the Free limits for now. Update your card and Member returns once the payment is collected.",
+    "paused": "Your membership is paused. Write to {email} and we will resume it.",
+    "subscriptionEndedOn": "Your subscription ended on {date}. Your account keeps Member limits.",
+    "subscriptionEnded": "Your subscription ended. Your account keeps Member limits.",
+    "membershipEndedOn": "Your membership ended on {date}. You are on the Free plan.",
+    "membershipEnded": "Your membership ended. You are on the Free plan.",
+    "renewsFor": "Renews on {date} for {amount}.",
+    "renews": "Renews on {date}.",
+    "active": "Your membership is active."
+  },
+  "freeLimits": "{books, plural, one {# book} other {# books}}, {hours} hours of narration a month and {gb} GB of cloud audio",
+  "upsell": "Member has no cap on books or narration and keeps far more of your audio in the cloud.",
+  "become": "Become a member",
+  "becomeAgain": "Become a member again",
+  "paymentMethod": {
+    "title": "Payment method",
+    "card": "{brand} ending {last4}, expires {expiry}.",
+    "cardExpired": "{brand} ending {last4}, expired {expiry}.",
+    "updateHint": "Update your card so the next payment can go through.",
+    "none": "No card is saved with us.",
+    "update": "Update card",
+    "loadFailed": "Your card and payments could not load just now. Refresh to try again."
+  },
+  "payments": {
+    "title": "Payments",
+    "intro": "Paddle is our reseller and sends each receipt to your email. Questions about a charge: <mail>{email}</mail>, or see <support>Support</support>. The <refunds>refund policy</refunds> says who can ask for a refund.",
+    "empty": "No payments yet.",
+    "pending": "Pending",
+    "invoice": "Invoice",
+    "status": {
+      "paid": "Paid",
+      "due": "Due",
+      "failed": "Failed"
+    }
+  },
+  "billing": {
+    "title": "Billing"
+  },
+  "cancel": {
+    "heading": "Cancel",
+    "endsOn": "Your membership ends on {date}. Until then you keep everything.",
+    "endsOnLastDay": "Your membership ends on the last day you paid for. Until then you keep everything.",
+    "keeping": "Keeping…",
+    "keep": "Keep my membership",
+    "keepFailed": "Could not keep your membership just now. Try again in a moment.",
+    "intro": "You can cancel at any time. You keep Member until the end of the period you have paid for.",
+    "cancel": "Cancel membership",
+    "title": "Cancel your membership?",
+    "keepUntil": "You keep Member until {date}.",
+    "keepUntilEnd": "You keep Member until the end of the period you have paid for.",
+    "afterwards": "After that your account returns to Free: {limits}. Nothing is removed on that day. We email you before anything is, and you have 14 days to come back first. If you do not, books beyond what Free holds, then the cloud audio of the rest, are removed. Audio saved on your devices for the books you keep is never touched.",
+    "export": "To keep audio you have made, export it first from a book’s Audio Studio.",
+    "paddleOpen": "Paddle is open in another tab. Finish there, then come back here: this page updates by itself.",
+    "paddleOpens": "Paddle opens in a new tab. Come back here when you are done and this page updates by itself.",
+    "opening": "Opening…",
+    "continue": "Continue to cancel",
+    "openFailed": "Couldn't open the cancel page just now. Try again in a moment."
+  },
+  "changePlan": {
+    "failed": "Could not work that out just now. Try again in a moment.",
+    "switchFailed": "Could not switch your plan. Try again in a moment.",
+    "confirmFailed": "Could not confirm the switch. Refresh to see which plan you are on.",
+    "introYearly": "You pay once a year. You can move to monthly billing.",
+    "introMonthly": "You pay every month. Paying yearly costs less over the year.",
+    "switchToYearly": "Switch to yearly",
+    "switchToMonthly": "Switch to monthly",
+    "titleYearly": "Switch to yearly?",
+    "titleMonthly": "Switch to monthly?",
+    "loading": "Working out the difference…",
+    "done": "{plan, select, year {Done. Your plan is changing to yearly; this page updates in a moment.} other {Done. Your plan is changing to monthly; this page updates in a moment.}}",
+    "charged": "You are charged {amount} today.",
+    "credited": "{amount} is credited to your account.",
+    "nothingCharged": "Nothing is charged today.",
+    "unusedCredited": "The unused time on your current plan is credited first, so you do not pay twice for it.",
+    "creditNote": "The credit is applied to your next payments; it is not refunded to your card.",
+    "nextBills": "{plan, select, year {Your yearly plan next bills on {date}.} other {Your monthly plan next bills on {date}.}}",
+    "limitsUnchanged": "Your Member limits do not change. If your card is declined, nothing changes.",
+    "switching": "Switching…",
+    "close": "Close",
+    "notNow": "Not now"
+  },
+  "portal": {
+    "opening": "Opening…",
+    "failed": "Couldn't open that just now. Try again in a moment."
+  },
+  "refund": {
+    "rateLimited": "You have sent a few requests just now. Try again in a few minutes.",
+    "failed": "Could not send your request. Try again in a moment.",
+    "request": "Request a refund",
+    "sent": "Sent. We will answer at {email}. Nothing has changed on your account yet.",
+    "intro": "You can ask within <b>14 days of your first payment</b>. If it is approved, Member ends at once and your account returns to the Free limits. Read the <link>refund policy</link> first if you are unsure.",
+    "reasonLabel": "Anything we should know? (optional)",
+    "sending": "Sending…",
+    "send": "Send request",
+    "close": "Close",
+    "notNow": "Not now"
+  },
+  "session": {
+    "title": "Session",
+    "body": "Audio generated on this device stays in this browser after you sign out. It is reachable again when you sign back in on the same browser."
+  }
+}

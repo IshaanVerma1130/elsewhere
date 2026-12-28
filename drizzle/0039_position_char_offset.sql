@@ -1,0 +1,1 @@
+ALTER TABLE "playback_positions" ADD COLUMN "char_offset" integer;

@@ -1,0 +1,68 @@
+{
+  "band": {
+    "aria": "Cloud storage: {stored} stored, {reserved} reserved, {free} free of {quota}",
+    "legend": "Stored {stored} · Reserved {reserved} · Free {free}",
+    "of": "of {quota}",
+    "needs": "Needs {needed} · {free} free. Free up {short} to move it. <link>See what’s using space</link>"
+  },
+  "home": {
+    "legend": "Where this book’s audio lives",
+    "cloud": "Cloud",
+    "device": "This device"
+  },
+  "roll": {
+    "passage": "Passage {number}"
+  },
+  "transfer": {
+    "block": {
+      "noReservation": "Nothing is reserved to upload right now.",
+      "noHome": "This book has nowhere to keep new audio right now.",
+      "wrongDevice": "This device is not the one holding the reservation.",
+      "reservationExceeded": "This book has outgrown the space reserved for it.",
+      "incomplete": "Some passages didn't reach the server and are no longer in this browser to resend.",
+      "generic": "This move has stopped. Try again in a moment."
+    },
+    "doneUp": "In the cloud. Plays on any device you sign in on.",
+    "doneDown": "On this device. Plays only here.",
+    "resuming": "{count, plural, one {Resuming · # passage left} other {Resuming · # passages left}}",
+    "headingDown": "Moving to this device",
+    "headingCloud": "Moving to the cloud",
+    "headingUp": "Uploading",
+    "bytesOf": "{done} of {total}",
+    "progressBytes": "{heading} · {done} of {total}",
+    "progressBytesEta": "{heading} · {done} of {total} · about {minutes} min left",
+    "progressPassages": "{heading} · {count, plural, one {# passage sent} other {# passages sent}}",
+    "waiting": "Waiting for a connection",
+    "freeUp": "Free up space",
+    "keepingHere": "Keeping it here…",
+    "keepOnDevice": "Keep it on this device",
+    "cancelUp": "Cancel · keeps the book on this device",
+    "cancelDown": "Cancel · keeps the book in the cloud",
+    "dismiss": "Dismiss"
+  },
+  "backup": {
+    "waitStop": "Stop making audio first.",
+    "waitTransfer": "Wait for the current transfer to finish.",
+    "noAudio": "This browser has no audio for this book yet.",
+    "makeFailed": "The backup could not be made.",
+    "claimBusy": "The audio is restored in this browser, but the book is moving or generating elsewhere, so this browser could not become its home. Claim it once that finishes.",
+    "claimFailed": "The audio is restored in this browser, but it could not be set as this book’s home. Claim it again.",
+    "cannotStore": "This browser cannot store audio.",
+    "notBackup": "This file isn’t an audio backup.",
+    "checkFailed": "Could not check this book before restoring. Nothing was written.",
+    "wrongBook": "This backup is for “{title}”, not this book.",
+    "noMatch": "Nothing in this backup matches this book’s passages.",
+    "heldFailed": "Could not check what this browser already has. Nothing was written.",
+    "stoppedPartway": "The restore stopped partway. What was already written stays; try again to finish it.",
+    "collecting": "Collecting · {done} of {total}",
+    "save": "Save a backup",
+    "restore": "Restore from a backup",
+    "note": "Only this book, only this account. It won’t bring back a book you delete.",
+    "confirmNamed": "This browser becomes the book’s home; {device} stops being used for it.",
+    "confirmUnnamed": "This browser becomes the book’s home; the other browser stops being used for it.",
+    "chooseFile": "Choose a backup file…",
+    "neverMind": "Never mind",
+    "restoring": "Restoring · {done} of {total}",
+    "claimHome": "Claim this browser as home"
+  }
+}

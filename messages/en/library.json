@@ -1,0 +1,135 @@
+{
+  "cleanupBanner": {
+    "removed": "Removed: {titles}",
+    "audioCleared": "Cloud audio cleared: {titles}",
+    "dismiss": "Dismiss"
+  },
+  "shelf": {
+    "tabsLabel": "Shelves",
+    "tabs": {
+      "all": "All",
+      "want": "Want to read",
+      "finished": "Finished"
+    },
+    "sorts": {
+      "recent": "Recently read",
+      "added": "Recently added",
+      "title": "Title",
+      "author": "Author"
+    },
+    "searchPlaceholder": "Search your books",
+    "sortLabel": "Sort",
+    "select": "Select",
+    "noMatch": "No books match “{query}”.",
+    "emptyAll": "No books yet.",
+    "emptyFinished": "Nothing finished yet. A book lands here when its last page is read."
+  },
+  "deleteBook": {
+    "confirm": "Delete <b>{title}</b>, its text, your notes? This cannot be undone.",
+    "confirmWithAudio": "Delete <b>{title}</b>, its text, your notes and all of its audio? This cannot be undone.",
+    "deleting": "Deleting…",
+    "deletePermanently": "Delete permanently",
+    "keepIt": "Keep it",
+    "delete": "Delete book",
+    "failed": "This book could not be deleted. Nothing has been removed."
+  },
+  "cardRunBar": {
+    "generating": "Generating audio"
+  },
+  "emptyShelf": {
+    "title": "Nothing on the shelf yet",
+    "body": "Add a book you own and it opens here to read. Your highlights, notes and place follow you to every device, and your browser can narrate it.",
+    "browseStore": "Browse the Store",
+    "hearFirst": "Hear what this is like first"
+  },
+  "upload": {
+    "formats": "EPUB, MOBI, AZW3, FB2, CBZ, CBR or PDF",
+    "add": "Add a book",
+    "failed": "Failed",
+    "stage": {
+      "reading": "Reading",
+      "chapters": "Finding chapters",
+      "text": "Sending the text",
+      "images": "Images",
+      "ready": "Ready"
+    },
+    "stageQueued": "{stage} (book {at} of {total})",
+    "opens": "Opens {formats} files",
+    "dismiss": "Dismiss",
+    "duplicate": "<name>{file}</name> — Already on your shelf. <link>Open {title}</link>",
+    "similar": "<name>{file}</name> was added. You already have {title} — <link>open it</link>",
+    "skipped": "{count, plural, one {# file was not a book this can open} other {# files were not a book this can open}}",
+    "notBook": "Not a book: {names}. This reader opens {formats} files.",
+    "uploadFailed": "upload failed",
+    "dropToAdd": "Drop to add"
+  },
+  "uploadRing": {
+    "valueText": "{label}, {percent}%"
+  },
+  "card": {
+    "preparing": "Preparing",
+    "paused": "Paused",
+    "failed": "Failed",
+    "finished": "Finished",
+    "inProgress": "In progress",
+    "minutes": "{minutes} min",
+    "hours": "{hours} hr",
+    "hoursMinutes": "{hours} hr {minutes} min",
+    "timeLeft": "{time} left",
+    "chapters": "{count, plural, one {# chapter} other {# chapters}}",
+    "unknownAuthor": "Unknown author",
+    "label": "{title}{hasAuthor, select, yes {, {author}} other {}}{hasState, select, yes { — {state}} other {}}"
+  },
+  "continueHero": {
+    "label": "Continue reading"
+  },
+  "selectBar": {
+    "aBook": "A book",
+    "confirm": "{count, plural, one {Delete # book? Their text, notes and all of their audio go too. This cannot be undone.} other {Delete # books? Their text, notes and all of their audio go too. This cannot be undone.}}",
+    "keepThem": "Keep them",
+    "deleting": "Deleting {current} of {total}…",
+    "failed": "{count, plural, one {# could not be deleted} other {# could not be deleted}}: <b>{names}</b>. {message}",
+    "dismiss": "Dismiss",
+    "selected": "{count} selected",
+    "selectAll": "Select all",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "label": "Selection"
+  },
+  "cardDelete": {
+    "confirm": "Delete <b>{title}</b> and all its audio?",
+    "delete": "Delete",
+    "deleteTitle": "Delete {title}",
+    "failed": "Could not delete"
+  },
+  "wantGrid": {
+    "empty": "Books you save in the Store appear here. <link>Browse the Store</link>",
+    "remove": "Remove from Want to read"
+  },
+  "downloads": {
+    "label": "Downloads",
+    "queued": "Waiting for the others",
+    "downloadingOf": "Downloading {percent}% of {size}",
+    "downloading": "Downloading {size}",
+    "retrying": "Connection lost. Trying again from {size}",
+    "pausedAt": "Paused at {percent}%",
+    "paused": "Paused",
+    "adding": "Adding to your shelf",
+    "addedSimilar": "Added. You already had {title}.",
+    "added": "Added to your shelf",
+    "duplicate": "Already on your shelf",
+    "failed": "Failed",
+    "open": "Open",
+    "pause": "Pause {title}",
+    "resume": "Resume {title}",
+    "seeOptions": "See options",
+    "retry": "Retry {title}",
+    "dismiss": "Dismiss {title}",
+    "cancel": "Cancel {title}",
+    "progress": "{title} progress"
+  },
+  "page": {
+    "title": "Library",
+    "opening": "Opening the library…"
+  }
+}

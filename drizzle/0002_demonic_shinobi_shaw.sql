@@ -1,0 +1,1 @@
+ALTER TABLE "audio_renditions" ALTER COLUMN "storage_key" DROP NOT NULL;

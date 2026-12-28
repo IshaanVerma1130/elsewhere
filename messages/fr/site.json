@@ -1,0 +1,73 @@
+{
+  "try": {
+    "meta": {
+      "title": "Essayez : écoutez avec la lecture à voix haute, sans compte",
+      "description": "Lancez la lecture d’un livre exemple et écoutez la lecture à voix haute neuronale suivre le texte mot à mot, dans votre navigateur. Sans compte, sans envoi de fichier."
+    },
+    "eyebrow": "Un extrait à écouter",
+    "title": "Écoutez par vous-même",
+    "lead": "Appuyez sur lecture. La lecture à voix haute suit le texte, et le texte suit la lecture. Voilà à quoi ressemblent vos propres livres ici.",
+    "add": "Ajouter votre propre livre",
+    "pricing": "Voir les tarifs",
+    "noSample": {
+      "title": "Aucun extrait installé pour l’instant",
+      "text": "Il n’y a pas encore de livre exemple sur ce serveur. <link>Connectez-vous</link> et apportez plutôt un EPUB à vous."
+    }
+  },
+  "shell": {
+    "links": {
+      "try": "Essayer",
+      "formats": "Formats",
+      "pricing": "Tarifs",
+      "changelog": "Journal des modifications"
+    },
+    "home": "{brand}, accueil",
+    "site": "Site",
+    "library": "Ouvrir votre bibliothèque",
+    "signIn": "Se connecter",
+    "start": "Commencer gratuitement",
+    "theme": "Thème"
+  },
+  "menu": {
+    "open": "Ouvrir le menu",
+    "close": "Fermer le menu",
+    "label": "Menu"
+  },
+  "theme": {
+    "toPaper": "Passer au thème Papier",
+    "toInk": "Passer au thème Encre",
+    "paper": "Papier",
+    "ink": "Encre"
+  },
+  "footer": {
+    "tag": "Lisez-le. Écoutez-le. Gardez-le.",
+    "site": "Site",
+    "version": "Version {version}",
+    "groups": {
+      "compare": "Comparer",
+      "guides": "Guides",
+      "product": "Produit",
+      "read": "Lire en ligne",
+      "listen": "Écouter",
+      "resources": "Ressources",
+      "legal": "Mentions légales",
+      "follow": "Suivre"
+    },
+    "links": {
+      "home": "Lecteur d’e-books en ligne",
+      "try": "Essayer l’extrait avec lecture à voix haute",
+      "compare": "Comparaison avec Elsewhere",
+      "pricing": "Tarifs",
+      "signin": "Se connecter avec Google",
+      "store": "Classiques gratuits du domaine public",
+      "faq": "Questions et réponses",
+      "changelog": "Journal des modifications",
+      "llms": "Pour les assistants IA",
+      "sitemap": "Plan du site",
+      "terms": "Conditions d’utilisation",
+      "privacy": "Politique de confidentialité",
+      "refunds": "Politique de remboursement",
+      "dmca": "Droits d’auteur et DMCA"
+    }
+  }
+}

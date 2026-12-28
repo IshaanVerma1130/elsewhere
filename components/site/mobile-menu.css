@@ -1,0 +1,26 @@
+/*
+ * The menu behind the header's button on a phone (MobileMenu.tsx). Plain
+ * selectors, not scoped to .lp or .home: it sits in both headers. It only
+ * exists below the width each header's own link row appears at.
+ */
+.mm { position: static; display: none; }
+.mm-btn { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 999px; background: transparent; color: var(--ink-soft); cursor: pointer; transition: background 0.25s, color 0.25s; }
+.mm-btn:hover, .mm-btn[aria-expanded='true'] { background: color-mix(in oklab, var(--ink) 9%, transparent); color: var(--ink); }
+.mm-btn:focus-visible { outline: 2px solid var(--focus, currentColor); outline-offset: 2px; }
+.mm-btn svg { width: 20px; height: 20px; }
+
+/* Under the bar, across it: the bar is position: fixed, so this is placed against the bar, not the page. */
+.mm-panel { position: absolute; z-index: 60; top: calc(100% + 8px); left: 12px; right: 12px; display: grid; padding: 6px; border-radius: 20px; background: var(--ground); box-shadow: inset 0 0 0 1px var(--rule), var(--shadow-float); font: 500 1.125rem/1.3 var(--lp-font-sans, var(--font-literata)), Georgia, serif; }
+.mm-panel[hidden] { display: none; }
+.mm-link { display: block; padding: 15px 16px; border-radius: 14px; color: var(--ink); text-decoration: none; transition: background 0.2s; }
+.mm-link + .mm-link, .mm-link + .mm-extra { border-top: 1px solid var(--rule); border-radius: 0; }
+.mm-link:hover, .mm-link:focus-visible { background: color-mix(in oklab, var(--ink) 7%, transparent); }
+.mm-extra { color: var(--ink-soft); }
+/* The theme switch lives in the bar, and moves into the menu on the narrowest phones, where the bar has no room for it beside Start free. */
+.mm-theme { display: none; align-items: center; justify-content: space-between; padding-block: 8px; }
+.mm-theme:hover { background: none; }
+@media (max-width: 420px) { .mm-bar-only { display: none; } .mm-theme { display: flex; } }
+
+@media (max-width: 899px) { .mm-900 { display: block; } }
+@media (max-width: 819px) { .mm-820 { display: block; } }
+@media (max-width: 1179px) { .mm-1180 { display: block; } }

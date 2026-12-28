@@ -1,0 +1,1 @@
+ALTER TABLE "user_settings" ADD COLUMN "reading_word_highlight" boolean DEFAULT true NOT NULL;

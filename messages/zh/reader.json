@@ -1,0 +1,192 @@
+{
+  "listenFromHere": "从此处开始收听",
+  "colours": {
+    "yellow": "黄色",
+    "green": "绿色",
+    "blue": "蓝色",
+    "pink": "粉色",
+    "purple": "紫色"
+  },
+  "frontMatter": {
+    "title": "开篇页面",
+    "notNarrated": "这些页面不会朗读。",
+    "narrateFrom": "从这里开始朗读",
+    "narrateFailed": "无法更改朗读的起点，请重试。",
+    "narrateBusy": "正在生成音频，请等待完成。"
+  },
+  "narrationRail": {
+    "currentLine": "当前行"
+  },
+  "bookNote": {
+    "label": "笔记 {label}"
+  },
+  "formatNote": {
+    "pdf": "PDF。文字是根据页面版式读取的，因此标题、脚注或双栏页面可能会出现在错误的位置。",
+    "comic": "漫画：其页面为图片，因此可以在此阅读，但不会朗读。"
+  },
+  "noteAnchor": {
+    "label": "笔记：{preview}"
+  },
+  "playFromHere": {
+    "label": "从此处播放"
+  },
+  "bookmarkButton": {
+    "added": "已添加书签",
+    "removed": "已移除书签",
+    "noText": "此页面没有可添加书签的文字",
+    "failed": "无法保存书签",
+    "remove": "移除书签",
+    "add": "为此页添加书签"
+  },
+  "marksIndex": {
+    "noAudio": "其中一些段落在此设备上没有音频，因此无法在此收听。",
+    "filter": "筛选笔记",
+    "all": "全部 {count}",
+    "jump": "跳转到此处",
+    "kindChip": {
+      "highlight": "高亮 {count}",
+      "underline": "下划线 {count}"
+    },
+    "colourChip": {
+      "yellow": "黄色 {count}",
+      "green": "绿色 {count}",
+      "blue": "蓝色 {count}",
+      "pink": "粉色 {count}",
+      "purple": "紫色 {count}"
+    }
+  },
+  "chapterNav": {
+    "contents": "目录",
+    "narrationHere": "朗读在此处",
+    "voicing": {
+      "none": "尚未生成朗读",
+      "partial": "已部分生成，{done} / {total} 段",
+      "ready": "已生成朗读"
+    }
+  },
+  "markPopover": {
+    "editMark": "编辑标记",
+    "markPassage": "标记此段",
+    "highlight": "高亮",
+    "removeHighlight": "移除高亮",
+    "underline": "下划线",
+    "removeUnderline": "移除下划线",
+    "editNote": "编辑笔记",
+    "addNote": "添加笔记",
+    "removeMark": "移除标记",
+    "remove": "移除",
+    "close": "关闭",
+    "note": "笔记",
+    "notePlaceholder": "你想记住什么？",
+    "saveNote": "保存笔记"
+  },
+  "highlight": {
+    "noteTitle": "此段的笔记",
+    "passageQuote": "“{words}”",
+    "noAudio": "此段暂时没有音频",
+    "backToNarration": "返回朗读"
+  },
+  "bookmarks": {
+    "today": "今天",
+    "title": "书签",
+    "titleCount": "书签 · {count}",
+    "emptyTitle": "还没有书签",
+    "emptyBody": "按下书签按钮，即可标记你当前所在的页面，数量不限。它们会按书中的顺序汇集在这里。",
+    "remove": "移除书签：{label}"
+  },
+  "notes": {
+    "title": "笔记与高亮",
+    "titleCount": "笔记与高亮 · {count}",
+    "emptyTitle": "还没有标记",
+    "emptyBody": "选中书中的任意文字，即可将其高亮、加下划线，或在旁边写下笔记。你做的所有标记都会汇集在这里。",
+    "preparing": "正在准备…",
+    "download": "下载笔记",
+    "failed": "无法保存笔记。请重试，或选择 Markdown。"
+  },
+  "contents": {
+    "title": "目录",
+    "openingPages": "开篇页面",
+    "through": "已读 {percent}%"
+  },
+  "pageIndicator": {
+    "goTo": "跳转到页面",
+    "label": "第 {page} 页，共 {total} 页",
+    "valueTextIn": "第 {page} 页，共 {total} 页，{chapter}",
+    "ofTotal": "{page} / {total}",
+    "release": "松开即可跳转",
+    "printed": "印刷页码",
+    "printedPlaceholder": "例如 47",
+    "noSuchPage": "本书中没有第“{label}”页。"
+  },
+  "chrome": {
+    "bar": "阅读器",
+    "library": "书库",
+    "contents": "目录",
+    "notes": "笔记",
+    "notesCount": "笔记，{count}",
+    "bookmarks": "书签",
+    "bookmarksCount": "书签，{count}",
+    "themesSettings": "主题与设置",
+    "audio": "音频",
+    "menuList": "阅读器菜单",
+    "contentsPercent": "· {percent}%",
+    "menu": "菜单",
+    "closeMenu": "关闭菜单"
+  },
+  "settings": {
+    "themesTitle": "主题与设置",
+    "customise": "自定义",
+    "smaller": "缩小文字",
+    "larger": "放大文字",
+    "theme": "主题",
+    "view": "视图",
+    "scroll": "滚动",
+    "page": "单页",
+    "spread": "双页",
+    "pages": "翻页",
+    "formatting": "排版",
+    "backToThemes": "返回主题",
+    "themes": "主题",
+    "text": "文字",
+    "font": "字体",
+    "bold": "粗体文字",
+    "layout": "版式",
+    "lineSpacing": "行距",
+    "leading": {
+      "tight": "紧凑",
+      "standard": "标准",
+      "loose": "宽松"
+    },
+    "margins": "页边距",
+    "margin": {
+      "narrow": "窄",
+      "standard": "标准",
+      "wide": "宽"
+    },
+    "justify": "两端对齐",
+    "listening": "收听",
+    "highlightWord": "高亮正在朗读的词",
+    "keyboard": "键盘",
+    "shortcut": {
+      "playPause": "播放或暂停",
+      "sentence": "上一句或下一句",
+      "chapter": "上一章或下一章",
+      "menu": "显示菜单",
+      "page": "上一页或下一页"
+    },
+    "reset": "恢复默认设置",
+    "saveFailed": "无法保存。已恢复你之前的设置。"
+  },
+  "imageZoom": {
+    "in": "放大",
+    "out": "缩小",
+    "reset": "重置缩放"
+  },
+  "pages": {
+    "previous": "上一页",
+    "next": "下一页"
+  },
+  "pane": {
+    "empty": "这本书还没有可以显示的文字。"
+  }
+}

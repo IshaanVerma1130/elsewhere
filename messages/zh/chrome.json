@@ -1,0 +1,63 @@
+{
+  "language": {
+    "label": "语言"
+  },
+  "headBack": {
+    "library": "书库",
+    "home": "首页",
+    "back": "返回",
+    "to": {
+      "library": "返回书库",
+      "home": "返回首页",
+      "book": "返回本书",
+      "store": "返回书店",
+      "settings": "返回设置",
+      "account": "返回账户",
+      "logs": "返回日志",
+      "sample": "返回示例",
+      "last": "返回上一页"
+    }
+  },
+  "libraryStoreTabs": {
+    "label": "书籍",
+    "library": "书库",
+    "store": "书店"
+  },
+  "sheet": {
+    "close": "关闭"
+  },
+  "theme": {
+    "label": "页面颜色",
+    "grounds": {
+      "light": "纸张",
+      "newsprint": "报纸",
+      "warm": "暖黄",
+      "dark": "墨色",
+      "night": "夜间",
+      "lamplight": "灯光"
+    }
+  },
+  "signOut": {
+    "action": "退出登录",
+    "title": "要退出 {name} 吗？",
+    "audioStays": "在此设备上生成的音频会保留在此浏览器中。你在同一浏览器中重新登录后，即可再次访问。",
+    "stillGenerating": "有一本书仍在生成音频。退出登录会先将其停止。目前已生成的内容都会保留。",
+    "cancel": "取消",
+    "stopping": "停止中…",
+    "signingOut": "正在退出登录…",
+    "stopAndSignOut": "停止并退出登录"
+  },
+  "profileMenu": {
+    "account": "账户",
+    "settings": "设置",
+    "member": "会员",
+    "free": "免费",
+    "upgrade": "升级为会员",
+    "usageUnavailable": "目前无法显示你的用量。",
+    "meters": {
+      "narration": "本月朗读",
+      "cloudAudio": "云端音频",
+      "books": "书"
+    }
+  }
+}
