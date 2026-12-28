@@ -2,7 +2,8 @@
 
 Please report security problems privately. Do not open a public issue.
 
-Email **contact@listenelsewhere.com** with "Security" in the subject. Say what is
+Use [private vulnerability reporting](https://github.com/IshaanVerma1130/elsewhere/security/advisories/new),
+or email **contact@listenelsewhere.com** with "Security" in the subject. Say what is
 affected, how to reproduce it, and what someone could do with it.
 
 Only the latest release is supported.
