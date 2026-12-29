@@ -1,0 +1,23 @@
+{
+  "page": {
+    "title": "Account"
+  },
+  "password": {
+    "title": "Password",
+    "body": "Changing it signs you out everywhere else.",
+    "current": "Current password",
+    "next": "New password",
+    "submit": "Change password",
+    "working": "Changing…",
+    "result": {
+      "ok": "Password changed.",
+      "wrongPassword": "The current password is not right.",
+      "passwordLength": "A password needs at least {min} characters.",
+      "rateLimited": "Too many tries. Wait a few minutes, then try again."
+    }
+  },
+  "session": {
+    "title": "Session",
+    "body": "Audio generated on this device stays in this browser after you sign out. It is reachable again when you sign back in on the same browser."
+  }
+}

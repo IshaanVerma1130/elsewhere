@@ -1,0 +1,13 @@
+{
+  "upgrade": {
+    "done": "Mise en forme mise à niveau. Le livre s’affiche désormais tel qu’il a été défini, et votre audio et vos notes sont restés à leur place.",
+    "intro": "Ce livre a été ajouté avant que {brand} ne conserve la mise en forme propre à chaque livre. Choisissez à nouveau son fichier pour l’importer ; rien ne change, sauf si le texte du fichier est identique à celui de ce livre.",
+    "reading": "Lecture du fichier · <n>{percent} %</n>",
+    "button": "Mettre à niveau la mise en forme"
+  },
+  "page": {
+    "opening": "Ouverture du livre…",
+    "unnarratable": "Les bandes dessinées se lisent, elles ne sont pas lues à voix haute : leurs pages ne contiennent pas de mots à transformer en audio.",
+    "pdfNote": "La lecture à voix haute des PDF est nouvelle. Leur texte est lu depuis la page, donc un titre ou un en-tête courant peut être lu avec le texte."
+  }
+}

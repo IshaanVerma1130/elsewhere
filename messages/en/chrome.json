@@ -1,0 +1,53 @@
+{
+  "language": {
+    "label": "Language"
+  },
+  "headBack": {
+    "library": "Library",
+    "back": "Back",
+    "to": {
+      "library": "Back to Library",
+      "home": "Back to Home",
+      "book": "Back to the book",
+      "store": "Back to the Store",
+      "settings": "Back to Settings",
+      "account": "Back to Account",
+      "logs": "Back to Logs",
+      "sample": "Back to the sample",
+      "last": "Back to the last page"
+    }
+  },
+  "libraryStoreTabs": {
+    "label": "Books",
+    "library": "Library",
+    "store": "Store"
+  },
+  "sheet": {
+    "close": "Close"
+  },
+  "theme": {
+    "label": "Page colour",
+    "grounds": {
+      "light": "Paper",
+      "newsprint": "Newsprint",
+      "warm": "Warm",
+      "dark": "Ink",
+      "night": "Night",
+      "lamplight": "Lamplight"
+    }
+  },
+  "signOut": {
+    "action": "Sign out",
+    "title": "Sign out of {name}?",
+    "audioStays": "Audio generated on this device stays in this browser. It is reachable again when you sign back in on the same browser.",
+    "stillGenerating": "A book is still generating. Signing out stops it first. Everything made so far is kept.",
+    "cancel": "Cancel",
+    "stopping": "Stopping…",
+    "signingOut": "Signing out…",
+    "stopAndSignOut": "Stop and sign out"
+  },
+  "profileMenu": {
+    "account": "Account",
+    "settings": "Settings"
+  }
+}

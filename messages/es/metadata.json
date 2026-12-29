@@ -1,0 +1,8 @@
+{
+  "notFound": {
+    "title": "No hay nada aquí",
+    "back": "Volver a la biblioteca",
+    "body": "Es posible que el libro se haya eliminado, o que el enlace sea de otra cuenta."
+  },
+  "description": "Lee en tu navegador los libros que tienes y escúchalos cuando quieras."
+}

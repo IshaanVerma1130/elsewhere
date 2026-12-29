@@ -1,0 +1,128 @@
+{
+  "shelf": {
+    "tabsLabel": "书架",
+    "tabs": {
+      "all": "全部",
+      "want": "想读",
+      "finished": "已读完"
+    },
+    "sorts": {
+      "recent": "最近阅读",
+      "added": "最近添加",
+      "title": "书名",
+      "author": "作者"
+    },
+    "searchPlaceholder": "搜索你的书籍",
+    "sortLabel": "排序",
+    "select": "选择",
+    "noMatch": "没有与“{query}”匹配的书籍。",
+    "emptyAll": "还没有书籍。",
+    "emptyFinished": "还没有读完的书。一本书读到最后一页时，会出现在这里。"
+  },
+  "deleteBook": {
+    "confirm": "要删除 <b>{title}</b>、它的文本和你的笔记吗？此操作无法撤销。",
+    "confirmWithAudio": "要删除 <b>{title}</b>、它的文本、你的笔记以及它的全部音频吗？此操作无法撤销。",
+    "deleting": "正在删除…",
+    "deletePermanently": "永久删除",
+    "keepIt": "保留",
+    "delete": "删除书籍",
+    "failed": "无法删除这本书。没有任何内容被移除。"
+  },
+  "cardRunBar": {
+    "generating": "正在生成音频"
+  },
+  "emptyShelf": {
+    "title": "书架上还没有书",
+    "body": "添加你拥有的书，它就会在这里打开供你阅读。你的高亮、笔记和阅读位置会同步到每台设备，你的浏览器也可以为它朗读。",
+    "browseStore": "浏览书店"
+  },
+  "upload": {
+    "formats": "EPUB、MOBI、AZW3、FB2、CBZ、CBR 或 PDF",
+    "add": "添加书籍",
+    "failed": "失败",
+    "stage": {
+      "reading": "读取中",
+      "chapters": "正在查找章节",
+      "text": "正在发送文本",
+      "images": "图片",
+      "ready": "就绪"
+    },
+    "stageQueued": "{stage}（第 {at} 本，共 {total} 本）",
+    "opens": "可打开 {formats} 文件",
+    "dismiss": "关闭",
+    "duplicate": "<name>{file}</name> — 已在你的书架上。<link>打开 {title}</link>",
+    "similar": "<name>{file}</name> 已添加。你已有 {title} — <link>打开它</link>",
+    "skipped": "{count, plural, other {# 个文件不是本阅读器可以打开的书籍}}",
+    "notBook": "不是书籍：{names}。本阅读器可以打开 {formats} 文件。",
+    "uploadFailed": "上传失败",
+    "dropToAdd": "松开即可添加"
+  },
+  "uploadRing": {
+    "valueText": "{label}，{percent}%"
+  },
+  "card": {
+    "preparing": "准备中",
+    "paused": "已暂停",
+    "failed": "失败",
+    "finished": "已读完",
+    "inProgress": "阅读中",
+    "minutes": "{minutes} 分钟",
+    "hours": "{hours} 小时",
+    "hoursMinutes": "{hours} 小时 {minutes} 分钟",
+    "timeLeft": "剩余 {time}",
+    "chapters": "{count, plural, other {# 章}}",
+    "unknownAuthor": "作者未知",
+    "label": "{title}{hasAuthor, select, yes {，{author}} other {}}{hasState, select, yes {，{state}} other {}}"
+  },
+  "continueHero": {
+    "label": "继续阅读"
+  },
+  "selectBar": {
+    "aBook": "一本书",
+    "confirm": "{count, plural, other {要删除 # 本书吗？它们的文本、笔记和全部音频也会一并删除。此操作无法撤销。}}",
+    "keepThem": "保留",
+    "deleting": "正在删除第 {current} 本，共 {total} 本…",
+    "failed": "{count, plural, other {# 本无法删除}}：<b>{names}</b>。{message}",
+    "dismiss": "关闭",
+    "selected": "已选择 {count} 本",
+    "selectAll": "全选",
+    "cancel": "取消",
+    "delete": "删除",
+    "label": "选择"
+  },
+  "cardDelete": {
+    "confirm": "要删除 <b>{title}</b> 及其全部音频吗？",
+    "delete": "删除",
+    "deleteTitle": "删除 {title}",
+    "failed": "无法删除"
+  },
+  "wantGrid": {
+    "empty": "你在书店中保存的书会出现在这里。<link>浏览书店</link>",
+    "remove": "从想读中移除"
+  },
+  "downloads": {
+    "label": "下载",
+    "queued": "等待其他任务",
+    "downloadingOf": "正在下载 {percent}%，共 {size}",
+    "downloading": "正在下载 {size}",
+    "retrying": "连接中断。正在从 {size} 处重试",
+    "pausedAt": "已在 {percent}% 处暂停",
+    "paused": "已暂停",
+    "adding": "正在添加到你的书架",
+    "addedSimilar": "已添加。你已有 {title}。",
+    "added": "已添加到你的书架",
+    "duplicate": "已在你的书架上",
+    "failed": "失败",
+    "open": "打开",
+    "pause": "暂停 {title}",
+    "resume": "继续 {title}",
+    "retry": "重试 {title}",
+    "dismiss": "关闭 {title}",
+    "cancel": "取消 {title}",
+    "progress": "{title} 的进度"
+  },
+  "page": {
+    "title": "书库",
+    "opening": "正在打开书库…"
+  }
+}

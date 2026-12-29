@@ -1,0 +1,53 @@
+{
+  "language": {
+    "label": "Idioma"
+  },
+  "headBack": {
+    "library": "Biblioteca",
+    "back": "Atrás",
+    "to": {
+      "library": "Volver a la biblioteca",
+      "home": "Volver al inicio",
+      "book": "Volver al libro",
+      "store": "Volver a la tienda",
+      "settings": "Volver a ajustes",
+      "account": "Volver a la cuenta",
+      "logs": "Volver a los registros",
+      "sample": "Volver al ejemplo",
+      "last": "Volver a la última página"
+    }
+  },
+  "libraryStoreTabs": {
+    "label": "Libros",
+    "library": "Biblioteca",
+    "store": "Tienda"
+  },
+  "sheet": {
+    "close": "Cerrar"
+  },
+  "theme": {
+    "label": "Color de página",
+    "grounds": {
+      "light": "Papel",
+      "newsprint": "Periódico",
+      "warm": "Cálido",
+      "dark": "Tinta",
+      "night": "Noche",
+      "lamplight": "Luz de lámpara"
+    }
+  },
+  "signOut": {
+    "action": "Cerrar sesión",
+    "title": "¿Cerrar sesión en {name}?",
+    "audioStays": "El audio generado en este dispositivo se queda en este navegador. Vuelve a estar disponible cuando inicies sesión de nuevo en el mismo navegador.",
+    "stillGenerating": "Un libro todavía se está generando. Al cerrar sesión, primero se detiene. Todo lo creado hasta ahora se conserva.",
+    "cancel": "Cancelar",
+    "stopping": "Deteniendo…",
+    "signingOut": "Cerrando sesión…",
+    "stopAndSignOut": "Detener y cerrar sesión"
+  },
+  "profileMenu": {
+    "account": "Cuenta",
+    "settings": "Ajustes"
+  }
+}

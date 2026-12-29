@@ -1,0 +1,2210 @@
+/* The book's own stylesheet (lib/book/css-clean.ts, set by ReaderPane in
+   `@layer book`) sits above Tailwind's base, so it beats the reset and the
+   defaults below, and under everything the reader sets: components,
+   utilities and every unlayered rule. Declared before the import, because
+   a layer's place is fixed where it is first named. */
+@layer theme, base, book, components, utilities;
+@import "tailwindcss";
+/* Tailwind scans every folder git does not ignore, and each one it scans
+   becomes a build dependency that webpack walks in full. .claude holds the
+   agent worktrees, which git ignores only through .git/info/exclude; walking
+   them broke the build on a worktree's absolute directory symlink. */
+@source not "../.claude";
+
+/*
+  Composition Rules.
+
+  Two faces, both self-hosted by next/font at build time so nothing reaches a
+  CDN at runtime — the Pi may be serving this with no outbound network.
+  Literata was drawn for long-form reading on screens, which is the one job
+  the centre band has. Archivo holds the bands: a grotesque with a real
+  condensed sibling, so the transport can get dense without shrinking.
+*/
+
+:root {
+  /* Paper is the default because the scene is an ordinary lit room and an
+     hour of reading. Dark is a designed variant below, not an inversion. */
+  --ground: #f4f1ea;
+  --ground-sunk: #e9e4d9;
+  --ink: #15130f;
+  --ink-soft: #4b463d;
+  --ink-faint: #665f52;
+  /* The dimmed halo around the narrated line.
+     On paper it dims all the way to the floor of the text ramp. Ink-soft
+     looked right by the numbers - the contrast RATIO between it and full
+     ink is the same on both grounds - and was invisible in practice,
+     because dark-on-light compresses the dark end: against bright paper
+     everything from #15130f to #4b463d just reads as black. Dark needs no
+     such push, so the two values are not the same distance from their
+     ink. See the Four Grounds Rule. */
+  --ink-dim: #665f52;
+  --rule: #d5cec0;
+  --rule-strong: #b4ab99;
+  --field-edge: #837c6e;
+
+  /* Series colours. These are not decoration: band colour is how a shelf
+     reports state from across the room, so each one means exactly one thing
+     and no two states share a value.
+
+     --series-cut is #b43c0b rather than the #E2571F the direction names.
+     Measured: #E2571F carries the status word at only 3.64:1, under the
+     4.5:1 floor, and the word is not optional - colour is never the sole
+     carrier of state in this product. #b43c0b is the same hue held to
+     5.05:1. The direction's value is the one that had to move. */
+  --series-cut: #b43c0b;
+  --series-reading: #1b4b8f;
+  --series-ready: #2e6b4f;
+  /* Audio being made: amber, always beside the word (theme-tokens.test.ts). */
+  --making: #975500;
+  --series-failed: #9f1239;
+  /* Paused by quota is not failed and not in progress. It shared cut's
+     orange until a review pointed out that two states reading as one
+     defeats the entire point of coding them. */
+  --series-paused: #7a5c12;
+  /* Finished is not "ready" wearing a checkmark - ready means audio exists
+     to hear, finished means a reader heard all of it, and a book can be
+     both at once (this value always wins over ready; see BookCard). It
+     needed its own hue, not a variant of one already claimed, so it takes
+     violet: no other series colour sits there. Same blue channel (0x8f) as
+     reading's #1b4b8f, so it sits at the same tonal weight on the shelf and
+     reads as a sibling of the set rather than a louder or quieter outlier -
+     only the hue moved, toward a colour a finished book earns: settled,
+     not urgent. */
+  --series-finished: #5b3a8f;
+
+  --on-series: #fdfcf9;
+
+  /* A text selection the reader made. Its own value, and deliberately not
+     a hue from the marking palette: selecting a passage must not look like
+     having highlighted it. */
+  /* The reader's own marks. Five, as Apple Books has them, because that
+     is the set people already know. Pastel on paper so the words read
+     THROUGH them - a highlight you cannot read under is one nobody uses
+     twice - and all five at a similar lightness so no one colour shouts.
+
+     The -line values are for underlining, and are the same on both
+     grounds: a pastel wash is invisible as a 2px line on ink, and a line
+     is a graphic rather than text, so it answers to 3:1 rather than
+     4.5:1. */
+  --mark-yellow: #f7e6a8;
+  --mark-green: #cfe6c4;
+  --mark-blue: #c9dcf0;
+  --mark-pink: #f2ccd6;
+  --mark-purple: #ddd0ec;
+
+  --selection: #d8dfe8;
+
+  /* The row you are in: the current chapter in the contents list.
+     NOT ground-sunk, which is darker than the ground in both themes and so
+     vanishes on the dark one — a recessed surface reads as depth on paper
+     and as nothing at all on ink. This moves AWAY from the ground in
+     whichever direction that ground has room: down on paper, up on ink. */
+  --ground-active: #e6e0d1;
+
+  --focus: #1b4b8f;
+
+  /* A picture of text (a PDF's equation or table, cut on a clear ground) is
+     inked in black. On a dark ground it is inverted, hue kept, so it reads as
+     the ink of the page and not as a white box. Photographs and charts are not
+     touched. */
+  --picture-ink: none;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="warm"]):not([data-theme="newsprint"]):not([data-theme="night"]):not([data-theme="lamplight"]) {
+    --ground: #1c1c1e;
+    --ground-sunk: #141415;
+    --ink: #ececea;
+    --ink-soft: #aeaeaa;
+    --ink-faint: #96968f;
+    --ink-dim: #aeaeaa;
+    --rule: #353537;
+    --rule-strong: #4d4d50;
+    --field-edge: #78787a;
+
+    --series-cut: #f0762e;
+    --series-reading: #6ea3e8;
+    --series-ready: #64b98c;
+    --making: #f0b240;
+    --series-failed: #f26d8b;
+    --series-paused: #c9a227;
+    /* Same move as the light value: violet, held to the same tonal weight
+       as reading's #6ea3e8 (matching blue channel 0xe8) rather than
+       inverted from the light violet, per the Four Grounds Rule above. */
+    --series-finished: #b49ce8;
+
+    --on-series: #15130f;
+
+    --mark-yellow: #4a3f18;
+    --mark-green: #26401f;
+    --mark-blue: #1d3350;
+    --mark-pink: #4a2430;
+    --mark-purple: #38294d;
+  --selection: #26303c;
+
+    --ground-active: #2c2c2e;
+
+    --focus: #6ea3e8;
+
+    --picture-ink: invert(1) hue-rotate(180deg);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"],
+[data-theme-scope="dark"] {
+  --ground: #1c1c1e;
+  --ground-sunk: #141415;
+  --ink: #ececea;
+  --ink-soft: #aeaeaa;
+  --ink-faint: #96968f;
+  --ink-dim: #aeaeaa;
+  --rule: #353537;
+  --rule-strong: #4d4d50;
+  --field-edge: #78787a;
+
+  --series-cut: #f0762e;
+  --series-reading: #6ea3e8;
+  --series-ready: #64b98c;
+  --making: #f0b240;
+  --series-failed: #f26d8b;
+  --series-paused: #c9a227;
+  --series-finished: #b49ce8;
+
+  --on-series: #15130f;
+
+  --mark-yellow: #4a3f18;
+  --mark-green: #26401f;
+  --mark-blue: #1d3350;
+  --mark-pink: #4a2430;
+  --mark-purple: #38294d;
+
+  --selection: #26303c;
+
+  --ground-active: #2c2c2e;
+
+  --focus: #6ea3e8;
+
+  --picture-ink: invert(1) hue-rotate(180deg);
+  color-scheme: dark;
+}
+
+/* Warm: a third ground, authored as a set rather than paper under a filter.
+   A sepia page, a brown-black ink, and every neutral pulled to the same
+   amber so nothing grey sits on it looking left over from paper. It is
+   explicit-only (never chosen by the OS), and the dark block above steps
+   aside for it, so choosing warm on a dark-mode machine stays warm.
+   Every token the ink set overrides is overridden here too: the washes are
+   deeper than paper's because the page under them is no longer white, and
+   the mark lines carry their own values because the shared yellow one falls
+   under 3:1 on sepia. */
+:root[data-theme="warm"],
+[data-theme-scope="warm"] {
+  --ground: #f1e5cb;
+  --ground-sunk: #e6d8ba;
+  --ink: #1f1710;
+  --ink-soft: #54442f;
+  --ink-faint: #6b5a42;
+  /* Dims to the floor of the text ramp, as on paper: dark-on-light
+     compresses the dark end whatever the hue. */
+  --ink-dim: #6b5a42;
+  --rule: #d6c6a2;
+  --rule-strong: #b49f78;
+  --field-edge: #847357;
+
+  --series-cut: #ab3507;
+  --series-reading: #1b4b8f;
+  --series-ready: #2a6249;
+  --making: #8e4e00;
+  --series-failed: #9f1239;
+  --series-paused: #6f5210;
+  --series-finished: #5b3a8f;
+
+  --on-series: #fbf5e6;
+
+  --mark-yellow: #f4dc8c;
+  --mark-green: #cadfb0;
+  --mark-blue: #c3d6e4;
+  --mark-pink: #efc3c0;
+  --mark-purple: #d9c9de;
+  --mark-yellow-line: #9c7500;
+  --mark-green-line: #3a8650;
+  --mark-blue-line: #2a68ab;
+  --mark-pink-line: #b84c73;
+  --mark-purple-line: #7456b8;
+
+  --selection: #cdd5da;
+
+  --ground-active: #e4d5b5;
+
+  --focus: #1b4b8f;
+
+  color-scheme: light;
+}
+
+/* Newsprint: the fourth ground, a neutral grey paper. Where warm leans
+   amber, this one carries no hue at all - the ink is a near-black with the
+   faintest warmth only so it does not read as pure #000 on grey - which is
+   what a reader who finds white paper glaring, and sepia sentimental, is
+   after. Authored as a set like warm: every neutral sits on the same grey,
+   the washes are deeper than paper's because the page under them is no
+   longer near-white, and the faint tier is held at 4.5:1 on both the ground
+   and the recessed ground-sunk, the tighter of the two. Explicit-only, and
+   the dark block above steps aside for it. */
+:root[data-theme="newsprint"],
+[data-theme-scope="newsprint"] {
+  --ground: #e4e3df;
+  --ground-sunk: #d6d5d0;
+  --ink: #1b1b19;
+  --ink-soft: #484844;
+  --ink-faint: #5a5a55;
+  --ink-dim: #5a5a55;
+  --rule: #cdccc6;
+  --rule-strong: #a9a8a1;
+  --field-edge: #767570;
+
+  --series-cut: #a43407;
+  --series-reading: #1b4b8f;
+  --series-ready: #2a6249;
+  --making: #8a4d00;
+  --series-failed: #9f1239;
+  --series-paused: #6f5210;
+  --series-finished: #5b3a8f;
+
+  --on-series: #fbfaf7;
+
+  --mark-yellow: #ecd88e;
+  --mark-green: #c3dbb4;
+  --mark-blue: #bdd0e2;
+  --mark-pink: #e8bdc0;
+  --mark-purple: #d3c3dc;
+  --mark-yellow-line: #9c7500;
+  --mark-green-line: #3a8650;
+  --mark-blue-line: #2a68ab;
+  --mark-pink-line: #b84c73;
+  --mark-purple-line: #7456b8;
+
+  --selection: #c3ccd6;
+
+  --ground-active: #d8d7d2;
+
+  --focus: #1b4b8f;
+
+  color-scheme: light;
+}
+
+/* Night: true black, for a phone in a dark room - an OLED panel switches
+   those pixels off. The ink is a warm grey rather than white so the page
+   does not glare. Explicit-only, and the dark block above steps aside for
+   it, as it does for warm and newsprint. */
+:root[data-theme="night"],
+[data-theme-scope="night"] {
+  --ground: #000000;
+  --ground-sunk: #0a0a09;
+  --ink: #d9d4ca;
+  --ink-soft: #a39d92;
+  --ink-faint: #8c867b;
+  --ink-dim: #a39d92;
+  --rule: #26241f;
+  --rule-strong: #3d3a33;
+  --field-edge: #6c6860;
+
+  --series-cut: #f0762e;
+  --series-reading: #6ea3e8;
+  --series-ready: #64b98c;
+  --making: #f0b240;
+  --series-failed: #f26d8b;
+  --series-paused: #c9a227;
+  --series-finished: #b49ce8;
+
+  --on-series: #000000;
+
+  --mark-yellow: #3e3412;
+  --mark-green: #223b1b;
+  --mark-blue: #1a2f4b;
+  --mark-pink: #45202c;
+  --mark-purple: #342548;
+  --mark-yellow-line: #b98900;
+  --mark-green-line: #3f8f57;
+  --mark-blue-line: #2f6fb5;
+  --mark-pink-line: #c2537a;
+  --mark-purple-line: #7a5bbf;
+
+  --selection: #232c37;
+
+  --ground-active: #1c1a16;
+
+  --focus: #6ea3e8;
+
+  --picture-ink: invert(1) hue-rotate(180deg);
+  color-scheme: dark;
+}
+
+/* Lamplight: dark brown with amber ink, for reading in bed. No blue in the
+   text ramp, the selection or the focus ring; the series colours keep
+   their hues because they code state, but sit warmer. Explicit-only. */
+:root[data-theme="lamplight"],
+[data-theme-scope="lamplight"] {
+  --ground: #2a2118;
+  --ground-sunk: #221a12;
+  --ink: #ecd3a6;
+  --ink-soft: #c9ae84;
+  --ink-faint: #b3976e;
+  --ink-dim: #c9ae84;
+  --rule: #43362a;
+  --rule-strong: #5c4b3a;
+  --field-edge: #8c785e;
+
+  --series-cut: #f08a3e;
+  --series-reading: #8fb3e0;
+  --series-ready: #7fbf8f;
+  --making: #f2bd55;
+  --series-failed: #f2879b;
+  --series-paused: #d6b04a;
+  --series-finished: #c3aee6;
+
+  --on-series: #2a2118;
+
+  --mark-yellow: #534216;
+  --mark-green: #36451f;
+  --mark-blue: #2d3b4d;
+  --mark-pink: #5a2f34;
+  --mark-purple: #46344f;
+  --mark-yellow-line: #d6a520;
+  --mark-green-line: #6fae6a;
+  --mark-blue-line: #7fa6d6;
+  --mark-pink-line: #e07c95;
+  --mark-purple-line: #a98fdc;
+
+  --selection: #4a3b2b;
+
+  --ground-active: #3a2e22;
+
+  --focus: #e0b46a;
+
+  --picture-ink: invert(1) hue-rotate(180deg);
+  color-scheme: dark;
+}
+
+/* Light, as a scope. :root is light already, but an element inside a dark
+   site inherits the site's tokens, so a light stage there must set them
+   again. The values repeat :root's, mark lines included. */
+[data-theme-scope="light"] {
+  --ground: #f4f1ea;
+  --ground-sunk: #e9e4d9;
+  --ink: #15130f;
+  --ink-soft: #4b463d;
+  --ink-faint: #665f52;
+  --ink-dim: #665f52;
+  --rule: #d5cec0;
+  --rule-strong: #b4ab99;
+  --field-edge: #837c6e;
+
+  --series-cut: #b43c0b;
+  --series-reading: #1b4b8f;
+  --series-ready: #2e6b4f;
+  --making: #975500;
+  --series-failed: #9f1239;
+  --series-paused: #7a5c12;
+  --series-finished: #5b3a8f;
+
+  --on-series: #fdfcf9;
+
+  --mark-yellow: #f7e6a8;
+  --mark-green: #cfe6c4;
+  --mark-blue: #c9dcf0;
+  --mark-pink: #f2ccd6;
+  --mark-purple: #ddd0ec;
+  --mark-yellow-line: #b98900;
+  --mark-green-line: #3f8f57;
+  --mark-blue-line: #2f6fb5;
+  --mark-pink-line: #c2537a;
+  --mark-purple-line: #7a5bbf;
+
+  --selection: #d8dfe8;
+
+  --ground-active: #e6e0d1;
+
+  --focus: #1b4b8f;
+
+  color-scheme: light;
+}
+
+/* Mid-tones that read on paper and on ink alike. */
+:root {
+  --mark-yellow-line: #b98900;
+  --mark-green-line: #3f8f57;
+  --mark-blue-line: #2f6fb5;
+  --mark-pink-line: #c2537a;
+  --mark-purple-line: #7a5bbf;
+}
+
+@theme inline {
+  --color-ground: var(--ground);
+  --color-ground-sunk: var(--ground-sunk);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-ink-dim: var(--ink-dim);
+  --color-rule: var(--rule);
+  --color-rule-strong: var(--rule-strong);
+  --color-field-edge: var(--field-edge);
+  --color-cut: var(--series-cut);
+  --color-reading: var(--series-reading);
+  --color-ready: var(--series-ready);
+  --color-making: var(--making);
+  --color-failed: var(--series-failed);
+  --color-paused: var(--series-paused);
+  --color-finished: var(--series-finished);
+  --color-on-series: var(--on-series);
+  --color-selection: var(--selection);
+  --color-mark-yellow: var(--mark-yellow);
+  --color-mark-green: var(--mark-green);
+  --color-mark-blue: var(--mark-blue);
+  --color-mark-pink: var(--mark-pink);
+  --color-mark-purple: var(--mark-purple);
+  --color-mark-yellow-line: var(--mark-yellow-line);
+  --color-mark-green-line: var(--mark-green-line);
+  --color-mark-blue-line: var(--mark-blue-line);
+  --color-mark-pink-line: var(--mark-pink-line);
+  --color-mark-purple-line: var(--mark-purple-line);
+  --color-ground-active: var(--ground-active);
+
+  --font-text: var(--font-literata), Georgia, serif;
+  --font-band: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+
+  /* Elsewhere. One family: Literata sets the chrome as well as the text,
+     and its display optical size (picked automatically from the size, via
+     the opsz axis loaded in app/layout.tsx) carries headings and the
+     wordmark. Archivo stays for numerals - font-band - and nothing else. */
+  --font-display: var(--font-literata), Georgia, serif;
+
+  /* Three edges. A control (button, field, tooltip) is a capsule, the
+     Liquid Glass shape; a float (popup, menu, sheet, card) is a soft
+     22px rounded rectangle; a cover is cut paper and board, so it keeps
+     a trimmed 2px edge. `--radius-control` stays the 8px of the plain
+     blocks that were never buttons (rows, wells, bars). */
+  --radius-control: 8px;
+  --radius-pill: 999px;
+  --radius-float: 22px;
+  --radius-cover: 2px;
+
+  /* The one shadow a floating surface casts: offset down, wide and soft -
+     it says "above the page", never "a raised object". */
+  --shadow-float: 0 14px 36px -18px rgb(0 0 0 / 0.45), 0 2px 6px -2px rgb(0 0 0 / 0.08);
+
+  --color-cloth: var(--cloth);
+  --color-on-cloth: var(--on-cloth);
+  --color-foil: #d9b867;
+
+  /* Machine output - timestamps, event names, stack frames, a masked key -
+     is the one place a monospace face is doing work rather than wearing a
+     costume. Stated as an explicit stack rather than left to the framework
+     default, but deliberately NOT a fourth webfont: /logs and /settings are
+     diagnostics, and they are not worth another download on a Pi. */
+  --font-code: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+}
+
+/*
+  Book cloth (lib/cloth/swatches.ts). An element bound to a book carries
+  `cloth` and the inline --cloth-deep/--cloth-bright from clothStyle();
+  this picks the tone for the ground. Declared on the bound element itself,
+  not :root - a var() resolves where it is declared, and :root has no cloth.
+  light-dark() follows each ground's own color-scheme, so the six grounds
+  need no list here: the light ones take the deep cloth, the dark ones the
+  bright.
+*/
+.cloth {
+  --cloth: light-dark(var(--cloth-deep), var(--cloth-bright));
+  --on-cloth: light-dark(#f7f3ea, #15130f);
+  /* Foil holds 3:1 on deep cloth only (theme-tokens.test.ts); on the
+     bright cloth of a dark ground the stamp is the cloth's own text tone. */
+  --stamp: light-dark(#d9b867, #15130f);
+}
+
+/* In the components layer, so a page's own utilities (a taller caption,
+   a sideways row) can override these. */
+@layer components {
+/*
+  The shelf: books stand on a board that runs the full width of each row,
+  even a row only half filled. Every row has the same pitch (the items are
+  a fixed height), so the boards are one repeating hairline behind the
+  grid, drawn at --shelf-at (the height of what stands on it) in every
+  --shelf-pitch. A border per book could not do it: CSS cannot tell which
+  book ends a row, so a half-filled shelf's board would stop with its books.
+*/
+.shelf-board {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent var(--shelf-at),
+    var(--rule-strong) var(--shelf-at),
+    var(--rule-strong) calc(var(--shelf-at) + 1px),
+    transparent calc(var(--shelf-at) + 1px),
+    transparent var(--shelf-pitch)
+  );
+}
+
+/*
+  A shelf of covers at one exact scale. Each item is a fixed height (cover,
+  the gap under the board, a caption of --caption-h), so the rows keep one
+  pitch and .shelf-board can draw their boards.
+*/
+.cover-shelf {
+  --cover-w: 9rem;
+  --cover-h: calc(var(--cover-w) * 1.5);
+  --shelf-col-gap: 1.25rem;
+  --shelf-row-gap: 2rem;
+  --shelf-gap-below: 1.25rem;
+  --caption-h: 5rem;
+  --shelf-at: var(--cover-h);
+  --shelf-pitch-item: calc(var(--cover-h) + var(--shelf-gap-below) + var(--caption-h));
+  --shelf-pitch: calc(var(--shelf-pitch-item) + var(--shelf-row-gap));
+  display: grid;
+  grid-template-columns: repeat(auto-fill, var(--cover-w));
+  column-gap: var(--shelf-col-gap);
+  row-gap: var(--shelf-row-gap);
+}
+/* On a phone the covers take the row between them, edge to edge with the
+   heading and search above: two columns of fixed 9rem covers left a third
+   of the screen empty on the right. Measured off the shelf's parent (a
+   container here), not the viewport, so a scrollbar or a padded parent
+   cannot push the row past its edge. A sideways shelf sets its own
+   --cover-w. */
+@media (max-width: 39.99rem) {
+  :has(> .cover-shelf) { container-type: inline-size; }
+  .cover-shelf { --cover-w: calc((100cqw - var(--shelf-col-gap)) / 2); }
+}
+@media (min-width: 30rem) and (max-width: 39.99rem) {
+  .cover-shelf { --cover-w: calc((100cqw - 2 * var(--shelf-col-gap)) / 3); }
+}
+@media (min-width: 40rem) {
+  .cover-shelf { --shelf-col-gap: 2rem; }
+}
+@media (min-width: 64rem) {
+  .cover-shelf { --cover-w: 10.5rem; }
+}
+
+}
+
+/*
+  Opening a book from the shelf: the cover flies to the centre and comes
+  toward the reader (OpenBook names the cover; the book page's frame, a
+  cover-shaped box larger than the window, takes the same name). As it
+  comes, the shelf goes, the text fades in behind it, and the cover fades
+  out over the second half of the flight, so the book is never seen to
+  vanish, only to become the page. The ground wipe above belongs to a theme
+  change, so it stands down here. None at all under reduced motion:
+  OpenBook does not start the transition.
+*/
+html[data-opening-book]::view-transition-old(root) {
+  animation: m-open-shelf 260ms var(--ease-out) both;
+}
+html[data-opening-book]::view-transition-new(root) {
+  animation: m-open-text 620ms cubic-bezier(0.33, 0, 0.2, 1) 140ms both;
+}
+@keyframes m-open-shelf {
+  to { opacity: 0; }
+}
+@keyframes m-open-text {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+/* The shelf's head goes with the shelf, in place, and under the cover. */
+::view-transition-group(shelf-head) { animation: none; }
+::view-transition-old(shelf-head) { animation: m-open-shelf 260ms var(--ease-out) both; }
+::view-transition-group(opening-book) {
+  /* Above the shelf's head, which paints first by its own z-index. */
+  z-index: 1;
+  animation-duration: 760ms;
+  animation-timing-function: cubic-bezier(0.32, 0.72, 0, 1);
+}
+::view-transition-old(opening-book) {
+  animation: m-open-cover 760ms cubic-bezier(0.33, 0, 0.2, 1) both;
+  object-fit: cover;
+}
+::view-transition-new(opening-book) {
+  animation: none;
+  opacity: 0;
+}
+@keyframes m-open-cover {
+  0%, 30% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/*
+  The interface grows with the window. Below 120rem (1920px) nothing changes; past
+  it, every rem in the chrome steps up, so a 4K window composes the way a
+  laptop does instead of holding a laptop-sized app in an empty field.
+  Media queries measure in the browser's 16px, not this, so the steps are
+  stable. The reading text is NOT scaled twice: readingVars divides by
+  --ui-scale, and --reading-scale alone decides the reading size.
+*/
+:root { --ui-scale: 1; }
+@media (min-width: 120rem) { :root { --ui-scale: 1.0625; } }
+@media (min-width: 150rem) { :root { --ui-scale: 1.125; } }
+@media (min-width: 200rem) { :root { --ui-scale: 1.1875; } }
+html { font-size: calc(100% * var(--ui-scale)); }
+/* Nothing in the app scrolls sideways. A hidden tooltip or an off-edge popover
+   still counts toward the page's width, and an installed app, which shows
+   classic scrollbars, grew a horizontal one. `clip` makes no scroll container,
+   so sticky headers still stick. */
+html { overflow-x: clip; }
+
+/*
+  The parts we did not draw still belong to the design. A browser-default
+  selection colour or focus ring is the tell that a page was assembled.
+*/
+::selection {
+  background: var(--selection);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+/* A hint of radius for a bare element's ring, never for one that has its
+   own: this rule is unlayered, so it used to beat every rounded-full and
+   square off the play button and every round control on keyboard focus. */
+:focus-visible:not([class*="rounded"]) {
+  border-radius: 1px;
+}
+
+/* The standard properties only where the WebKit ones are not understood
+   (Firefox): Chrome ignores every ::-webkit-scrollbar rule on an element
+   that sets scrollbar-color, and the page's track margin below needs them. */
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-color: var(--rule-strong) transparent;
+  }
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--rule-strong);
+  border: 3px solid var(--ground);
+  border-radius: 999px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-faint);
+}
+/* The page's scrollbar runs between the running head and the transport,
+   which both sit over the page: beside them it began above the text it
+   scrolls and ended under the bar. Both publish their heights. On body,
+   not html: Chrome styles the viewport's scrollbar from the body's
+   pseudo-elements and ignores html's. */
+body::-webkit-scrollbar-track {
+  margin-top: var(--head-height, 0px);
+  margin-bottom: var(--player-bar-height, 0px);
+}
+
+/*
+  Every numeric readout in this product is a measurement that changes in
+  place — elapsed time, chunk counts, percentages. Proportional digits make
+  them jitter as they tick.
+*/
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/*
+  Motion.
+
+  The world is printed, so the motion is printing: ink laid across a band,
+  a sheet slid in over the page, a band rising to float above the text.
+  Nothing bounces and nothing floats for its own sake. Every move is an
+  arrival that decelerates hard and then holds still, because this is a
+  page someone reads for an hour and anything still moving is noise.
+
+  The text plane is the exception to all of it. The Read Plane Never Moves
+  rule stands: prose may change LIGHTNESS over time (the narrated line
+  gliding from dim to full ink) but it never translates, scales or reflows.
+
+  Distances are multiplied by --shift, which reduced motion sets to 0. That
+  keeps every fade and colour change - they carry state - and removes the
+  travel, which is the part that can make someone ill. The old rule set
+  every duration to 0.01ms, which also erased the feedback.
+*/
+:root {
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+  --dur-press: 120ms;
+  --dur-state: 220ms;
+  --dur-move: 380ms;
+  --dur-arrive: 560ms;
+  --dur-print: 820ms;
+  --shift: 1;
+}
+
+/*
+  Entrances fill BACKWARDS, not both: the first frame holds through any
+  delay, and when the animation ends it lets go. Held with "both", every
+  element that had ever arrived kept its transform or clip-path applied for
+  good - each one a stacking context of its own - and a dropdown opened in
+  one Studio section was painted over by the sections after it.
+*/
+/* The type-size slider: a hairline with five stops and a solid ink thumb -
+   ink on the sunk ground, like the segmented choices beside it. The stops
+   are painted into the track, one per step, at the thumb's own centres
+   (8px in from each end, a quarter of the rest apart), so each size lands
+   on a mark. */
+.type-range {
+  appearance: none;
+  background: transparent;
+  --type-range-track:
+    radial-gradient(circle, var(--ink-faint) 0 2px, transparent 2.5px) calc(0% + 5px) 50% / 6px 6px no-repeat,
+    radial-gradient(circle, var(--ink-faint) 0 2px, transparent 2.5px) calc(25% + 2.5px) 50% / 6px 6px no-repeat,
+    radial-gradient(circle, var(--ink-faint) 0 2px, transparent 2.5px) calc(50% + 0px) 50% / 6px 6px no-repeat,
+    radial-gradient(circle, var(--ink-faint) 0 2px, transparent 2.5px) calc(75% + -2.5px) 50% / 6px 6px no-repeat,
+    radial-gradient(circle, var(--ink-faint) 0 2px, transparent 2.5px) calc(100% + -5px) 50% / 6px 6px no-repeat,
+    linear-gradient(var(--rule-strong), var(--rule-strong)) 50% 50% / 100% 2px no-repeat;
+}
+.type-range::-webkit-slider-runnable-track { height: 6px; background: var(--type-range-track); }
+.type-range::-moz-range-track { height: 6px; background: var(--type-range-track); }
+.type-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  margin-top: -5px;
+  border-radius: 9999px;
+  background: var(--ink);
+  border: 2px solid var(--ground-sunk);
+  transition: transform var(--dur-press) var(--ease-out);
+}
+.type-range::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: var(--ink);
+  border: 2px solid var(--ground-sunk);
+}
+.type-range:active::-webkit-slider-thumb { transform: scale(calc(1 + 0.12 * var(--shift))); }
+.type-range:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; border-radius: 2px; }
+
+/* The player's chapter scrubber: a native range laid over the drawn bar,
+   so the bar shows heard / made / not made and the input supplies only the
+   thumb, the drag and the keyboard. */
+.chapter-range {
+  appearance: none;
+  background: transparent;
+}
+.chapter-range::-webkit-slider-runnable-track { height: 100%; background: transparent; }
+.chapter-range::-moz-range-track { background: transparent; }
+.chapter-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: 5px;
+  border-radius: 9999px;
+  background: var(--ink);
+  border: 2px solid var(--ground);
+  transition: transform var(--dur-press) var(--ease-out);
+}
+.chapter-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: var(--ink);
+  border: 2px solid var(--ground);
+}
+.chapter-range:active::-webkit-slider-thumb { transform: scale(calc(1 + 0.2 * var(--shift))); }
+.chapter-range:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 9999px; }
+
+/* The reading size's multiplier - see readingVars. A phone steps down a
+   touch; a tablet and a laptop read at the size chosen; only past a
+   1600px window does the type grow, and gently - a reader sits further
+   from a big monitor, but not so much further that a desktop wants
+   type a third larger than a laptop's. Roughly, at Standard (17.5px):
+   phone 16.6, tablet and laptop 17.5-18, 1080p 19.3, 1440p/UHD 20.7,
+   a 4K window at 1x 22.8. The measure is in ch of the reading face, so
+   it grows with the type and keeps the same characters per line. */
+@media (max-width: 39.999rem) {
+  :root { --reading-scale: 0.95; }
+}
+@media (min-width: 80rem) {
+  :root { --reading-scale: 1.03; }
+}
+@media (min-width: 100rem) {
+  :root { --reading-scale: 1.07; }
+}
+@media (min-width: 120rem) {
+  :root { --reading-scale: 1.1; }
+}
+@media (min-width: 150rem) {
+  :root { --reading-scale: 1.18; }
+}
+@media (min-width: 200rem) {
+  :root { --reading-scale: 1.3; }
+}
+
+@keyframes m-fade {
+  from { opacity: 0; }
+}
+/*
+  Every arrival on a page travels the same way: left to right, the way a
+  line is read and the way a band is printed across. Things used to rise,
+  drop and slide in from the right at once, and opening a book read as
+  motion pulling in opposite directions. (Sheets and popovers still open
+  from the edge or the control they belong to - that is where they are.)
+*/
+@keyframes m-rise {
+  from {
+    opacity: 0;
+    transform: translateX(calc(-12px * var(--shift)));
+  }
+}
+@keyframes m-sink {
+  from {
+    opacity: 0;
+    transform: translateX(calc(-8px * var(--shift)));
+  }
+}
+@keyframes m-pop {
+  from {
+    opacity: 0;
+    transform: scale(calc(1 - 0.04 * var(--shift))) translateY(calc(-4px * var(--shift)));
+  }
+}
+@keyframes m-pop-up {
+  from {
+    opacity: 0;
+    transform: scale(calc(1 - 0.04 * var(--shift))) translateY(calc(4px * var(--shift)));
+  }
+}
+/* Up from just below, quickly: a line of status that changes while it is
+   watched, where a slower arrival reads as lag. */
+@keyframes m-up {
+  from {
+    opacity: 0;
+    transform: translateY(calc(6px * var(--shift)));
+  }
+}
+@keyframes m-from-left {
+  from {
+    opacity: 0;
+    transform: translateX(calc(-16px * var(--shift)));
+  }
+}
+/* Ink laid across a band, left to right, the way a press lays it. */
+@keyframes m-print {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+/* The transport laid down across the foot of the page, left to right, the
+   same gesture as every band - it used to rise from below while the head
+   printed across and the text slid sideways. */
+@keyframes m-transport {
+  from {
+    opacity: 0;
+    clip-path: inset(-4rem 100% 0 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(-4rem 0 0 0);
+  }
+}
+
+.m-fade { animation: m-fade var(--dur-arrive) var(--ease-out) backwards; }
+.m-rise { animation: m-rise var(--dur-arrive) var(--ease-out) backwards; }
+.m-sink { animation: m-sink var(--dur-move) var(--ease-out) backwards; }
+.m-from-left { animation: m-from-left var(--dur-arrive) var(--ease-out) backwards; }
+.m-up { animation: m-up 180ms var(--ease-out) backwards; }
+.m-print { animation: m-print var(--dur-print) var(--ease-in-out) backwards; }
+/* backwards, not both: a clip-path left in place after the wipe would cut
+   off everything the transport shows above itself - the sleep menu, its
+   tooltips, the fade over the text. */
+/* The wipe runs on the glass pills themselves, not on the wrapper: an
+   ancestor with opacity or clip-path below its resting value is a backdrop
+   root, and the blur of everything inside it shows nothing until the
+   animation ends, so the glass arrived 800ms late. */
+.m-transport > .glass:not(.m-fade) { animation: m-transport var(--dur-print) var(--ease-in-out) backwards; }
+.m-pop {
+  transform-origin: top right;
+  animation: m-pop var(--dur-state) var(--ease-out) backwards;
+}
+.m-pop-up {
+  transform-origin: bottom right;
+  animation: m-pop-up var(--dur-state) var(--ease-out) backwards;
+}
+/* Back into where it came from, quicker than it arrived. */
+.m-pop-down {
+  transform-origin: bottom right;
+  animation: m-pop-down var(--dur-press) var(--ease-out) forwards;
+}
+@keyframes m-pop-down {
+  to {
+    opacity: 0;
+    transform: scale(calc(1 - 0.04 * var(--shift))) translateY(calc(4px * var(--shift)));
+  }
+}
+/* The reader menu's entrance, for a list of glass rows. The list moves and
+   each row fades (its own opacity leaves its own blur intact); the list
+   itself never fades, because an ancestor with opacity below 1 hides the
+   page from its children's backdrop-filter. */
+@keyframes m-glass-up {
+  from { transform: scale(calc(1 - 0.04 * var(--shift))) translateY(calc(4px * var(--shift))); }
+}
+@keyframes m-glass-down {
+  to { transform: scale(calc(1 - 0.04 * var(--shift))) translateY(calc(4px * var(--shift))); }
+}
+@keyframes m-glass-out { to { opacity: 0; } }
+.m-glass-up { transform-origin: bottom right; animation: m-glass-up var(--dur-state) var(--ease-out) backwards; }
+.m-glass-down { transform-origin: bottom right; animation: m-glass-down var(--dur-press) var(--ease-out) forwards; }
+.m-glass-up > li > .glass { animation: m-fade var(--dur-state) var(--ease-out) backwards; }
+.m-glass-down > li > .glass { animation: m-glass-out var(--dur-press) var(--ease-out) forwards; }
+.m-delay-1 { animation-delay: 80ms; }
+.m-delay-2 { animation-delay: 160ms; }
+.m-delay-3 { animation-delay: 240ms; }
+
+/*
+  A list that arrives as a list. Each child sets --i; the delay is capped so
+  a shelf of forty books is not a forty-beat wait - everything past the
+  eighth arrives with the eighth.
+*/
+.m-stagger > * {
+  animation: m-rise var(--dur-arrive) var(--ease-out) backwards;
+  animation-delay: calc(min(var(--i, 0), 8) * 55ms + 60ms);
+}
+
+/* The word being spoken (useWordHighlight): an underline in the accent, so
+   it does not rely on colour, and no transition - it moves with the voice
+   rather than easing after it, which also keeps it clear of
+   prefers-reduced-motion. */
+::highlight(narration-word) {
+  text-decoration-line: underline;
+  text-decoration-color: var(--series-reading);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.22em;
+}
+
+/* A figure just reached from a "Fig 4.11" in the text: its picture is ruled
+   round once in the accent, and the rule fades, so the eye lands on the
+   right picture among several without anything moving. */
+/* A code listing's colours (CodeBlock, highlight.js classes). Drawn from the
+   series tokens, which already have light and dark values, so a listing
+   follows the theme like everything else on the page. Few colours on
+   purpose: the listing is read, not decorated. */
+.code-listing .hljs-keyword,
+.code-listing .hljs-selector-tag,
+.code-listing .hljs-built_in,
+.code-listing .hljs-type { color: var(--series-reading); }
+.code-listing .hljs-string,
+.code-listing .hljs-regexp,
+.code-listing .hljs-attr,
+.code-listing .hljs-symbol { color: var(--series-ready); }
+.code-listing .hljs-number,
+.code-listing .hljs-literal,
+.code-listing .hljs-variable.language_ { color: var(--series-cut); }
+.code-listing .hljs-title,
+.code-listing .hljs-section { color: var(--ink); font-weight: 600; }
+.code-listing .hljs-comment,
+.code-listing .hljs-quote,
+.code-listing .hljs-meta { color: var(--ink-faint); font-style: italic; }
+
+.figure-flash[data-flash] img { animation: figure-flash 1.6s var(--ease-out); }
+@keyframes figure-flash {
+  from { outline: 2px solid var(--series-reading); outline-offset: 4px; }
+  to { outline: 2px solid transparent; outline-offset: 4px; }
+}
+
+/* Reserved space: Cut orange hatched - promised, not yet printed. The drift
+   runs only while bytes are moving ([data-moving]) and stops offscreen via
+   content-visibility on the sheet. */
+.band-hatch {
+  background-image: repeating-linear-gradient(-45deg,
+    var(--series-cut) 0 2px, color-mix(in oklab, var(--series-cut) 35%, transparent) 2px 6px);
+  background-size: 8.5px 8.5px;
+}
+.band-hatch[data-moving] { animation: hatch-drift 1.6s linear infinite; }
+@keyframes hatch-drift { to { background-position: 8.5px 0; } }
+
+/* The transfer roll's window (Task 16B): lines fade to nothing at
+   its top and bottom edges rather than being clipped hard, so a line rolling
+   past the mask leaves the way ink runs out at a page edge, not a cut. */
+.roll-mask {
+  mask-image: linear-gradient(to bottom, transparent, #000 28%, #000 72%, transparent);
+}
+
+/* A press you can feel: a committing button gives a little under the thumb. */
+.press {
+  transition:
+    transform var(--dur-press) var(--ease-out),
+    opacity var(--dur-state) var(--ease-out),
+    background-color var(--dur-state) var(--ease-out),
+    border-color var(--dur-state) var(--ease-out),
+    color var(--dur-state) var(--ease-out);
+}
+.press:not(:disabled):active {
+  transform: scale(calc(1 - 0.03 * var(--shift)));
+}
+
+/* The lit button: the one primary action on a surface, and the player.
+   Lit from beneath - a fine rim and a glow
+   along the foot - at the control corner, never a pill. Every colour is the
+   theme's own: on a light ground it is the theme's ink lit by its paper
+   (near-black on Paper, brown on Warm); on a dark one it is the ground
+   raised a step and lit by the theme's ink (amber under Lamplight).
+   In components, so a utility (a transition, an opacity) still wins. The
+   one place the system allows a gradient. */
+@layer components {
+  .lit {
+    --lit-body: light-dark(var(--ink), color-mix(in oklab, var(--ground) 86%, var(--ink)));
+    --lit-light: light-dark(var(--ground), var(--ink));
+    --lit-glow: color-mix(in oklab, var(--lit-light) 44%, transparent);
+    border-radius: var(--radius-pill);
+    border: 1px solid color-mix(in oklab, var(--lit-light) 18%, var(--lit-body));
+    -webkit-backdrop-filter: blur(16px) saturate(1.6);
+    backdrop-filter: blur(16px) saturate(1.6);
+    color: light-dark(var(--ground), var(--ink));
+    background:
+      radial-gradient(55% 60% at 50% 120%, var(--lit-glow), transparent 75%),
+      linear-gradient(to bottom, color-mix(in oklab, var(--lit-body) 78%, var(--lit-light)), color-mix(in oklab, var(--lit-body) 88%, transparent) 55%);
+    box-shadow:
+      0 1px 2px rgb(0 0 0 / 0.22);
+  }
+  @media (hover: hover) {
+    .lit:not(:disabled):hover { --lit-glow: color-mix(in oklab, var(--lit-light) 62%, transparent); }
+  }
+
+  /* Liquid Glass, after Apple's: the material every control and popup that
+     floats over the page is made of. A neutral body - the theme's ground
+     warmed a hair toward its ink - at 60% opacity, so the page shows
+     through, blurred and brightened; a hairline of ink round the edge and the
+     one float shadow. No bright top edge: the light comes from what is behind.
+     Lettered in the theme's ink, so it reads on every ground: dark text
+     on pale glass on Paper, cream on dark glass on Night. `glass-cloth`
+     tints it with the book's cloth instead, at a higher opacity, because
+     cloth-coloured text has to hold 4.5:1 over whatever sits behind.
+     Where the reader has asked for less transparency, or the browser has
+     no backdrop blur, it is solid. */
+  .glass {
+    --glass-fill: color-mix(in oklab, var(--ink) 6%, var(--ground));
+    --glass-alpha: 60%;
+    --glass-on: var(--ink);
+    border-radius: var(--radius-pill);
+    border: 1px solid transparent;
+    color: var(--glass-on);
+    background:
+      color-mix(in oklab, var(--glass-fill) var(--glass-alpha), transparent);
+    -webkit-backdrop-filter: blur(24px) saturate(1.8) brightness(1.04);
+    backdrop-filter: blur(24px) saturate(1.8) brightness(1.04);
+    box-shadow:
+      inset 0 0 0 1px color-mix(in oklab, var(--ink) 11%, transparent),
+      var(--shadow-float);
+  }
+  .glass-cloth {
+    --glass-fill: var(--cloth);
+    --glass-alpha: 80%;
+    --glass-on: var(--on-cloth);
+  }
+  @media (hover: hover) {
+    .glass:not(:disabled):is(a, button):hover {
+      --glass-alpha: 74%;
+    }
+  }
+  @media (prefers-reduced-transparency: reduce) {
+    .glass {
+      --glass-alpha: 100%;
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .glass {
+      --glass-alpha: 94%;
+    }
+  }
+}
+
+/* A cover lifts off the shelf toward the pointer. The shadow is the one
+   the system already had for this; only the travel is new. */
+.lift {
+  transition:
+    transform var(--dur-move) var(--ease-out),
+    box-shadow var(--dur-move) var(--ease-out);
+}
+/* Only where there is a pointer to lift toward. On a touch screen :hover
+   sticks to the last cover tapped, so coming back to a shelf found one book
+   floating above the board the rest stand on. Keyboard focus lifts it
+   everywhere; a tap's focus does not. */
+@media (hover: hover) {
+  .group:hover .lift {
+    transform: translateY(calc(-3px * var(--shift)));
+    box-shadow: var(--shadow-float);
+  }
+}
+.group:has(:focus-visible) .lift {
+  transform: translateY(calc(-3px * var(--shift)));
+  box-shadow: var(--shadow-float);
+}
+
+/*
+  Sheets. A native <dialog>, so the open and closed states are the
+  platform's; @starting-style gives the opening frame something to come
+  from, and allow-discrete holds display and the top layer open for the
+  length of the exit so closing slides out rather than vanishing.
+  A bottom sheet on a phone rises; the side sheet from md slides in from
+  the right, the edge it lives against.
+*/
+dialog.sheet {
+  --sheet-from: translateY(calc(100% * var(--shift)));
+  /* Held here rather than left to the UA's :modal rules, which stop
+     matching the instant close() runs - mid-exit the sheet lost its inset
+     and its flex column, and the header fell out across the page. */
+  inset: 0;
+  flex-direction: column;
+  opacity: 0;
+  transform: var(--sheet-from);
+  transition:
+    transform var(--dur-move) var(--ease-in),
+    opacity var(--dur-move) var(--ease-in),
+    overlay var(--dur-move) allow-discrete,
+    display var(--dur-move) allow-discrete;
+}
+dialog.sheet[open] {
+  display: flex;
+  opacity: 1;
+  transform: none;
+  transition-duration: var(--dur-arrive);
+  transition-timing-function: var(--ease-out);
+}
+@starting-style {
+  dialog.sheet[open] {
+    opacity: 0;
+    transform: var(--sheet-from);
+  }
+}
+/* The one floating surface. A phone's sheet rises from the foot with its
+   top corners softened; from md a sheet stands off the window's edge as a
+   card of its own rather than a drawer bolted to it. */
+dialog.sheet {
+  border: 1px solid var(--rule);
+  border-bottom: 0;
+  border-radius: var(--radius-float) var(--radius-float) 0 0;
+  box-shadow: var(--shadow-float);
+}
+@media (min-width: 48rem) {
+  dialog.sheet {
+    --sheet-from: translateX(calc(100% * var(--shift)));
+  }
+  dialog.sheet:not([data-anchor]) {
+    inset: 0.75rem 0.75rem 0.75rem auto;
+    height: auto;
+    max-height: none;
+    border-bottom: 1px solid var(--rule);
+    border-radius: var(--radius-float);
+  }
+}
+dialog.sheet::backdrop {
+  background-color: transparent;
+  transition:
+    background-color var(--dur-move) var(--ease-out),
+    overlay var(--dur-move) allow-discrete,
+    display var(--dur-move) allow-discrete;
+}
+dialog.sheet[open]::backdrop {
+  /* Black, not ink: ink is light on the dark grounds, and a light wash over
+     the page made the glass above it read as bright grey. */
+  background-color: rgb(0 0 0 / 0.32);
+}
+@starting-style {
+  dialog.sheet[open]::backdrop {
+    background-color: transparent;
+  }
+}
+/* The reader's sheets leave the page as it is. The scrim was black at 32%
+   over the text, which on a dark theme took a highlight (already a dim wash)
+   down to almost nothing the moment any panel opened. Click-outside and Esc
+   still close; the sheet's own edge and shadow set it apart. */
+html[data-reader-page] dialog.sheet[open]::backdrop {
+  background-color: transparent;
+}
+/*
+  A sheet anchored to the reader's bar (Contents, Notes, Aa): from md up a
+  card under the bar, on its button's side of the window, that drops a
+  little as it fades in - a popover, not a drawer. Below md it is the same
+  bottom sheet as any other. The page behind stays visible: a popover
+  over a page you are reading should not grey the page out.
+*/
+@media (min-width: 48rem) {
+  dialog.sheet[data-anchor] {
+    --sheet-from: translateY(calc(-0.5rem * var(--shift))) scale(calc(1 - 0.02 * var(--shift)));
+    inset: 3.5rem auto auto auto;
+    margin: 0;
+    height: auto;
+    max-height: 75dvh;
+    width: min(23.75rem, calc(100vw - 2rem));
+    border-bottom: 1px solid var(--rule);
+    border-radius: var(--radius-float);
+  }
+  dialog.sheet[data-anchor="left"] { left: 1rem; transform-origin: top left; }
+  dialog.sheet[data-anchor="right"] { right: 1rem; transform-origin: top right; }
+  dialog.sheet[data-anchor][open]::backdrop { background-color: transparent; }
+  dialog.sheet[data-anchor] .sheet-body { padding-bottom: 1.25rem; }
+}
+
+/* How far the floating controls (the player, the reader's menu button)
+   sit above the foot of the screen: clear of the home indicator and of
+   Safari's toolbar on a phone, where a thumb reaches without catching the
+   system's own swipe. */
+/* viewport-fit=cover lets the page run under a landscape notch; the side
+   insets keep the text out from under it. Zero in portrait. */
+body {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+:root {
+  --float-bottom: max(1.5rem, calc(env(safe-area-inset-bottom) + 0.875rem));
+}
+@media (min-width: 48rem) {
+  :root {
+    --float-bottom: max(1.25rem, calc(env(safe-area-inset-bottom) + 0.75rem));
+  }
+}
+
+/* The reader's bar and the phone's way out: faded and deaf to the pointer
+   while hidden, but never display:none, so the keyboard keeps them. */
+.reader-bar,
+.reader-x {
+  transition: opacity 200ms var(--ease-out);
+}
+.reader-bar[data-shown="false"],
+.reader-x[data-shown="false"] {
+  opacity: 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reader-bar,
+  .reader-x {
+    transition: none;
+  }
+}
+
+/* What is inside follows the sheet in, a beat behind it. Replays on every
+   open because a closed dialog is display:none. */
+dialog.sheet[open] .sheet-body > * {
+  animation: m-rise var(--dur-arrive) var(--ease-out) backwards;
+  animation-delay: 300ms;
+}
+dialog.sheet[open] .sheet-body > :nth-child(1) { animation-delay: 110ms; }
+dialog.sheet[open] .sheet-body > :nth-child(2) { animation-delay: 150ms; }
+dialog.sheet[open] .sheet-body > :nth-child(3) { animation-delay: 190ms; }
+dialog.sheet[open] .sheet-body > :nth-child(4) { animation-delay: 230ms; }
+dialog.sheet[open] .sheet-body > :nth-child(5) { animation-delay: 270ms; }
+
+/*
+  A page that is really a panel (Settings) arrives the way a sheet opens:
+  the same duration and curve, from the same edge - rising on a phone,
+  in from the right from md - and its sections follow a beat behind on
+  the sheet body's stagger. A short travel rather than the sheet's full
+  width: the page is already the whole screen, nothing slides over it.
+  Reduced motion zeroes --shift, leaving the fade.
+*/
+@keyframes m-panel {
+  from {
+    opacity: 0;
+    transform: var(--panel-from);
+  }
+}
+.m-panel {
+  --panel-from: translateY(calc(24px * var(--shift)));
+  animation: m-panel var(--dur-arrive) var(--ease-out) backwards;
+}
+@media (min-width: 48rem) {
+  .m-panel {
+    --panel-from: translateX(calc(24px * var(--shift)));
+  }
+}
+.m-panel > * {
+  animation: m-rise var(--dur-arrive) var(--ease-out) backwards;
+  animation-delay: 300ms;
+}
+.m-panel > :nth-child(1) { animation-delay: 110ms; }
+.m-panel > :nth-child(2) { animation-delay: 150ms; }
+.m-panel > :nth-child(3) { animation-delay: 190ms; }
+.m-panel > :nth-child(4) { animation-delay: 230ms; }
+.m-panel > :nth-child(5) { animation-delay: 270ms; }
+
+/*
+  Changing the reading ground lays a fresh sheet over the old one, top to
+  bottom - the same gesture as printing a band, turned on its side.
+*/
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-new(root) {
+  animation: m-ground 620ms var(--ease-in-out) both;
+}
+@keyframes m-ground {
+  from { clip-path: inset(0 0 100% 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+/*
+  While the ground changes (ThemeToggle sets the flag for the length of the
+  wipe), no element runs its own colour transition. The new ground is a live
+  layer, so hundreds of transitions starting at once restyle and repaint the
+  whole page every frame under the wipe. The wipe itself is an animation on
+  the view-transition pseudo-elements, which this selector does not reach.
+*/
+html[data-theme-switching] *,
+html[data-theme-switching] *::before,
+html[data-theme-switching] *::after {
+  transition: none !important;
+}
+
+/*
+  Tooltips. One system for every control that is only an icon: named in
+  words on hover and on keyboard focus, a beat after the pointer settles so
+  a pass across the band does not strobe labels, and never on touch, where
+  there is no hover to ask with. The accessible name is the aria-label; this
+  is the same words for eyes. Replaces the browser's native title tooltip,
+  which arrived a second late, in the system font, and could not be styled.
+
+  data-tip-side="top" for controls on the transport, which sits at the
+  bottom of the screen; data-tip-align="start"/"end" for controls at the
+  edge of the page, so the label does not run off it.
+*/
+[data-tip]:not(.absolute):not(.fixed) {
+  position: relative;
+}
+[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 8px);
+  z-index: 60;
+  padding: 6px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+  color: var(--ground);
+  font-family: var(--font-text);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  text-transform: none;
+  white-space: nowrap;
+  box-shadow: var(--shadow-float);
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, calc(-3px * var(--shift)));
+  transition:
+    opacity 120ms var(--ease-out),
+    transform 120ms var(--ease-out);
+}
+[data-tip-side='top']::after {
+  top: auto;
+  bottom: calc(100% + 8px);
+  transform: translate(-50%, calc(3px * var(--shift)));
+}
+[data-tip-align='end']::after {
+  left: auto;
+  right: 0;
+  transform: translate(0, calc(-3px * var(--shift)));
+}
+[data-tip-align='start']::after {
+  left: 0;
+  transform: translate(0, calc(-3px * var(--shift)));
+}
+[data-tip]:hover::after,
+[data-tip]:focus-visible::after {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  transition-delay: 380ms;
+}
+[data-tip]:focus-visible::after {
+  transition-delay: 0ms;
+}
+[data-tip-align='end']:hover::after,
+[data-tip-align='end']:focus-visible::after,
+[data-tip-align='start']:hover::after,
+[data-tip-align='start']:focus-visible::after {
+  transform: translate(0, 0);
+}
+/* Not while the control's own menu is open: the menu is the answer. */
+[data-tip][aria-expanded='true']::after {
+  opacity: 0;
+  transition-delay: 0ms;
+}
+@media (hover: none) {
+  [data-tip]::after {
+    display: none;
+  }
+}
+
+/* A glyph turning over into place - the running head's Back arrow and the
+   shelf glyph that replaces it at home. */
+.m-turn {
+  animation: m-turn 520ms var(--ease-out) backwards;
+}
+@keyframes m-turn {
+  from {
+    opacity: 0;
+    transform: rotate(calc(-180deg * var(--shift))) scale(calc(1 - 0.3 * var(--shift)));
+  }
+}
+
+/* A page that has not arrived yet: its shapes breathe, slowly. */
+.skeleton {
+  animation: m-breathe 1400ms ease-in-out infinite alternate both;
+}
+@keyframes m-breathe {
+  from { opacity: 0.55; }
+  to { opacity: 1; }
+}
+
+/*
+  The reader's own marks.
+
+  An underline is a 2px rule painted as a background under the words
+  rather than a text-decoration, because a decoration cannot be drawn in.
+  Sliced (the default), so across a line break it is ONE strip: a new
+  underline is ruled from the first word to the last, finishing one line
+  before starting the next, the way a pen would. A new highlight washes in.
+  Both only while the mark is fresh; a page of old marks does not redraw.
+*/
+.mark-rule {
+  background-image: linear-gradient(var(--mark-line), var(--mark-line));
+  background-repeat: no-repeat;
+  background-size: 100% 2px;
+  background-position: 0 100%;
+  padding-bottom: 2px;
+}
+.mark-rule[data-fresh] {
+  animation: m-rule 620ms var(--ease-out) backwards;
+}
+@keyframes m-rule {
+  from { background-size: 0% 2px; }
+}
+.mark-wash[data-fresh] {
+  animation: m-wash 420ms var(--ease-out) backwards;
+}
+@keyframes m-wash {
+  from { background-color: transparent; }
+}
+
+/* A voice sample playing: three bars rising and falling out of step. */
+.eq-bar {
+  transform-origin: bottom;
+  animation: m-eq 720ms ease-in-out infinite alternate;
+}
+@keyframes m-eq {
+  from { transform: scaleY(0.25); }
+  to { transform: scaleY(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .eq-bar {
+    animation: none;
+    transform: scaleY(0.7);
+  }
+}
+
+/* A dropdown's own scrollbar: a thin rule that keeps clear of the list's
+   pinned heading and rounded corners, not the page's 10px bar. */
+.listbox-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule-strong) transparent;
+}
+.listbox-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.listbox-scroll::-webkit-scrollbar-thumb {
+  background: var(--rule-strong);
+  border: 0;
+  border-radius: 999px;
+}
+.listbox-scroll::-webkit-scrollbar-track {
+  margin-block: 34px 6px;
+}
+
+/* Once the contents list's gliding fill is measured, it carries the mark
+   and the active row's own background steps aside for it. */
+nav[data-glide] a[aria-current='page'] {
+  background-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --shift: 0;
+  }
+  html {
+    scroll-behavior: auto !important;
+  }
+  /* A wipe is travel too: it becomes a fade. */
+  .m-print,
+  .m-transport {
+    animation-name: m-fade;
+  }
+  ::view-transition-new(root) {
+    animation: m-fade var(--dur-state) linear both;
+  }
+  .m-stagger > *,
+  dialog.sheet[open] .sheet-body > *,
+  .m-panel > * {
+    animation-delay: 0ms;
+  }
+  /* Ruling is travel: the new underline simply appears. */
+  .mark-rule[data-fresh] {
+    animation: none;
+  }
+  .band-hatch[data-moving] {
+    animation: none;
+  }
+}
+
+/*
+  Legal pages. Long prose nobody wants to read, set so that it can be
+  skimmed for the one clause the reader came for: headings that carry
+  weight, generous space before them, and lists that keep their hanging
+  shape rather than collapsing into the paragraph above.
+*/
+.legal h2 {
+  margin-top: 2.25rem;
+  margin-bottom: 0.65rem;
+  font-family: var(--font-display);
+  font-size: 1.3125rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.legal h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.4rem;
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+.legal p { margin-bottom: 1rem; }
+.legal ul, .legal ol { margin: 0 0 1rem 1.35rem; }
+.legal ul { list-style: disc; }
+.legal ol { list-style: decimal; }
+.legal li { margin-bottom: 0.4rem; }
+.legal a { color: var(--ink); text-decoration: underline; }
+.legal strong { font-weight: 600; }
+.legal address { font-style: normal; margin-bottom: 1rem; }
+
+/* Where the margin has room, each note is a marker beside its line
+   (NoteMarkers) and the glyph inside the text steps aside: two controls per
+   note, read twice, is what this prevents. display:none also takes it out of
+   the tab order. Its position is still measured, from the text before it. */
+[data-notes-in-margin] [data-note-anchor] { display: none; }
+
+/* The notes index's jump: where the eye should land, for a moment. On the
+   mark, or on its passage when a later mark covers it entirely. */
+[data-mark][data-flash],
+[data-chunk-index][data-flash] {
+  animation: m-flash 1600ms var(--ease-out) both;
+  border-radius: 2px;
+}
+/* The ring arrives, holds while the eye finds it, and dissolves - it used
+   to snap on and snap off. */
+@keyframes m-flash {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--focus) 0%, transparent); }
+  14% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--focus) 32%, transparent); }
+  60% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--focus) 32%, transparent); }
+  100% { box-shadow: 0 0 0 10px color-mix(in srgb, var(--focus) 0%, transparent); }
+}
+
+/* The transport floats over the page. A page that does not reserve room for it
+   itself (the shelf, the legal pages) gets that room at the foot of the body;
+   the player sets the attribute only then, so a book page, which already
+   leaves a screenful, is not padded twice. */
+html[data-player-pad] body {
+  padding-bottom: var(--player-bar-height, 0px);
+}
+
+
+/* ------------------------------------------------------------------
+   A book in its own markup (HtmlChapter). Three tiers:
+   - here in base: what a book that says nothing gets - headings that
+     outrank their prose, lists with their markers back, quotes set in;
+   - the book's own sheet, in `book`, over that;
+   - unlayered below: what is always the reader's - face, leading, ink.
+   ------------------------------------------------------------------ */
+@layer base {
+  .book-html {
+    color: var(--ink);
+    line-height: var(--reading-leading, 1.75);
+    text-align: var(--reading-align, start);
+    hyphens: var(--reading-hyphens, manual);
+    overflow-wrap: break-word;
+  }
+  .book-html :where(p) { margin-block: 0 0.75em; }
+  .book-html :where(h1, h2, h3, h4, h5, h6) {
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    margin-block: 1.8em 0.7em;
+    text-wrap: balance;
+  }
+  .book-html :where(h1) { font-size: 2em; letter-spacing: -0.02em; }
+  .book-html :where(h2) { font-size: 1.5em; }
+  .book-html :where(h3) { font-size: 1.25em; }
+  .book-html :where(h4) { font-size: 1.1em; }
+  .book-html :where(.book-part:first-child > :first-child, .book-part:first-child > section:first-child > :first-child) { margin-top: 0; }
+  .book-html :where(ul, ol) { padding-inline-start: 1.5em; margin-block: 0.75em; }
+  .book-html :where(ul) { list-style: disc; }
+  .book-html :where(ol) { list-style: decimal; }
+  .book-html :where(li) { margin-block: 0.25em; }
+  .book-html :where(li)::marker { color: var(--ink-faint); }
+  .book-html :where(blockquote) { margin: 1em 0 1em 1.5em; }
+  .book-html :where(img, svg, video) { display: inline-block; max-width: 100%; height: auto; }
+  .book-html :where(figure) { margin: 1.5em 0; }
+  /* A picture alone in its section - a comic's page, a plate - centred. */
+  .book-html :where(.book-part > img:only-child, .book-part > div:only-child > img:only-child) { display: block; margin-inline: auto; }
+  .book-html :where(figure.pdf-ink) { margin: 1em 0; text-align: center; }
+  .book-html :where(figure.pdf-ink img) { filter: var(--picture-ink, none); }
+  .book-html :where(figcaption) { font-size: 0.85em; color: var(--ink-soft); text-align: center; margin-top: 0.5em; }
+  .book-html :where(hr) { border: 0; border-top: 1px solid var(--rule-strong); width: 4rem; margin: 2.5em auto; }
+  .book-html :where(table) { border-collapse: collapse; margin-block: 1em; max-width: 100%; }
+  .book-html :where(td, th) { padding: 0.25em 0.6em; vertical-align: top; }
+  .book-html :where(th) { font-weight: 600; text-align: start; }
+  .book-html :where(pre) { white-space: pre-wrap; margin-block: 1em; font-size: 0.88em; }
+  /* A listing is a boxed well. Where it runs from one column into the next,
+     the box is sliced, not closed twice: the left piece is open at the
+     bottom, the right piece open at the top (box-decoration-break: slice,
+     the default, written out because the look depends on it). No overflow:
+     a scroll container cannot be split across columns. */
+  .book-html pre {
+    border: 1px solid var(--rule);
+    border-radius: var(--radius-control);
+    background: var(--ground-sunk);
+    padding: 0.75em 1em;
+    box-decoration-break: slice;
+    -webkit-box-decoration-break: slice;
+  }
+  .book-html :where(a) { text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 3px; }
+  .book-html :where(a:hover) { text-decoration-color: var(--ink); }
+  /* A note reference stays where the book set it, raised, opening its note. */
+  .book-html :where(a[data-ew-note]) {
+    vertical-align: super;
+    font-size: 0.72em;
+    line-height: 0;
+    text-decoration: none;
+    color: var(--ink-soft);
+    cursor: pointer;
+    padding-inline: 0.15em;
+  }
+  /* A book that already raised its marker (`<sup><a>`, `<a><sup>`) is not
+     raised a second time. */
+  .book-html :where(sup > a[data-ew-note], a[data-ew-note]:has(> sup)) {
+    vertical-align: baseline;
+    font-size: inherit;
+  }
+}
+
+/* Always the reader's: the face, the leading, the ink. Unlayered, so no
+   rule in the book's layer can take them back whatever its specificity. */
+.book-html,
+.book-html :where(:not(code, pre, kbd, samp, tt, math, math *)) {
+  font-family: var(--reading-face, var(--font-literata));
+}
+/* A listing's token spans are not "the book's text": without this they take
+   the reading face above and a coloured word sets in serif inside a
+   monospace listing. Unlayered like the rule it answers. */
+.book-html pre,
+.book-html pre :where(*) {
+  font-family: var(--font-code);
+}
+/* A listing keeps the column: books inset theirs from the left only, which
+   on a phone reads as the page pushed to the right. */
+.book-html pre { margin-inline: 0; }
+/* A <pre> holding a poem or a letter (isVerse) is the book's writing: its
+   line breaks, but no box and the reading face. Wrapped lines hang. */
+.book-html pre[data-ew-verse],
+.book-html pre[data-ew-verse] :where(*) {
+  font-family: var(--reading-face, var(--font-literata));
+}
+.book-html pre[data-ew-verse] {
+  border: 0;
+  background: none;
+  padding: 0;
+  font-size: 1em;
+  line-height: var(--reading-leading, 1.75);
+}
+@supports (text-indent: 1em hanging each-line) {
+  .book-html pre[data-ew-verse] { text-indent: 2.5em hanging each-line; }
+}
+.book-html :where(p, li, dd, dt, blockquote, div, td, th, figcaption) {
+  line-height: var(--reading-leading, 1.75);
+}
+.book-html :where(*) { color: inherit; }
+/* Never wider than the column. A table whose cells cannot wrap (a
+   four-column chart in a trading book) scrolls inside itself; before, it
+   widened the whole page on a phone, and the text slid off to the left. */
+.book-html :where(table) { display: block; max-width: 100%; overflow-x: auto; }
+.book-html :where(img, svg, video) { max-width: 100%; }
+/* The guard behind that, in Scroll only: Pages lays its spreads side by
+   side inside the column on purpose. Clip, not hidden, so it makes no
+   scroll container and nothing sticky inside it lets go. */
+html:not([data-reader-view="pages"]) #reading-root { overflow-x: clip; }
+.book-html :where(a[data-ew-note]) { color: var(--ink-soft); }
+/* Notes open beside their reference; the book's own copy, wherever it
+   parked it, is not read aloud and is not shown either. */
+.book-html :is([epub\:type~="footnote"], [epub\:type~="rearnote"], [epub\:type~="endnote"], [epub\:type~="pagebreak"]) {
+  display: none;
+}
+
+/* The narration over a book's own markup (HtmlChapter, lib/reader/paint.ts):
+   lightness, never hue or weight - the passages around the spoken line dim,
+   the line itself comes up to full ink. Nothing reflows. */
+::highlight(halo) { color: var(--ink-dim); }
+::highlight(narration) { color: var(--ink); }
+/* The reader's marks: a wash and a rule per colour, as the block reader
+   draws them, without the ruled-in animation a highlight cannot run. */
+::highlight(mark-yellow) { background-color: var(--mark-yellow); }
+::highlight(mark-green) { background-color: var(--mark-green); }
+::highlight(mark-blue) { background-color: var(--mark-blue); }
+::highlight(mark-pink) { background-color: var(--mark-pink); }
+::highlight(mark-purple) { background-color: var(--mark-purple); }
+::highlight(rule-yellow) { text-decoration: underline 2px var(--mark-yellow-line); text-underline-offset: 0.2em; }
+::highlight(rule-green) { text-decoration: underline 2px var(--mark-green-line); text-underline-offset: 0.2em; }
+::highlight(rule-blue) { text-decoration: underline 2px var(--mark-blue-line); text-underline-offset: 0.2em; }
+::highlight(rule-pink) { text-decoration: underline 2px var(--mark-pink-line); text-underline-offset: 0.2em; }
+::highlight(rule-purple) { text-decoration: underline 2px var(--mark-purple-line); text-underline-offset: 0.2em; }
+
+/* ------------------------------------------------------------------
+   Pages (components/reader/Pages.tsx): one chapter in two columns, a
+   spread at a time, between the bar and the foot band. Nothing scrolls;
+   the chapter slides by one spread width per turn.
+   ------------------------------------------------------------------ */
+html[data-reader-view="pages"],
+html[data-reader-view="pages"] body {
+  overflow: hidden;
+}
+html[data-reader-view="pages"] :is([data-front-matter], body > footer, main ~ footer, footer:has(a[href="/terms"])) {
+  display: none;
+}
+[data-pages] {
+  /* The margins setting (readingVars): the gutter, and the room either side. */
+  --pages-gap: var(--reading-pages-gap, 4rem);
+  --pages-side: var(--reading-pages-side, 7rem);
+  position: fixed;
+  top: var(--pages-top, 5.5rem);
+  bottom: var(--pages-bottom, 7rem);
+  left: 50%;
+  translate: -50% 0;
+  /* Two columns of the reader's measure and the gutter, or the room there is. */
+  width: min(calc(100vw - 2 * var(--pages-side)), calc(2 * var(--reading-measure, 68ch) + var(--pages-gap)));
+  max-width: none;
+  overflow: hidden;
+  /* A finger drags a page; nothing in Pages scrolls. */
+  touch-action: none;
+}
+/* The margins turn the page too; nothing there scrolls. */
+html[data-reader-view="pages"] {
+  touch-action: none;
+}
+[data-pages][data-pages-layout="single"] {
+  width: min(calc(100vw - 2 * var(--pages-side)), var(--reading-measure, 68ch));
+}
+[data-pages][data-pages-layout="single"] > section[data-chapter-id][data-current] {
+  column-count: 1;
+}
+[data-pages] > section[data-chapter-id] {
+  display: none;
+}
+[data-pages] > section[data-chapter-id][data-current] {
+  display: block;
+  height: 100%;
+  padding-top: 0;
+  column-count: 2;
+  column-gap: var(--pages-gap);
+  column-fill: auto;
+  content-visibility: visible !important;
+  contain-intrinsic-block-size: none !important;
+  transform: translateX(var(--pages-x, 0px));
+}
+[data-pages][data-turn="slide"] > section[data-current] {
+  transition: transform 460ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-pages][data-turn="slide"] > section[data-current] { transition: none; }
+}
+/* A phone: one page, edge to edge, turned by swipe (Pages.tsx curls it). */
+@media (max-width: 767px) {
+  [data-pages] {
+    --pages-gap: 2rem;
+    /* Above the page number, which sits over the player: the text ends where it begins. */
+    --pages-bottom: calc(var(--float-bottom) + 3rem + 2.5rem);
+  }
+  /* As specific as the single page's own width above, which it must beat. */
+  [data-pages],
+  [data-pages][data-pages-layout] {
+    width: calc(100vw - 2.5rem);
+  }
+  [data-pages] > section[data-chapter-id][data-current] {
+    column-count: 1;
+  }
+  .pages-turn {
+    display: none;
+  }
+}
+/* The pages in flight during a turn: see lib/reader/page-turn.ts. */
+.page-turn {
+  position: fixed;
+  inset: 0;
+  z-index: 15;
+  pointer-events: none;
+  overflow: hidden;
+}
+.page-turn__layer {
+  position: absolute;
+  inset: 0;
+  background: var(--ground);
+  overflow: hidden;
+}
+.page-turn__clear {
+  background: none;
+}
+.page-turn__sheet {
+  position: absolute;
+  inset: 0;
+}
+.page-turn__slice {
+  transform-origin: 0 0;
+  will-change: transform;
+}
+.page-turn__ink {
+  position: absolute;
+  inset: 0;
+}
+/* The page's back: the page's own text, mirrored, faint through thin paper. */
+.page-turn__back > .page-turn__ink {
+  opacity: 0.2;
+}
+/* The shadow the lifted page throws on the page beneath. */
+.page-turn__strip {
+  position: absolute;
+  left: 0;
+  top: -3000px;
+  height: 6000px;
+  transform-origin: 0 3000px;
+  pointer-events: none;
+}
+.page-turn__drop {
+  filter: drop-shadow(0 2px 8px rgb(0 0 0 / calc(0.22 * var(--lift, 1))));
+}
+.page-turn[data-tone="dark"] .page-turn__drop {
+  filter: drop-shadow(0 0 1px rgb(255 255 255 / calc(0.3 * var(--lift, 1)))) drop-shadow(0 2px 10px rgb(0 0 0 / calc(0.5 * var(--lift, 1))));
+}
+.page-turn__cast {
+  width: 110px;
+  background: linear-gradient(90deg, rgb(0 0 0 / 0.16), rgb(0 0 0 / 0.1) 12%, rgb(0 0 0 / 0.045) 35%, rgb(0 0 0 / 0.012) 65%, rgb(0 0 0 / 0));
+}
+.page-turn[data-tone="dark"] .page-turn__cast {
+  background: linear-gradient(90deg, rgb(255 255 255 / 0.22) 0, rgb(0 0 0 / 0.45) 2px, rgb(0 0 0 / 0.2) 14%, rgb(0 0 0 / 0.06) 50%, rgb(0 0 0 / 0));
+}
+/* Nothing taller than a column; headings stay with what follows them. A
+   figure is not capped itself: its caption sits under the picture, so the
+   picture is kept short of the column by room for it, and the caption stays
+   inside the figure instead of spilling over the text that follows (a tall
+   chart from a PDF did exactly that). */
+[data-pages] section[data-current] :is(img, svg) {
+  max-height: calc(100dvh - var(--pages-top, 5.5rem) - var(--pages-bottom, 7rem) - 1rem);
+  object-fit: contain;
+  break-inside: avoid;
+}
+[data-pages] section[data-current] figure {
+  break-inside: avoid;
+}
+[data-pages] section[data-current] figure :is(img, svg) {
+  max-height: calc(100dvh - var(--pages-top, 5.5rem) - var(--pages-bottom, 7rem) - 7rem);
+}
+[data-pages] section[data-current] :is(h1, h2, h3, h4, h5, h6) {
+  break-after: avoid;
+}
+[data-pages] section[data-current] :is(h1, h2, h3, h4) {
+  margin-top: 0;
+}
+/* The turn buttons at the spread's outer edges. */
+.pages-turn {
+  --pages-width: min(
+    calc(100vw - 2 * var(--reading-pages-side, 7rem)),
+    calc(2 * var(--reading-measure, 68ch) + var(--reading-pages-gap, 4rem))
+  );
+}
+/* One page is turned by the finger alone, as on a phone: no buttons. */
+html[data-pages-layout="single"] .pages-turn {
+  display: none;
+}
+.pages-turn[data-side="left"] {
+  left: calc(50% - var(--pages-width) / 2 - 4.25rem);
+}
+.pages-turn[data-side="right"] {
+  right: calc(50% - var(--pages-width) / 2 - 4.25rem);
+}
+
+/* ------------------------------------------------------------------
+   Reader chrome on the column (ReaderChrome, useColumnBox): --col-left and
+   --col-width are the reading column's box (the spread's, in Pages), so a
+   4K window composes like a phone.
+   ------------------------------------------------------------------ */
+.reader-head { left: var(--col-left, 0px); width: var(--col-width, 100%); }
+/* A book whose sections have no titles (a comic) has no chapter to name:
+   the separator would dangle after the book's title. */
+p:has(> * > [data-running-chapter]:empty) > .reader-head-sep { display: none; }
+@media (max-width: 47.99rem) {
+  .reader-head { left: 0; width: 100%; padding-inline: 8rem; }
+}
+.reader-bar-row {
+  left: max(1rem, calc(var(--col-left, 0px) - 1rem));
+  width: min(calc(100% - 2rem), calc(var(--col-width, 100%) + 2rem));
+}
+/* As tall as the player pill (3rem) above its float, and a little more,
+   with a short fade at the top so the last line goes under softly. */
+.reader-foot-band {
+  height: calc(var(--float-bottom) + 3rem + 1.25rem);
+  background: linear-gradient(to top, var(--ground) calc(100% - 1rem), transparent);
+}
+.reader-foot-centre {
+  left: calc(var(--col-left, 0px) + var(--col-width, 100vw) / 2);
+  translate: -50% 0;
+}
+/* The phone's page number, in the gap between the text and the player. */
+.reader-foot-number {
+  left: 50%;
+  translate: -50% 0;
+  bottom: calc(var(--float-bottom) + 3rem + 0.75rem);
+}
+@media (min-width: 48rem) {
+  .reader-foot-number { display: none; }
+}
+/* Phones keep their layout: the indicator would sit on the player. */
+@media (max-width: 47.99rem) {
+  .reader-foot-centre { display: none; }
+}
+/* On a phone the player stops short of the reader's menu button (2.75rem)
+   with a gap, rather than running under it. */
+@media (max-width: 47.99rem) {
+  html[data-reader-page] .m-transport { max-width: calc(100vw - 2rem - 2.75rem - 0.75rem); }
+}
+/* The foot band's right: Back to the narration, on the column's right edge;
+   on a phone, stacked above the menu button. */
+.back-to-narration {
+  right: 1rem;
+  bottom: calc(var(--float-bottom) + 3.5rem);
+}
+@media (min-width: 48rem) {
+  .back-to-narration {
+    right: max(1rem, calc(100vw - var(--col-left, 0px) - var(--col-width, 100vw)));
+    bottom: var(--float-bottom);
+  }
+  /* The foot band's left: the player docks at the column's left edge. */
+  html[data-reader-page] .m-transport {
+    left: max(1rem, var(--col-left, 1rem)) !important;
+    translate: none !important;
+    align-items: flex-start !important;
+  }
+}
+/* A touch screen wide enough for the spread's layout (a phone on its side, a
+   tablet): the number sits beside the menu button, on the player's row, so the
+   text can run a row lower; Back to the narration makes room for it. */
+@media (min-width: 48rem) and (pointer: coarse) {
+  .reader-foot-centre {
+    left: auto;
+    right: calc(1rem + 2.75rem + 0.5rem);
+    translate: none;
+    bottom: calc(var(--float-bottom) + 0.25rem);
+  }
+  html[data-reader-view="pages"] .back-to-narration {
+    right: calc(1rem + 2.75rem + 0.5rem + 7rem);
+  }
+  [data-pages] {
+    --pages-bottom: calc(var(--float-bottom) + 3rem + 1rem);
+  }
+}
+/* The scrubber's track: the reader's ink on a hairline, a round thumb. */
+.page-scrubber {
+  appearance: none;
+  height: 1.5rem;
+  background: transparent;
+  cursor: pointer;
+}
+.page-scrubber::-webkit-slider-runnable-track { height: 2px; background: var(--rule-strong); border-radius: 1px; }
+.page-scrubber::-moz-range-track { height: 2px; background: var(--rule-strong); }
+.page-scrubber::-webkit-slider-thumb {
+  appearance: none; width: 16px; height: 16px; margin-top: -7px;
+  border-radius: 9999px; background: var(--ink); border: 2px solid var(--ground);
+  box-shadow: var(--shadow-float);
+}
+.page-scrubber::-moz-range-thumb { width: 14px; height: 14px; border-radius: 9999px; background: var(--ink); border: 2px solid var(--ground); }
+.page-scrubber:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; border-radius: 4px; }
+
+/* Native dropdowns: the browser's own arrow sat against the right wall.
+   Drawn here instead, inset from the edge, in the select's own colour so
+   it follows every theme. Unlayered, so a field's px-* cannot pull the
+   text back under the arrow; colour and border stay with the utilities. */
+select:not([multiple]):not([size]) {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 2.25rem;
+  background-image:
+    linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position:
+    calc(100% - 1.05rem) 55%,
+    calc(100% - 0.75rem) 55%;
+  background-size: 0.3rem 0.3rem;
+  background-repeat: no-repeat;
+}
+
+/* Liquid Glass, applied. Unlayered, so it outranks the utilities that every
+   one of these elements already carries (bg-ground, border-rule,
+   shadow-float, rounded-control); the components layer's `.glass` is for
+   the few controls built on it directly. One recipe, three weights:
+
+   - a floating surface (a popup, menu, card or sheet): ground warmed
+     toward ink, 60% opaque, blurred, rimmed;
+   - a secondary button (any bordered button): the same glass, capsule;
+   - a prominent button (the ink and the failed fills): the theme's ink
+     or crimson as tinted glass, 86% opaque, because its label has to
+     hold 4.5:1 over whatever it floats above.
+
+   Every colour is a theme token through color-mix(), so the six grounds
+   each get their own glass. */
+.bg-ground.shadow-float:not(.glass):not(.mark-bar),
+dialog.sheet,
+.press:is(button, a).border:is(.border-rule, .border-rule-strong):is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit),
+:is(button, a).border:is(.border-rule, .border-rule-strong).rounded-control:is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit) {
+  --glass-fill: color-mix(in oklab, var(--ink) 6%, var(--ground));
+  --glass-alpha: 60%;
+  border-color: transparent;
+  background:
+    color-mix(in oklab, var(--glass-fill) var(--glass-alpha), transparent);
+  -webkit-backdrop-filter: blur(24px) saturate(1.8) brightness(1.04);
+  backdrop-filter: blur(24px) saturate(1.8) brightness(1.04);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in oklab, var(--ink) 11%, transparent),
+    var(--shadow-float);
+}
+/* Text-dense surfaces (sheets, menus, cards) are 90%, not 60%: set over a
+   busy backdrop, such as a book's cloth band, a 60% body (then 82%) let the
+   colour through under the words. Controls and the light popups keep 60%,
+   where there is little to read. The colour bar (`mark-bar`) is solid, below. */
+.bg-ground.shadow-float:not(.glass):not(.mark-bar),
+dialog.sheet {
+  --glass-alpha: 90%;
+  -webkit-backdrop-filter: blur(30px);
+  backdrop-filter: blur(30px);
+}
+/* A sheet is the largest glass on the screen and sits over the reading
+   column, so it blurs harder to keep the words behind it from showing
+   through as noise. */
+dialog.sheet {
+  -webkit-backdrop-filter: blur(34px);
+  backdrop-filter: blur(34px);
+}
+/* The highlight colour bar is solid, not glass. Over the page its 60% body
+   matched the ground, so it had no edge, and the text showing through made
+   the swatches read as noise. Its edge is an ink hairline and a shadow;
+   the ground is lifted a touch so the bar reads as a surface on both
+   grounds. Its swatches are the colours they mark with, so the bar keeps
+   nothing of the page under them. */
+.mark-bar {
+  background: color-mix(in oklab, var(--ground) 94%, white);
+  border: 1px solid color-mix(in oklab, var(--ink) 20%, transparent);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.12), 0 14px 36px -14px rgb(0 0 0 / 0.5);
+}
+/* Buttons carry a lighter shadow than a popup: they sit on a page, not
+   over it. */
+.press:is(button, a).border:is(.border-rule, .border-rule-strong):is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit),
+:is(button, a).border:is(.border-rule, .border-rule-strong).rounded-control:is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit) {
+  -webkit-backdrop-filter: blur(18px) saturate(1.6);
+  backdrop-filter: blur(18px) saturate(1.6);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in oklab, var(--ink) 11%, transparent),
+    0 1px 3px rgb(0 0 0 / 0.1);
+}
+@media (hover: hover) {
+  .press:is(button, a).border:is(.border-rule, .border-rule-strong):is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit):not(:disabled):hover,
+  :is(button, a).border:is(.border-rule, .border-rule-strong).rounded-control:is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit):not(:disabled):hover {
+    --glass-alpha: 78%;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .bg-ground.shadow-float:not(.glass),
+  dialog.sheet,
+  .press:is(button, a).border:is(.border-rule, .border-rule-strong):not(.glass):not(.lit) {
+    --glass-alpha: 100%;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .bg-ground.shadow-float:not(.glass),
+  dialog.sheet,
+  .press:is(button, a).border:is(.border-rule, .border-rule-strong):not(.glass):not(.lit) {
+    --glass-alpha: 94%;
+  }
+}
+
+/* Inside glass, nothing is lighter than the glass. A row, field or button
+   that sits in a sheet or a popup is a faint tint of the theme's ink over
+   it (7%, 12% on hover), not a second sheet of ground: on the light grounds
+   a ground-coloured row or a glass button over a dimmed glass drawer read
+   as white boxes on grey. */
+:is(dialog.sheet, .bg-ground.shadow-float:not(.glass)) .bg-ground:not(.shadow-float):not(.glass):not(dialog):not(.bg-ink) {
+  background-color: color-mix(in oklab, var(--ink) 5%, transparent);
+}
+:is(dialog.sheet, .bg-ground.shadow-float:not(.glass)) :is(.press:is(button, a).border:is(.border-rule, .border-rule-strong):is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit), :is(button, a).border:is(.border-rule, .border-rule-strong).rounded-control:is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit)) {
+  --glass-fill: var(--ink);
+  --glass-alpha: 7%;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--ink) 10%, transparent);
+}
+@media (hover: hover) {
+  :is(dialog.sheet, .bg-ground.shadow-float:not(.glass)) :is(.press:is(button, a).border:is(.border-rule, .border-rule-strong):is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit), :is(button, a).border:is(.border-rule, .border-rule-strong).rounded-control:is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit)):not(:disabled):hover {
+    --glass-alpha: 13%;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  :is(dialog.sheet, .bg-ground.shadow-float:not(.glass)) :is(.press:is(button, a).border:is(.border-rule, .border-rule-strong):is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit), :is(button, a).border:is(.border-rule, .border-rule-strong).rounded-control:is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit)) {
+    --glass-alpha: 9%;
+  }
+}
+
+/* Every button is a capsule; a square one (an icon button) is a circle. */
+:is(button, a, summary).rounded-control:is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12, .h-14),
+.press:is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12, .h-14) {
+  border-radius: var(--radius-pill);
+}
+/* Single-line fields match the buttons beside them. */
+:is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select).rounded-control:is(.h-8, .h-9, .h-10) {
+  border-radius: var(--radius-pill);
+}
+
+/* The prominent buttons: the theme's ink, or crimson for a destructive
+   one, as tinted glass. */
+.press:is(button, a):is(.bg-ink, .bg-failed):is(.h-7, .h-8, .h-9, .h-10, .h-11, .h-12):not(.glass):not(.lit) {
+  background:
+    color-mix(in oklab, var(--tint, var(--ink)) 86%, transparent);
+  -webkit-backdrop-filter: blur(16px) saturate(1.6);
+  backdrop-filter: blur(16px) saturate(1.6);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in oklab, var(--tint, var(--ink)) 70%, var(--ground)),
+    0 1px 3px rgb(0 0 0 / 0.2);
+}
+.press:is(button, a).bg-failed:not(.glass):not(.lit) {
+  --tint: var(--series-failed);
+}
+
+/* A blur inside a blurred surface sees only that surface, so it does nothing
+   and costs a layer: nested glass and prominent buttons skip it. */
+:is(dialog.sheet, .bg-ground.shadow-float:not(.glass), .glass) :is(.glass, .press.bg-ink, .press.bg-failed) {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}

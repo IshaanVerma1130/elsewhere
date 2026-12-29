@@ -1,0 +1,112 @@
+# docker compose up -d
+#
+# Starts the app and its database. Nothing has to be configured first; what
+# can be is in .env.example.
+name: elsewhere
+
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    # Requests already running (a book upload) finish before a restart.
+    stop_grace_period: 60s
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgres://postgres:${POSTGRES_PASSWORD:-postgres}@postgres:5432/audiobook
+      LOCAL_STORAGE_DIR: /data/storage
+      LOG_DIR: /data/logs
+    volumes:
+      - storage:/data/storage
+      - logs:/data/logs
+    ports:
+      # This computer only. Docker's rules bypass ufw, so opening it wider is
+      # a setting you make: see APP_PORT in .env.example.
+      - "${APP_PORT:-127.0.0.1:3000}:3000"
+
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: audiobook
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    ports:
+      # For development (npm run dev), on this computer only.
+      - "${POSTGRES_PORT:-127.0.0.1:5432}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d audiobook"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # Optional: your own copy of Project Gutenberg's catalogue, so the Store
+  # does not depend on gutendex.com. COMPOSE_PROFILES=store turns the three
+  # services below on (docs/self-hosting.md). None is reachable from outside.
+  gutendex-db:
+    profiles: ["store"]
+    image: postgres:17-alpine
+    restart: unless-stopped
+    command: ["postgres", "-c", "shared_buffers=128MB", "-c", "work_mem=8MB", "-c", "maintenance_work_mem=64MB"]
+    environment:
+      POSTGRES_USER: gutendex
+      POSTGRES_PASSWORD: gutendex
+      POSTGRES_DB: gutendex
+    volumes:
+      - gutendex-db:/var/lib/postgresql/data
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gutendex -d gutendex"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  gutendex: &gutendex
+    profiles: ["store"]
+    build: docker/gutendex
+    image: elsewhere-gutendex
+    restart: unless-stopped
+    init: true
+    depends_on:
+      gutendex-db:
+        condition: service_healthy
+    environment:
+      DATABASE_HOST: gutendex-db
+      DATABASE_PORT: "5432"
+      DATABASE_NAME: gutendex
+      DATABASE_USER: gutendex
+      DATABASE_PASSWORD: gutendex
+      POSTGRES_ADMIN_USER: gutendex
+      POSTGRES_ADMIN_PASSWORD: gutendex
+    volumes:
+      - gutendex-files:/app/catalog_files
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/', timeout=4)"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  # Imports the catalogue the first time, then refreshes it at night.
+  gutendex-catalog:
+    <<: *gutendex
+    command: ["refresh.sh"]
+    depends_on:
+      gutendex:
+        condition: service_started
+    mem_limit: 1536m
+    healthcheck:
+      disable: true
+
+volumes:
+  postgres:
+  storage:
+  logs:
+  gutendex-db:
+  gutendex-files:

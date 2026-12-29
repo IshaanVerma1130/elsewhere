@@ -1,0 +1,89 @@
+{
+  "speed": {
+    "label": "Playback speed",
+    "custom": "Custom",
+    "customValue": "Custom ({speed})",
+    "slower": "Slower",
+    "faster": "Faster",
+    "done": "Done"
+  },
+  "scrubber": {
+    "seek": "Seek",
+    "valueText": "{at} of {length} in this chapter"
+  },
+  "audition": {
+    "preview": "Preview",
+    "stop": "Stop",
+    "previewVoice": "Preview {voiceName}",
+    "stopSample": "Stop the sample",
+    "hearSample": "Hear a sample of {voiceName}"
+  },
+  "voice": {
+    "label": "Voice",
+    "groups": {
+      "gpuVoices": "GPU voices · Supertonic",
+      "premium": "Premium · listen only",
+      "retired": "Retired · listen only",
+      "severalSpeakers": "{accent} · several speakers",
+      "voices": "Voices"
+    },
+    "compute": {
+      "cpu": "Generated on your processor",
+      "gpu": "Generated on your graphics card"
+    }
+  },
+  "finish": {
+    "title": "Finished",
+    "narrationLength": "Narration length",
+    "voice": "Voice",
+    "marks": "Marks",
+    "finished": "Finished",
+    "backToLibrary": "Back to Library",
+    "exportM4b": "Export M4B",
+    "downloadNotes": "Download notes"
+  },
+  "sleep": {
+    "minutesShort": "{minutes}m",
+    "endOfChapter": "End of chapter",
+    "on": "Sleep timer, on",
+    "set": "Set a sleep timer",
+    "stopsAtChapter": "Stops at the end of this chapter",
+    "stopsIn": "Stops in {time}",
+    "idle": "Sleep",
+    "menu": "Sleep timer",
+    "heading": "Stop playing",
+    "inMinutes": "{minutes, plural, one {In # minute} other {In # minutes}}",
+    "turnOff": "Turn off"
+  },
+  "nowPlaying": "Now playing",
+  "bar": {
+    "making": "Making audio · {percent}%",
+    "minutesLeft": "{minutes} min left",
+    "blocked": "Another tab of this app needs to finish updating. Close it, then reload.",
+    "unavailable": "This browser cannot store audio. Try a normal window, or allow this site to store data.",
+    "checking": "Checking this browser for audio",
+    "listenToBook": "Listen to this book",
+    "noAudio": "No audio yet for this voice.",
+    "listenWithSound": "Listen with sound",
+    "listen": "Listen",
+    "pause": "Pause",
+    "play": "Play",
+    "pauseTip": "Pause · Space",
+    "playTip": "Play · Space",
+    "player": "Player",
+    "closeControls": "Close player controls",
+    "chapterOf": "Chapter {number} of {total}",
+    "previousChapter": "Previous chapter",
+    "previousChapterTip": "Previous chapter · [",
+    "previousSentence": "Previous sentence",
+    "previousSentenceTip": "Previous sentence · ←",
+    "nextSentence": "Next sentence",
+    "nextSentenceUnmade": "Next sentence (not made yet)",
+    "nextSentenceTip": "Next sentence · →",
+    "notMadeYet": "Not made yet",
+    "nextChapter": "Next chapter",
+    "nextChapterTip": "Next chapter · ]",
+    "audioSettings": "Audio settings",
+    "showControls": "Show player controls"
+  }
+}

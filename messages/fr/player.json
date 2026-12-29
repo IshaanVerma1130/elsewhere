@@ -1,0 +1,89 @@
+{
+  "speed": {
+    "label": "Vitesse de lecture",
+    "custom": "Personnalisée",
+    "customValue": "Personnalisée ({speed})",
+    "slower": "Plus lent",
+    "faster": "Plus rapide",
+    "done": "OK"
+  },
+  "scrubber": {
+    "seek": "Aller à",
+    "valueText": "{at} sur {length} dans ce chapitre"
+  },
+  "audition": {
+    "preview": "Écouter",
+    "stop": "Arrêter",
+    "previewVoice": "Écouter {voiceName}",
+    "stopSample": "Arrêter l’extrait",
+    "hearSample": "Écouter un extrait de {voiceName}"
+  },
+  "voice": {
+    "label": "Voix",
+    "groups": {
+      "gpuVoices": "Voix GPU · Supertonic",
+      "premium": "Premium · écoute seulement",
+      "retired": "Retirées · écoute seule",
+      "severalSpeakers": "{accent} · plusieurs locuteurs",
+      "voices": "Voix"
+    },
+    "compute": {
+      "cpu": "Générée sur votre processeur",
+      "gpu": "Générée sur votre carte graphique"
+    }
+  },
+  "finish": {
+    "title": "Terminé",
+    "narrationLength": "Durée de la lecture à voix haute",
+    "voice": "Voix",
+    "marks": "Marques",
+    "finished": "Terminé",
+    "backToLibrary": "Retour à la bibliothèque",
+    "exportM4b": "Exporter en M4B",
+    "downloadNotes": "Télécharger les notes"
+  },
+  "sleep": {
+    "minutesShort": "{minutes} min",
+    "endOfChapter": "Fin du chapitre",
+    "on": "Minuterie de sommeil activée",
+    "set": "Régler une minuterie de sommeil",
+    "stopsAtChapter": "S’arrête à la fin de ce chapitre",
+    "stopsIn": "S’arrête dans {time}",
+    "idle": "Sommeil",
+    "menu": "Minuterie de sommeil",
+    "heading": "Arrêter la lecture",
+    "inMinutes": "{minutes, plural, one {Dans # minute} other {Dans # minutes}}",
+    "turnOff": "Désactiver"
+  },
+  "nowPlaying": "En cours de lecture",
+  "bar": {
+    "making": "Génération de l’audio · {percent} %",
+    "minutesLeft": "{minutes} min restantes",
+    "blocked": "Un autre onglet de cette application doit finir sa mise à jour. Fermez-le, puis rechargez la page.",
+    "unavailable": "Ce navigateur ne peut pas stocker l’audio. Essayez une fenêtre normale, ou autorisez ce site à stocker des données.",
+    "checking": "Vérification de l’audio dans ce navigateur",
+    "listenToBook": "Écouter ce livre",
+    "noAudio": "Pas encore d’audio pour cette voix.",
+    "listenWithSound": "Écouter avec le son",
+    "listen": "Écouter",
+    "pause": "Pause",
+    "play": "Lecture",
+    "pauseTip": "Pause · Space",
+    "playTip": "Lecture · Space",
+    "player": "Lecteur",
+    "closeControls": "Fermer les commandes du lecteur",
+    "chapterOf": "Chapitre {number} sur {total}",
+    "previousChapter": "Chapitre précédent",
+    "previousChapterTip": "Chapitre précédent · [",
+    "previousSentence": "Phrase précédente",
+    "previousSentenceTip": "Phrase précédente · ←",
+    "nextSentence": "Phrase suivante",
+    "nextSentenceUnmade": "Phrase suivante (pas encore générée)",
+    "nextSentenceTip": "Phrase suivante · →",
+    "notMadeYet": "Pas encore générée",
+    "nextChapter": "Chapitre suivant",
+    "nextChapterTip": "Chapitre suivant · ]",
+    "audioSettings": "Réglages audio",
+    "showControls": "Afficher les commandes du lecteur"
+  }
+}

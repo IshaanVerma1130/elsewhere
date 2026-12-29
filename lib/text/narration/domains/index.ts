@@ -1,0 +1,1 @@
+export { tradingDomain } from './trading'

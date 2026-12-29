@@ -1,0 +1,23 @@
+{
+  "page": {
+    "title": "Konto"
+  },
+  "password": {
+    "title": "Passwort",
+    "body": "Wenn Sie es ändern, werden Sie überall sonst abgemeldet.",
+    "current": "Aktuelles Passwort",
+    "next": "Neues Passwort",
+    "submit": "Passwort ändern",
+    "working": "Wird geändert…",
+    "result": {
+      "ok": "Passwort geändert.",
+      "wrongPassword": "Das aktuelle Passwort stimmt nicht.",
+      "passwordLength": "Ein Passwort braucht mindestens {min} Zeichen.",
+      "rateLimited": "Zu viele Versuche. Warten Sie ein paar Minuten und versuchen Sie es dann erneut."
+    }
+  },
+  "session": {
+    "title": "Sitzung",
+    "body": "Audio, das auf diesem Gerät erzeugt wurde, bleibt nach dem Abmelden in diesem Browser. Sie erreichen es wieder, wenn Sie sich im selben Browser erneut anmelden."
+  }
+}

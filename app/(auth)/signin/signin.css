@@ -1,0 +1,101 @@
+/* The sign-in page: cloth on one side, the way in on the other. Scoped under .lp, so nothing reaches the reader. */
+.lp {
+  /* The app's own tokens (app/globals.css). Only the house binding and foil are set here. */
+  --paper: var(--ground);
+  --paper-sunk: var(--ground-sunk);
+  --lp-font-display: var(--font-literata);
+  --lp-font-sans: var(--font-literata);
+  --accent: light-dark(#24493a, #c4bfb6);
+  --cloth: light-dark(#24493a, #34312e);
+  --on-cloth: #f7f3ea;
+  --foil: #d9b867;
+  --foil-text: #f0dba3;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  font-optical-sizing: auto;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--lp-font-sans), system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: clip;
+  isolation: isolate;
+  -webkit-font-smoothing: antialiased;
+}
+.lp *, .lp *::before, .lp *::after { box-sizing: border-box; }
+.lp :where(a) { color: inherit; text-decoration: none; }
+.lp :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.lp h1, .lp h2, .lp h3 { font-family: var(--lp-font-display), Georgia, serif; font-weight: 500; margin: 0; letter-spacing: -0.025em; text-wrap: balance; }
+.lp p { margin: 0; text-wrap: pretty; }
+.lp-h2 { font-size: clamp(2.25rem, 5.4vw, 4rem); line-height: 1; }
+
+/* Buttons: Liquid Glass, the same material as the app's: the
+   page's own paper warmed toward its ink at 60%, blurred and brightened,
+   an ink hairline in place of a rim, and a soft contact shadow. No bright
+   top edge or gel. The prominent button (ink) is 86% so their
+   labels hold 4.5:1. A section on cloth sets --a to a white veil. */
+.lp-btn { --a: color-mix(in oklab, color-mix(in oklab, var(--ink) 6%, var(--paper)) 60%, transparent); --txt: var(--ink);
+  position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 600 15px/20px var(--lp-font-sans), system-ui, sans-serif; letter-spacing: 0.005em; border: 0; border-radius: 999px; padding: 15px 30px; cursor: pointer; color: var(--txt);
+  background: var(--a);
+  -webkit-backdrop-filter: blur(24px) saturate(1.8) brightness(1.04); backdrop-filter: blur(24px) saturate(1.8) brightness(1.04);
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--txt) 14%, transparent), 0 14px 26px -14px rgb(28 24 20 / 0.4);
+  transition: transform 0.45s var(--ease-out), box-shadow 0.45s var(--ease-out), filter 0.3s; }
+.lp-btn::before { content: none; }
+.lp-btn:hover { transform: translateY(-1px); filter: brightness(1.05); }
+.lp-btn:active { transform: translateY(1px) scale(0.985); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--txt) 14%, transparent), 0 6px 14px -10px rgb(28 24 20 / 0.4); }
+@media (prefers-reduced-transparency: reduce) { .lp-btn { -webkit-backdrop-filter: none; backdrop-filter: none; } }
+.lp-btn.ink { --a: color-mix(in oklab, var(--ink) 86%, transparent); --txt: var(--ground); }
+
+@media (prefers-reduced-motion: reduce) {
+  .lp *, .lp *::before, .lp *::after { animation: none !important; transition-duration: 0.01ms !important; }
+}
+@media (max-width: 600px) {
+  .lp h1, .lp h2 { letter-spacing: -0.015em; }
+  .lp-h2 { font-size: clamp(2rem, 9.4vw, 2.5rem); line-height: 1.04; }
+}
+
+.lp .si { min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 960px) { .lp .si { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); } }
+.lp .si-art { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; padding: 28px 28px 40px; color: var(--on-cloth); background: radial-gradient(70% 70% at 40% 40%, color-mix(in oklab, var(--cloth) 82%, white) 0%, var(--cloth) 48%, color-mix(in oklab, var(--cloth) 38%, black) 100%); }
+@media (min-width: 960px) { .lp .si-art { padding: 40px 56px 56px; } }
+.lp .si-art::before { content: ''; position: absolute; inset: 14px; z-index: -1; border: 1.5px solid var(--foil); border-radius: 14px; opacity: 0.75; pointer-events: none; }
+.lp .si-stars { position: absolute; inset: 0; z-index: -2; background-image: radial-gradient(1.5px 1.5px at 12% 20%, #f3ead2, transparent), radial-gradient(1px 1px at 30% 70%, #f3ead2, transparent), radial-gradient(1.5px 1.5px at 55% 15%, #f3ead2, transparent), radial-gradient(1px 1px at 72% 55%, #f3ead2, transparent), radial-gradient(1.5px 1.5px at 88% 28%, #f3ead2, transparent), radial-gradient(1px 1px at 42% 90%, #f3ead2, transparent), radial-gradient(1px 1px at 93% 82%, #f3ead2, transparent); opacity: 0.7; }
+.lp .si-brand { position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 10px; align-self: flex-start; font: 500 21px/1 var(--lp-font-display), Georgia, serif; letter-spacing: -0.02em; }
+.lp .si-shelf { position: relative; flex: 1; min-height: 120px; display: none; }
+@media (min-width: 640px) { .lp .si-shelf { display: block; min-height: 260px; } }
+.lp .si-bk { position: absolute; left: var(--x); top: var(--y); width: calc(clamp(96px, 11vw, 150px) * var(--s)); aspect-ratio: 2 / 3; translate: -50% -50%; rotate: var(--r); animation: sifloat var(--t) ease-in-out var(--dl) infinite alternate; }
+.lp .si-cv { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; padding: 9%; border-radius: 2px 6px 6px 2px; background: var(--c); color: #f3ead2; container-type: inline-size; box-shadow: 3px 3px 0 #e2d6b8, 5px 5px 0 #cdbd99, 0 18px 28px -10px rgb(0 0 0 / 0.55), inset 0 0 0 1px rgb(212 175 90 / 0.55); }
+.lp .si-cv::before { content: ''; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(115deg, rgb(255 255 255 / 0.22), transparent 38%, rgb(0 0 0 / 0.28)); }
+.lp .si-cv i { position: absolute; inset: 6cqw; border: 1px solid rgb(212 175 90 / 0.7); }
+.lp .si-cv b { position: relative; font: 500 15cqw/1.05 var(--lp-font-display), Georgia, serif; color: var(--foil-text); text-wrap: balance; }
+.lp .si-cv span { position: relative; margin-top: 7cqw; font: 600 6.5cqw/1.1 var(--lp-font-sans), system-ui, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.85; }
+@keyframes sifloat { from { transform: translateY(-8px) rotate(-1.5deg); } to { transform: translateY(8px) rotate(1.5deg); } }
+.lp .si-say { position: relative; z-index: 2; }
+.lp .si-say h1 { font-size: clamp(2.4rem, 5.2vw, 4.25rem); line-height: 0.98; color: var(--foil); max-width: 11em; }
+.lp .si-say ul { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 10px; font-size: 1.0625rem; }
+.lp .si-say li { display: flex; gap: 12px; align-items: baseline; }
+.lp .si-say li::before { content: ''; flex: none; width: 8px; height: 8px; translate: 0 -1px; border-radius: 50%; background: var(--foil); }
+.lp .si-form { display: grid; place-items: center; padding: clamp(32px, 6vw, 72px) 20px; background: var(--paper); }
+.lp .si-card { width: 100%; max-width: 26rem; }
+.lp .si-card h2 { font-size: clamp(2rem, 3.6vw, 2.75rem); line-height: 1.05; }
+.lp .si-card p { color: var(--ink-soft); }
+.lp .si-card form { margin-top: 28px; }
+.lp .si-card .lp-btn { width: 100%; padding: 16px 24px; }
+.lp .si-fine { margin-top: 20px; font-size: 14px; line-height: 1.5; color: var(--ink-faint); }
+.lp .si-fine a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.lp .si-alert { margin-top: 18px; padding: 14px 18px; border-radius: var(--radius-float); background: var(--ground-sunk); border: 1px solid var(--rule); color: var(--ink); font-size: 15px; line-height: 1.5; }
+.lp .si-note { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--rule); font-size: 14px; line-height: 1.5; color: var(--ink-faint); }
+
+.lp .si-field { display: block; margin-bottom: 16px; }
+.lp .si-field span { display: block; margin-bottom: 6px; font: 600 14px/20px var(--lp-font-sans), Georgia, serif; }
+.lp .si-field input { width: 100%; height: 48px; padding: 0 14px; border: 1px solid var(--field-edge); border-radius: var(--radius-control); background: var(--paper); color: var(--ink); font: 400 16px/1.4 var(--lp-font-sans), Georgia, serif; }
+.lp .si-field small { display: block; margin-top: 6px; font-size: 13px; color: var(--ink-faint); }
+.lp .si-theme { position: absolute; top: 20px; right: 20px; }
+.lp .si-form { position: relative; }
+
+.lp-theme { flex: none; display: inline-grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 50%; background: transparent; color: var(--ink-soft); cursor: pointer; transition: background 0.3s, color 0.3s; }
+.lp-theme:hover { background: var(--paper-sunk, var(--ground-sunk)); color: var(--ink); }
+.lp-theme svg { width: 18px; height: 18px; }

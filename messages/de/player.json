@@ -1,0 +1,89 @@
+{
+  "speed": {
+    "label": "Wiedergabegeschwindigkeit",
+    "custom": "Benutzerdefiniert",
+    "customValue": "Benutzerdefiniert ({speed})",
+    "slower": "Langsamer",
+    "faster": "Schneller",
+    "done": "Fertig"
+  },
+  "scrubber": {
+    "seek": "Suchen",
+    "valueText": "{at} von {length} in diesem Kapitel"
+  },
+  "audition": {
+    "preview": "Vorhören",
+    "stop": "Stopp",
+    "previewVoice": "{voiceName} vorhören",
+    "stopSample": "Probe anhalten",
+    "hearSample": "Eine Probe von {voiceName} anhören"
+  },
+  "voice": {
+    "label": "Stimme",
+    "groups": {
+      "gpuVoices": "GPU-Stimmen · Supertonic",
+      "premium": "Premium · nur zum Anhören",
+      "retired": "Eingestellt · nur anhören",
+      "severalSpeakers": "{accent} · mehrere Sprecher",
+      "voices": "Stimmen"
+    },
+    "compute": {
+      "cpu": "Wird auf Ihrem Prozessor erzeugt",
+      "gpu": "Wird auf Ihrer Grafikkarte erzeugt"
+    }
+  },
+  "finish": {
+    "title": "Fertig",
+    "narrationLength": "Dauer des Vorlesens",
+    "voice": "Stimme",
+    "marks": "Markierungen",
+    "finished": "Fertig",
+    "backToLibrary": "Zurück zur Bibliothek",
+    "exportM4b": "M4B exportieren",
+    "downloadNotes": "Notizen herunterladen"
+  },
+  "sleep": {
+    "minutesShort": "{minutes} Min.",
+    "endOfChapter": "Ende des Kapitels",
+    "on": "Schlaftimer an",
+    "set": "Schlaftimer einstellen",
+    "stopsAtChapter": "Hält am Ende dieses Kapitels an",
+    "stopsIn": "Hält in {time} an",
+    "idle": "Schlaf",
+    "menu": "Schlaftimer",
+    "heading": "Wiedergabe beenden",
+    "inMinutes": "{minutes, plural, one {In # Minute} other {In # Minuten}}",
+    "turnOff": "Ausschalten"
+  },
+  "nowPlaying": "Wird gerade abgespielt",
+  "bar": {
+    "making": "Audio wird erzeugt · {percent}%",
+    "minutesLeft": "{minutes} Min. übrig",
+    "blocked": "Ein anderer Tab dieser App muss die Aktualisierung abschließen. Schließen Sie ihn und laden Sie dann neu.",
+    "unavailable": "Dieser Browser kann kein Audio speichern. Versuchen Sie ein normales Fenster, oder erlauben Sie dieser Seite, Daten zu speichern.",
+    "checking": "Dieser Browser wird auf Audio geprüft",
+    "listenToBook": "Dieses Buch anhören",
+    "noAudio": "Für diese Stimme gibt es noch kein Audio.",
+    "listenWithSound": "Mit Ton anhören",
+    "listen": "Anhören",
+    "pause": "Pause",
+    "play": "Abspielen",
+    "pauseTip": "Pause · Space",
+    "playTip": "Abspielen · Space",
+    "player": "Player",
+    "closeControls": "Player-Steuerung schließen",
+    "chapterOf": "Kapitel {number} von {total}",
+    "previousChapter": "Vorheriges Kapitel",
+    "previousChapterTip": "Vorheriges Kapitel · [",
+    "previousSentence": "Vorheriger Satz",
+    "previousSentenceTip": "Vorheriger Satz · ←",
+    "nextSentence": "Nächster Satz",
+    "nextSentenceUnmade": "Nächster Satz (noch nicht erzeugt)",
+    "nextSentenceTip": "Nächster Satz · →",
+    "notMadeYet": "Noch nicht erzeugt",
+    "nextChapter": "Nächstes Kapitel",
+    "nextChapterTip": "Nächstes Kapitel · ]",
+    "audioSettings": "Audioeinstellungen",
+    "showControls": "Player-Steuerung anzeigen"
+  }
+}

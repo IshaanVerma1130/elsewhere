@@ -1,0 +1,192 @@
+{
+  "listenFromHere": "Escuchar desde aquí",
+  "colours": {
+    "yellow": "Amarillo",
+    "green": "Verde",
+    "blue": "Azul",
+    "pink": "Rosa",
+    "purple": "Morado"
+  },
+  "frontMatter": {
+    "title": "Páginas iniciales",
+    "notNarrated": "Estas páginas no se leen en voz alta.",
+    "narrateFrom": "Narrar desde aquí",
+    "narrateFailed": "No se pudo cambiar dónde empieza la narración. Inténtalo de nuevo.",
+    "narrateBusy": "Se está creando audio. Espera a que termine."
+  },
+  "narrationRail": {
+    "currentLine": "Línea actual"
+  },
+  "bookNote": {
+    "label": "Nota {label}"
+  },
+  "formatNote": {
+    "pdf": "PDF. El texto se leyó del diseño de la página, así que un título, una nota al pie o una página de dos columnas pueden quedar en el lugar equivocado.",
+    "comic": "Un cómic: sus páginas son imágenes, así que aquí se lee, pero no se lee en voz alta."
+  },
+  "noteAnchor": {
+    "label": "Nota: {preview}"
+  },
+  "playFromHere": {
+    "label": "Reproducir desde aquí"
+  },
+  "bookmarkButton": {
+    "added": "Con marcador",
+    "removed": "Marcador quitado",
+    "noText": "No hay texto en esta página para marcar",
+    "failed": "No se pudo guardar el marcador",
+    "remove": "Quitar marcador",
+    "add": "Añadir marcador a esta página"
+  },
+  "marksIndex": {
+    "noAudio": "Algunos de estos pasajes no tienen audio en este dispositivo, así que aquí no se pueden escuchar.",
+    "filter": "Filtrar notas",
+    "all": "Todas: {count}",
+    "jump": "Ir a él",
+    "kindChip": {
+      "highlight": "Subrayados {count}",
+      "underline": "Con línea {count}"
+    },
+    "colourChip": {
+      "yellow": "Amarillo {count}",
+      "green": "Verde {count}",
+      "blue": "Azul {count}",
+      "pink": "Rosa {count}",
+      "purple": "Morado {count}"
+    }
+  },
+  "chapterNav": {
+    "contents": "Índice",
+    "narrationHere": "La lectura en voz alta está aquí",
+    "voicing": {
+      "none": "Sin lectura en voz alta",
+      "partial": "Con lectura en voz alta parcial, {done} de {total} pasajes",
+      "ready": "Con lectura en voz alta"
+    }
+  },
+  "markPopover": {
+    "editMark": "Editar marca",
+    "markPassage": "Marcar este pasaje",
+    "highlight": "Subrayar",
+    "removeHighlight": "Quitar subrayado",
+    "underline": "Subrayar con línea",
+    "removeUnderline": "Quitar línea",
+    "editNote": "Editar nota",
+    "addNote": "Añadir una nota",
+    "removeMark": "Quitar marca",
+    "remove": "Quitar",
+    "close": "Cerrar",
+    "note": "Nota",
+    "notePlaceholder": "¿Qué querías recordar?",
+    "saveNote": "Guardar nota"
+  },
+  "highlight": {
+    "noteTitle": "Nota sobre este pasaje",
+    "passageQuote": "“{words}”",
+    "noAudio": "Este pasaje todavía no tiene audio",
+    "backToNarration": "Volver a la lectura en voz alta"
+  },
+  "bookmarks": {
+    "today": "Hoy",
+    "title": "Marcadores",
+    "titleCount": "Marcadores · {count}",
+    "emptyTitle": "Todavía no hay marcadores",
+    "emptyBody": "Pulsa el botón de marcador para señalar la página en la que estás, tantas como quieras. Se reúnen aquí, en el orden del libro.",
+    "remove": "Quitar marcador: {label}"
+  },
+  "notes": {
+    "title": "Notas y subrayados",
+    "titleCount": "Notas y subrayados · {count}",
+    "emptyTitle": "Todavía no hay nada marcado",
+    "emptyBody": "Selecciona cualquier palabra del libro para subrayarla, ponerle una línea o escribir una nota a su lado. Todo lo que marques se reúne aquí.",
+    "preparing": "Preparando…",
+    "download": "Descargar notas",
+    "failed": "No se pudieron guardar las notas. Inténtalo de nuevo o elige Markdown."
+  },
+  "contents": {
+    "title": "Índice",
+    "openingPages": "Páginas iniciales",
+    "through": "{percent}% leído"
+  },
+  "pageIndicator": {
+    "goTo": "Ir a la página",
+    "label": "Página {page} de {total}",
+    "valueTextIn": "Página {page} de {total}, {chapter}",
+    "ofTotal": "{page} de {total}",
+    "release": "Suelta para ir allí",
+    "printed": "Página impresa",
+    "printedPlaceholder": "p. ej. 47",
+    "noSuchPage": "No hay página «{label}» en este libro."
+  },
+  "chrome": {
+    "bar": "Lector",
+    "library": "Biblioteca",
+    "contents": "Índice",
+    "notes": "Notas",
+    "notesCount": "Notas, {count}",
+    "bookmarks": "Marcadores",
+    "bookmarksCount": "Marcadores, {count}",
+    "themesSettings": "Temas y ajustes",
+    "audio": "Audio",
+    "menuList": "Menú del lector",
+    "contentsPercent": "· {percent}%",
+    "menu": "Menú",
+    "closeMenu": "Cerrar menú"
+  },
+  "settings": {
+    "themesTitle": "Temas y ajustes",
+    "customise": "Personalizar",
+    "smaller": "Texto más pequeño",
+    "larger": "Texto más grande",
+    "theme": "Tema",
+    "view": "Vista",
+    "scroll": "Desplazamiento",
+    "page": "Página",
+    "spread": "Doble página",
+    "pages": "Páginas",
+    "formatting": "Formato",
+    "backToThemes": "Volver a los temas",
+    "themes": "Temas",
+    "text": "Texto",
+    "font": "Tipo de letra",
+    "bold": "Texto en negrita",
+    "layout": "Diseño",
+    "lineSpacing": "Interlineado",
+    "leading": {
+      "tight": "Ajustado",
+      "standard": "Normal",
+      "loose": "Amplio"
+    },
+    "margins": "Márgenes",
+    "margin": {
+      "narrow": "Estrechos",
+      "standard": "Normales",
+      "wide": "Anchos"
+    },
+    "justify": "Justificar texto",
+    "listening": "Escucha",
+    "highlightWord": "Resaltar la palabra que se lee",
+    "keyboard": "Teclado",
+    "shortcut": {
+      "playPause": "Reproducir o pausar",
+      "sentence": "Frase anterior o siguiente",
+      "chapter": "Capítulo anterior o siguiente",
+      "menu": "Mostrar el menú",
+      "page": "Página anterior o siguiente"
+    },
+    "reset": "Restablecer valores predeterminados",
+    "saveFailed": "No se pudo guardar. Tu ajuste anterior se ha restaurado."
+  },
+  "imageZoom": {
+    "in": "Acercar",
+    "out": "Alejar",
+    "reset": "Restablecer zoom"
+  },
+  "pages": {
+    "previous": "Página anterior",
+    "next": "Página siguiente"
+  },
+  "pane": {
+    "empty": "Este libro todavía no tiene texto que mostrar."
+  }
+}

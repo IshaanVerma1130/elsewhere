@@ -1,0 +1,40 @@
+{
+  "notesFormat": "Format der Notizen",
+  "needAudio": "Erzeugen Sie zuerst Audio",
+  "needNotes": "Noch keine Notizen",
+  "option": {
+    "m4b": {
+      "title": "M4B-Hörbuch",
+      "detail": "Eine Datei mit Kapitelmarken."
+    },
+    "notes": {
+      "title": "Notizen",
+      "detail": "Jede Markierung und Notiz in Lesereihenfolge."
+    },
+    "both": {
+      "title": "Beides",
+      "detail": "Zwei Downloads: zuerst die Notizen, dann das Hörbuch."
+    }
+  },
+  "marks": "{count, plural, one {# Markierung} other {# Markierungen}}",
+  "exportNotes": "Notizen exportieren",
+  "exportBoth": "Beides exportieren",
+  "exportM4b": "M4B exportieren",
+  "preparingM4b": "M4B wird vorbereitet – <n>{pct}%</n>",
+  "partialBook": "Nur ein Teil dieses Buches hat Audio auf diesem Gerät. Die M4B-Datei enthält nur diesen Teil.",
+  "downloadAnyway": "Trotzdem herunterladen",
+  "cancel": "Abbrechen",
+  "downloadM4b": "M4B herunterladen",
+  "preparingNotes": "Notizen werden vorbereitet…",
+  "downloadNotes": "Meine Notizen herunterladen",
+  "notesFailed": "Die Notizen konnten nicht gespeichert werden. Versuchen Sie es erneut.",
+  "notesFailedMarkdown": "Die Notizen konnten nicht gespeichert werden. Versuchen Sie es erneut oder wählen Sie Markdown.",
+  "whatToExport": "Was exportiert werden soll",
+  "notesAs": "Notizen als",
+  "collecting": "Audio wird gesammelt – <n>{done}</n> von <n>{total}</n>",
+  "chunksPartial": "<n>{have}</n> von <n>{total}</n> Abschnitten haben Audio auf diesem Gerät. Der Rest wird übersprungen.",
+  "exportAnyway": "Trotzdem exportieren",
+  "nothingYet": "Erzeugen Sie Audio oder markieren Sie eine Stelle, dann kann sie hier exportiert werden.",
+  "noAudioHere": "Auf diesem Gerät ist noch kein Audio verfügbar.",
+  "exportFailed": "Der Export ist fehlgeschlagen. Details finden Sie im Protokoll."
+}

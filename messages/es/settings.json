@@ -1,0 +1,103 @@
+{
+  "page": {
+    "title": "Ajustes",
+    "appearance": {
+      "title": "Apariencia",
+      "body": "El color de página en el que lees. Se guarda en este navegador."
+    },
+    "language": {
+      "title": "Idioma",
+      "body": "El idioma de la interfaz. Se guarda en este navegador."
+    },
+    "defaultVoice": {
+      "title": "Voz predeterminada",
+      "body": "La voz con la que empieza un libro nuevo. Los libros que ya configuraste conservan la suya, y aun así puedes elegir otra para cualquier libro."
+    },
+    "readingView": {
+      "title": "Vista de lectura",
+      "body": "Cómo se abre cada libro. Un libro que cambies desde su menú Aa conserva su propia vista. Páginas pasa una doble página a la vez en una pantalla ancha, y una página a la vez en un teléfono."
+    },
+    "install": {
+      "title": "Instalar aplicación",
+      "body": "Abre {name} desde tu pantalla de inicio o desde el dock, en su propia ventana."
+    },
+    "tour": {
+      "title": "Recorrido",
+      "body": "El recorrido breve por la biblioteca y el lector que viste la primera vez que iniciaste sesión."
+    },
+    "accountNote": "Tu contraseña, tus datos, el almacenamiento en la nube y cerrar sesión están en <link>Cuenta</link>."
+  },
+  "defaultVoice": {
+    "saved": "Guardado. Los libros nuevos empezarán con esta voz.",
+    "failed": "No se pudo guardar. Inténtalo de nuevo."
+  },
+  "view": {
+    "label": "Vista predeterminada",
+    "options": {
+      "pages": {
+        "label": "Páginas",
+        "hint": "Se pasa una página a la vez"
+      },
+      "scroll": {
+        "label": "Desplazamiento",
+        "hint": "Una columna, con desplazamiento por la página"
+      }
+    },
+    "failed": "No se pudo guardar. Tu elección anterior se ha restaurado."
+  },
+  "onboarding": {
+    "title": "¿Cómo quieres leer?",
+    "intro": "Cada libro se abre así. Puedes cambiar cualquier libro desde su menú Aa, y cambiar esto en Ajustes.",
+    "phoneNote": "Páginas necesita una pantalla más ancha; en un teléfono, los libros siempre se desplazan.",
+    "failed": "No se pudo guardar. Inténtalo de nuevo.",
+    "continue": "Continuar"
+  },
+  "cloud": {
+    "title": "Almacenamiento en la nube",
+    "intro": "Lo que guarda esta cuenta en la nube, dentro de los {quota} que se le asignan.",
+    "empty": "No hay libros guardados en la nube.",
+    "row": {
+      "otherBrowser": "Algunos pasajes se crearon en otro navegador.",
+      "needs": "Necesita {needed} · {free} libres.",
+      "busy": "Este libro ya se está moviendo o creando en la nube.",
+      "notCloud": "El audio de este libro ya no está en la nube. No se eliminó nada.",
+      "deleteFailed": "No se pudo eliminar el audio.",
+      "unreachable": "No se pudo conectar con el servidor. No se eliminó nada.",
+      "moving": "Moviendo a este dispositivo · {done} de {total}",
+      "confirm": "¿Eliminar el audio en la nube de este libro? Esto no se puede deshacer.",
+      "deleting": "Eliminando…",
+      "deletePermanently": "Eliminar para siempre",
+      "keep": "Conservarlo",
+      "movingShort": "Moviendo…",
+      "move": "Mover a este dispositivo",
+      "deleteAudio": "Eliminar audio"
+    }
+  },
+  "data": {
+    "deleteFailed": "No se pudo eliminar la cuenta. No se ha quitado nada.",
+    "unreachable": "No se pudo conectar con el servidor. No se ha quitado nada.",
+    "yourData": {
+      "title": "Tus datos",
+      "bodyEmail": "Todo lo que este servicio guarda sobre {email}: tu biblioteca, el texto de cada libro y dónde te quedaste. El audio no está incluido: está en este navegador, y “Exportar como M4B” en la página de un libro es la vía para sacarlo.",
+      "bodyYou": "Todo lo que este servicio guarda sobre ti: tu biblioteca, el texto de cada libro y dónde te quedaste. El audio no está incluido: está en este navegador, y “Exportar como M4B” en la página de un libro es la vía para sacarlo.",
+      "download": "Descargar mis datos"
+    },
+    "delete": {
+      "title": "Eliminar cuenta",
+      "body": "Esto elimina todo lo que hay en el servidor: tus libros, su texto y el audio guardado en la nube. El audio guardado en este navegador también se borra; el audio de tus otros dispositivos se queda allí hasta que lo borres. Esto no se puede deshacer: descarga tus datos antes si quieres conservar algo.",
+      "confirmLabel": "Escribe “{word}” para confirmar",
+      "button": "Eliminar mi cuenta"
+    },
+    "sheet": {
+      "title": "¿Eliminar tu cuenta?",
+      "doneTitle": "Cuenta eliminada",
+      "doneBody": "Tu cuenta y todo lo que había en el servidor ya no existen. Te llevamos a la página de inicio de sesión.",
+      "body": "Esto elimina tus libros, su texto, dónde te quedaste y el audio guardado en la nube, y después la cuenta en sí. El audio guardado en este navegador también se borra.",
+      "irreversible": "Esto no se puede deshacer.",
+      "goToSignIn": "Ir a iniciar sesión",
+      "deleting": "Eliminando…",
+      "delete": "Eliminar",
+      "notNow": "Ahora no"
+    }
+  }
+}

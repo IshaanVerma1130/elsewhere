@@ -1,0 +1,128 @@
+{
+  "shelf": {
+    "tabsLabel": "Estantes",
+    "tabs": {
+      "all": "Todos",
+      "want": "Quiero leer",
+      "finished": "Terminados"
+    },
+    "sorts": {
+      "recent": "Leídos recientemente",
+      "added": "Añadidos recientemente",
+      "title": "Título",
+      "author": "Autor"
+    },
+    "searchPlaceholder": "Buscar en tus libros",
+    "sortLabel": "Ordenar",
+    "select": "Seleccionar",
+    "noMatch": "Ningún libro coincide con “{query}”.",
+    "emptyAll": "Todavía no hay libros.",
+    "emptyFinished": "Todavía no has terminado ninguno. Un libro aparece aquí cuando se lee su última página."
+  },
+  "deleteBook": {
+    "confirm": "¿Eliminar <b>{title}</b>, su texto y tus notas? Esto no se puede deshacer.",
+    "confirmWithAudio": "¿Eliminar <b>{title}</b>, su texto, tus notas y todo su audio? Esto no se puede deshacer.",
+    "deleting": "Eliminando…",
+    "deletePermanently": "Eliminar para siempre",
+    "keepIt": "Conservarlo",
+    "delete": "Eliminar libro",
+    "failed": "No se pudo eliminar este libro. No se ha quitado nada."
+  },
+  "cardRunBar": {
+    "generating": "Generando audio"
+  },
+  "emptyShelf": {
+    "title": "Todavía no hay nada en el estante",
+    "body": "Añade un libro que tengas y se abrirá aquí para leerlo. Tus subrayados, notas y lugar de lectura te siguen a cada dispositivo, y tu navegador puede leerlo en voz alta.",
+    "browseStore": "Explorar la tienda"
+  },
+  "upload": {
+    "formats": "EPUB, MOBI, AZW3, FB2, CBZ, CBR o PDF",
+    "add": "Añadir un libro",
+    "failed": "Fallido",
+    "stage": {
+      "reading": "Leyendo",
+      "chapters": "Buscando capítulos",
+      "text": "Enviando el texto",
+      "images": "Imágenes",
+      "ready": "Listo"
+    },
+    "stageQueued": "{stage} (libro {at} de {total})",
+    "opens": "Abre archivos {formats}",
+    "dismiss": "Descartar",
+    "duplicate": "<name>{file}</name> — Ya está en tu estante. <link>Abrir {title}</link>",
+    "similar": "Se añadió <name>{file}</name>. Ya tienes {title}: <link>ábrelo</link>",
+    "skipped": "{count, plural, one {# archivo no era un libro que se pueda abrir} other {# archivos no eran libros que se puedan abrir}}",
+    "notBook": "No es un libro: {names}. Este lector abre archivos {formats}.",
+    "uploadFailed": "error al subir",
+    "dropToAdd": "Suelta para añadir"
+  },
+  "uploadRing": {
+    "valueText": "{label}, {percent}%"
+  },
+  "card": {
+    "preparing": "Preparando",
+    "paused": "En pausa",
+    "failed": "Fallido",
+    "finished": "Terminado",
+    "inProgress": "En curso",
+    "minutes": "{minutes} min",
+    "hours": "{hours} h",
+    "hoursMinutes": "{hours} h {minutes} min",
+    "timeLeft": "quedan {time}",
+    "chapters": "{count, plural, one {# capítulo} other {# capítulos}}",
+    "unknownAuthor": "Autor desconocido",
+    "label": "{title}{hasAuthor, select, yes {, {author}} other {}}{hasState, select, yes { — {state}} other {}}"
+  },
+  "continueHero": {
+    "label": "Seguir leyendo"
+  },
+  "selectBar": {
+    "aBook": "Un libro",
+    "confirm": "{count, plural, one {¿Eliminar # libro? Su texto, sus notas y todo su audio se eliminarán también. Esto no se puede deshacer.} other {¿Eliminar # libros? Sus textos, sus notas y todo su audio se eliminarán también. Esto no se puede deshacer.}}",
+    "keepThem": "Conservarlos",
+    "deleting": "Eliminando {current} de {total}…",
+    "failed": "{count, plural, one {# no se pudo eliminar} other {# no se pudieron eliminar}}: <b>{names}</b>. {message}",
+    "dismiss": "Descartar",
+    "selected": "{count} seleccionados",
+    "selectAll": "Seleccionar todo",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "label": "Selección"
+  },
+  "cardDelete": {
+    "confirm": "¿Eliminar <b>{title}</b> y todo su audio?",
+    "delete": "Eliminar",
+    "deleteTitle": "Eliminar {title}",
+    "failed": "No se pudo eliminar"
+  },
+  "wantGrid": {
+    "empty": "Los libros que guardes en la Tienda aparecen aquí. <link>Explorar la tienda</link>",
+    "remove": "Quitar de Quiero leer"
+  },
+  "downloads": {
+    "label": "Descargas",
+    "queued": "Esperando a los demás",
+    "downloadingOf": "Descargando el {percent}% de {size}",
+    "downloading": "Descargando {size}",
+    "retrying": "Se perdió la conexión. Reintentando desde {size}",
+    "pausedAt": "En pausa en {percent}%",
+    "paused": "En pausa",
+    "adding": "Añadiendo a tu estante",
+    "addedSimilar": "Añadido. Ya tenías {title}.",
+    "added": "Añadido a tu estante",
+    "duplicate": "Ya está en tu estante",
+    "failed": "Fallido",
+    "open": "Abrir",
+    "pause": "Pausar {title}",
+    "resume": "Reanudar {title}",
+    "retry": "Reintentar {title}",
+    "dismiss": "Descartar {title}",
+    "cancel": "Cancelar {title}",
+    "progress": "Progreso de {title}"
+  },
+  "page": {
+    "title": "Biblioteca",
+    "opening": "Abriendo la biblioteca…"
+  }
+}

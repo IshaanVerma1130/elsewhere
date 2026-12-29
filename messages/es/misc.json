@@ -1,0 +1,125 @@
+{
+  "tour": {
+    "library": {
+      "addBook": {
+        "title": "Añade un libro",
+        "body": "Arrastra un libro que tengas o elige uno de este ordenador. Se divide en pasajes y se organiza para leerlo."
+      },
+      "freeBooks": {
+        "title": "O busca uno gratis",
+        "body": "Explora los libros de dominio público de Project Gutenberg en la Tienda y añade uno con un toque."
+      },
+      "account": {
+        "title": "Tu cuenta",
+        "body": "Ajustes para tu voz y para decidir dónde se guarda tu audio, y el color de la página: Papel, Cálido, Periódico, Tinta, Noche o Luz de lámpara."
+      }
+    },
+    "reader": {
+      "reading": {
+        "title": "Lee aquí",
+        "body": "Toca un pasaje que tenga audio para escucharlo desde ahí. La línea que se lee se sigue a lo largo de la página."
+      },
+      "menu": {
+        "title": "Índice, notas y temas",
+        "body": "Sube al principio de la página, o toca la página en un teléfono, para que vuelva el menú."
+      },
+      "player": {
+        "title": "Escuchar",
+        "body": "Convierte este libro en un audiolibro y luego reprodúcelo, salta una frase, cambia la velocidad o pon un temporizador de apagado."
+      }
+    },
+    "themes": {
+      "themesTiles": {
+        "title": "Elige una página",
+        "body": "Cada tema es un fondo y una tinta para leer. Te acompaña en cada libro."
+      },
+      "themesSize": {
+        "title": "Tamaño del texto",
+        "body": "Más pequeño o más grande, para todos los libros. La página conserva tu lugar mientras el texto se reajusta."
+      },
+      "themesCustomise": {
+        "title": "Personalizar",
+        "body": "Tipo de letra, negrita, interlineado y márgenes."
+      }
+    },
+    "studio": {
+      "studioVoice": {
+        "title": "Elige una voz",
+        "body": "Reproduce una muestra para escucharla. La voz lee el libro entero, creado aquí mismo en tu navegador."
+      },
+      "studioStorage": {
+        "title": "Dónde se guarda el audio",
+        "body": "En tu cuenta, para escucharlo en cualquier dispositivo, o solo en este navegador."
+      },
+      "studioStart": {
+        "title": "Crea el audiolibro",
+        "body": "Empieza desde la primera página. Puedes escuchar en un minuto mientras se crea el resto."
+      },
+      "studioProgress": {
+        "title": "Creando audio",
+        "body": "Cuánto se ha creado hasta ahora. Mantén esta pestaña abierta; si la cierras, seguirá desde aquí la próxima vez."
+      },
+      "studioStop": {
+        "title": "Detén cuando quieras",
+        "body": "Lo creado se conserva. Continúa más tarde desde donde se detuvo."
+      },
+      "studioMore": {
+        "title": "Más opciones",
+        "body": "Cambia la voz, mueve o guarda una copia del audio, expórtalo o elimínalo."
+      }
+    },
+    "count": "{current} de {total}",
+    "skip": "Omitir recorrido",
+    "back": "Atrás",
+    "done": "Listo",
+    "next": "Siguiente",
+    "label": "Recorrido",
+    "replay": "Repetir recorrido",
+    "unreachable": "No se pudo conectar con el servidor. Inténtalo de nuevo."
+  },
+  "install": {
+    "installed": "Instalada. Ábrela desde tu pantalla de inicio o desde el dock.",
+    "action": "Instalar aplicación",
+    "short": "Instalar",
+    "title": "Instalar {name}",
+    "close": "Cerrar",
+    "intro": "Se abre en su propia ventana. Al instalarla no genera nada en segundo plano: si cambias de ventana, se pausa, y Reanudar continúa donde se quedó.",
+    "now": "Instalar ahora",
+    "fromMenu": "Tu navegador instala aplicaciones desde su menú.",
+    "howLabel": "Cómo instalarla",
+    "tabs": {
+      "iphone": "iPhone / iPad",
+      "android": "Android",
+      "laptop": "Portátil"
+    },
+    "safariOnly": "Solo Safari puede hacer esto. Abre primero esta página en Safari.",
+    "steps": {
+      "iphone": {
+        "lead": "En Safari:",
+        "share": "Toca el botón Compartir de la barra.",
+        "addToHome": "Desplázate hacia abajo y elige Añadir a la pantalla de inicio.",
+        "add": "Toca Añadir."
+      },
+      "android": {
+        "lead": "En Chrome:",
+        "menu": "Toca el menú de tres puntos, arriba a la derecha.",
+        "install": "Elige Instalar aplicación o Añadir a la pantalla de inicio.",
+        "confirm": "Toca Instalar."
+      }
+    },
+    "laptop": {
+      "chrome": "Haz clic en el icono de instalación al final de la barra de direcciones, o abre el menú de tres puntos, luego Guardar y compartir, y después Instalar página como aplicación.",
+      "edge": "Haz clic en el icono de instalación de la barra de direcciones, o abre el menú, luego Aplicaciones, y después Instalar este sitio como aplicación.",
+      "safariName": "Safari en un Mac (Sonoma o posterior)",
+      "safari": "En la barra de menús, elige Archivo y después Añadir al Dock.",
+      "firefox": "No puede instalar aplicaciones web en un ordenador. Usa Chrome o Edge."
+    }
+  },
+  "error": {
+    "title": "Esta página no se cargó",
+    "retry": "Intentar de nuevo",
+    "back": "Volver a la biblioteca",
+    "safe": "Tu lugar en el libro y el audio de este navegador están a salvo. Volver a intentarlo suele funcionar.",
+    "reference": "Referencia {digest}"
+  }
+}

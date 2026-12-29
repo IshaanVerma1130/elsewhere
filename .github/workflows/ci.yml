@@ -1,0 +1,92 @@
+name: CI
+
+on:
+  # Pull requests only. GitHub runs this against a MERGE of the PR head
+  # into its base, so the PR check already tests the result of merging.
+  pull_request:
+    # Code only: anything not named here cannot break a typecheck, a test or a build.
+    paths:
+      - 'app/**'
+      - 'components/**'
+      - 'hooks/**'
+      - 'i18n/**'
+      - 'messages/**'
+      - 'lib/**'
+      - 'stores/**'
+      - 'types/**'
+      - 'scripts/**'
+      - 'drizzle/**'
+      - '__tests__/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'tsconfig.json'
+      - 'next.config.ts'
+      - 'postcss.config.mjs'
+      - 'drizzle.config.ts'
+      - 'Dockerfile'
+      - 'docker-compose.yml'
+      - 'vitest.config.ts'
+      - 'vitest.setup.ts'
+      - 'instrumentation.ts'
+      # The workflow itself, so a change to CI is tested by CI.
+      - '.github/workflows/ci.yml'
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    # A hang otherwise runs until GitHub's 6-hour default kills it. This
+    # suite takes about five minutes; when it stops finishing, something
+    # is wrong and waiting longer will not fix it. It has already
+    # happened once: a test used a path that never returns on Linux.
+    timeout-minutes: 10
+
+    # The suite talks to a real database; there are no database mocks.
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: audiobook_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+
+    env:
+      DATABASE_URL: postgres://postgres:postgres@localhost:5432/audiobook_test
+      DATABASE_URL_TEST: postgres://postgres:postgres@localhost:5432/audiobook_test
+      TTS_PROVIDER: mock
+      # Not ${{ runner.temp }}: that context isn't available in a job-level env.
+      LOCAL_STORAGE_DIR: /tmp/audiobook-storage
+      # reserve() refuses when the disk has less free than this floor (2 GiB
+      # by default), so tests would pass or fail on how much space the runner
+      # happens to have. quota.test.ts sets it per-file the same way.
+      LIMIT_DISK_FLOOR_BYTES: '1'
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: npm
+
+      # onnxruntime-node fetches a CUDA binary from a GitHub release on Linux
+      # x64, and the release it names (v1.21.0) now answers 404, which failed
+      # every install. Nothing here uses the CUDA provider.
+      - run: npm ci
+        env:
+          ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+      - run: npm run db:migrate
+      - run: npm run typecheck
+      # `npm test`, not `npx vitest run`: only the npm-lifecycle form runs
+      # the `pretest` hook, which vendors the Kokoro bundle into
+      # public/vendor/kokoro/. That directory is otherwise populated only
+      # by the predev/prebuild/prebuild:verify hooks, so a bare `vitest
+      # run` on a fresh checkout fails three kokoro-bundle tests for a
+      # reason that has nothing to do with the code under test.
+      - run: npm test
+      # build:verify, never bare build: it writes to .next-verify and
+      # cannot collide with anything else.
+      - run: npm run build:verify

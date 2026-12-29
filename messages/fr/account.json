@@ -1,0 +1,23 @@
+{
+  "page": {
+    "title": "Compte"
+  },
+  "password": {
+    "title": "Mot de passe",
+    "body": "Le changer vous déconnecte partout ailleurs.",
+    "current": "Mot de passe actuel",
+    "next": "Nouveau mot de passe",
+    "submit": "Changer le mot de passe",
+    "working": "Changement…",
+    "result": {
+      "ok": "Mot de passe changé.",
+      "wrongPassword": "Le mot de passe actuel est incorrect.",
+      "passwordLength": "Un mot de passe doit compter au moins {min} caractères.",
+      "rateLimited": "Trop de tentatives. Attendez quelques minutes, puis réessayez."
+    }
+  },
+  "session": {
+    "title": "Session",
+    "body": "L’audio généré sur cet appareil reste dans ce navigateur après votre déconnexion. Il sera de nouveau accessible lorsque vous vous reconnecterez dans le même navigateur."
+  }
+}

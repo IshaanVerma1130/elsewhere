@@ -1,0 +1,40 @@
+{
+  "notesFormat": "笔记格式",
+  "needAudio": "请先生成音频",
+  "needNotes": "还没有笔记",
+  "option": {
+    "m4b": {
+      "title": "M4B 有声书",
+      "detail": "一个文件，带有章节标记。"
+    },
+    "notes": {
+      "title": "笔记",
+      "detail": "所有高亮和笔记，按阅读顺序排列。"
+    },
+    "both": {
+      "title": "两者",
+      "detail": "两次下载：先笔记，后有声书。"
+    }
+  },
+  "marks": "{count, plural, other {# 处标记}}",
+  "exportNotes": "导出笔记",
+  "exportBoth": "导出两者",
+  "exportM4b": "导出 M4B",
+  "preparingM4b": "正在准备 M4B — <n>{pct}%</n>",
+  "partialBook": "本设备上只有这本书的部分音频。M4B 文件只会包含这一部分。",
+  "downloadAnyway": "仍然下载",
+  "cancel": "取消",
+  "downloadM4b": "下载 M4B",
+  "preparingNotes": "正在准备笔记…",
+  "downloadNotes": "下载我的笔记",
+  "notesFailed": "无法保存笔记。请重试。",
+  "notesFailedMarkdown": "无法保存笔记。请重试，或选择 Markdown。",
+  "whatToExport": "导出内容",
+  "notesAs": "笔记格式",
+  "collecting": "正在收集音频 — <n>{done}</n> / <n>{total}</n>",
+  "chunksPartial": "本设备上有 <n>{have}</n> / <n>{total}</n> 个片段的音频。其余部分将被跳过。",
+  "exportAnyway": "仍然导出",
+  "nothingYet": "生成音频，或标记一段文字，即可在此导出。",
+  "noAudioHere": "本设备上暂时没有可用的音频。",
+  "exportFailed": "导出失败。详情请查看日志。"
+}

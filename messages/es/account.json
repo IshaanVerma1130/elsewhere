@@ -1,0 +1,23 @@
+{
+  "page": {
+    "title": "Cuenta"
+  },
+  "password": {
+    "title": "Contraseña",
+    "body": "Al cambiarla se cierra tu sesión en todos los demás sitios.",
+    "current": "Contraseña actual",
+    "next": "Contraseña nueva",
+    "submit": "Cambiar contraseña",
+    "working": "Cambiando…",
+    "result": {
+      "ok": "Contraseña cambiada.",
+      "wrongPassword": "La contraseña actual no es correcta.",
+      "passwordLength": "La contraseña necesita al menos {min} caracteres.",
+      "rateLimited": "Demasiados intentos. Espera unos minutos y vuelve a probar."
+    }
+  },
+  "session": {
+    "title": "Sesión",
+    "body": "El audio generado en este dispositivo se queda en este navegador después de cerrar sesión. Vuelve a estar disponible cuando inicies sesión de nuevo en el mismo navegador."
+  }
+}

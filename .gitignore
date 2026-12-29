@@ -1,0 +1,17 @@
+node_modules
+.next
+.next-verify
+.env
+.env.local
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Built by scripts/vendor-*.mjs
+public/vendor/
+
+# Book images, server-side audio and logs in development
+/storage
+/logs
+
+.claude/settings.local.json

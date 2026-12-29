@@ -1,0 +1,192 @@
+{
+  "listenFromHere": "Listen from here",
+  "colours": {
+    "yellow": "Yellow",
+    "green": "Green",
+    "blue": "Blue",
+    "pink": "Pink",
+    "purple": "Purple"
+  },
+  "frontMatter": {
+    "title": "Opening pages",
+    "notNarrated": "These pages are not narrated.",
+    "narrateFrom": "Narrate from here",
+    "narrateFailed": "Could not change where narration starts. Try again.",
+    "narrateBusy": "Audio is being made. Wait for it to finish first."
+  },
+  "narrationRail": {
+    "currentLine": "Current line"
+  },
+  "bookNote": {
+    "label": "Note {label}"
+  },
+  "formatNote": {
+    "pdf": "PDF. The text was read from the page layout, so a heading, a footnote or a two-column page can come out in the wrong place.",
+    "comic": "A comic: its pages are pictures, so it is read here but not narrated."
+  },
+  "noteAnchor": {
+    "label": "Note: {preview}"
+  },
+  "playFromHere": {
+    "label": "Play from here"
+  },
+  "bookmarkButton": {
+    "added": "Bookmarked",
+    "removed": "Bookmark removed",
+    "noText": "No text on this page to bookmark",
+    "failed": "The bookmark could not be saved",
+    "remove": "Remove bookmark",
+    "add": "Bookmark this page"
+  },
+  "marksIndex": {
+    "noAudio": "Some of these passages have no audio on this device, so they can’t be listened to here.",
+    "filter": "Filter notes",
+    "all": "All {count}",
+    "jump": "Jump to it",
+    "kindChip": {
+      "highlight": "Highlighted {count}",
+      "underline": "Underlined {count}"
+    },
+    "colourChip": {
+      "yellow": "Yellow {count}",
+      "green": "Green {count}",
+      "blue": "Blue {count}",
+      "pink": "Pink {count}",
+      "purple": "Purple {count}"
+    }
+  },
+  "chapterNav": {
+    "contents": "Contents",
+    "narrationHere": "Narration is here",
+    "voicing": {
+      "none": "Not voiced",
+      "partial": "Partly voiced, {done} of {total} passages",
+      "ready": "Voiced"
+    }
+  },
+  "markPopover": {
+    "editMark": "Edit mark",
+    "markPassage": "Mark this passage",
+    "highlight": "Highlight",
+    "removeHighlight": "Remove highlight",
+    "underline": "Underline",
+    "removeUnderline": "Remove underline",
+    "editNote": "Edit note",
+    "addNote": "Add a note",
+    "removeMark": "Remove mark",
+    "remove": "Remove",
+    "close": "Close",
+    "note": "Note",
+    "notePlaceholder": "What did you want to remember?",
+    "saveNote": "Save note"
+  },
+  "highlight": {
+    "noteTitle": "Note on this passage",
+    "passageQuote": "“{words}”",
+    "noAudio": "No audio for this passage yet",
+    "backToNarration": "Back to the narration"
+  },
+  "bookmarks": {
+    "today": "Today",
+    "title": "Bookmarks",
+    "titleCount": "Bookmarks · {count}",
+    "emptyTitle": "No bookmarks yet",
+    "emptyBody": "Press the bookmark button to mark the page you are on, as many as you like. They collect here, in the order of the book.",
+    "remove": "Remove bookmark: {label}"
+  },
+  "notes": {
+    "title": "Notes & highlights",
+    "titleCount": "Notes & highlights · {count}",
+    "emptyTitle": "Nothing marked yet",
+    "emptyBody": "Select any words in the book to highlight them, underline them, or write a note beside them. Everything you mark collects here.",
+    "preparing": "Preparing…",
+    "download": "Download notes",
+    "failed": "The notes could not be saved. Try again, or choose Markdown."
+  },
+  "contents": {
+    "title": "Contents",
+    "openingPages": "Opening pages",
+    "through": "{percent}% through"
+  },
+  "pageIndicator": {
+    "goTo": "Go to page",
+    "label": "Page {page} of {total}",
+    "valueTextIn": "Page {page} of {total}, {chapter}",
+    "ofTotal": "{page} of {total}",
+    "release": "Release to go there",
+    "printed": "Printed page",
+    "printedPlaceholder": "e.g. 47",
+    "noSuchPage": "No page “{label}” in this book."
+  },
+  "chrome": {
+    "bar": "Reader",
+    "library": "Library",
+    "contents": "Contents",
+    "notes": "Notes",
+    "notesCount": "Notes, {count}",
+    "bookmarks": "Bookmarks",
+    "bookmarksCount": "Bookmarks, {count}",
+    "themesSettings": "Themes & settings",
+    "audio": "Audio",
+    "menuList": "Reader menu",
+    "contentsPercent": "· {percent}%",
+    "menu": "Menu",
+    "closeMenu": "Close menu"
+  },
+  "settings": {
+    "themesTitle": "Themes & settings",
+    "customise": "Customise",
+    "smaller": "Smaller text",
+    "larger": "Larger text",
+    "theme": "Theme",
+    "view": "View",
+    "scroll": "Scroll",
+    "page": "Page",
+    "spread": "Spread",
+    "pages": "Pages",
+    "formatting": "Formatting",
+    "backToThemes": "Back to themes",
+    "themes": "Themes",
+    "text": "Text",
+    "font": "Font",
+    "bold": "Bold text",
+    "layout": "Layout",
+    "lineSpacing": "Line spacing",
+    "leading": {
+      "tight": "Tight",
+      "standard": "Normal",
+      "loose": "Loose"
+    },
+    "margins": "Margins",
+    "margin": {
+      "narrow": "Narrow",
+      "standard": "Normal",
+      "wide": "Wide"
+    },
+    "justify": "Justify text",
+    "listening": "Listening",
+    "highlightWord": "Highlight the spoken word",
+    "keyboard": "Keyboard",
+    "shortcut": {
+      "playPause": "Play or pause",
+      "sentence": "Previous or next sentence",
+      "chapter": "Previous or next chapter",
+      "menu": "Show the menu",
+      "page": "Previous or next page"
+    },
+    "reset": "Reset to defaults",
+    "saveFailed": "Could not save that. Your previous setting is back."
+  },
+  "imageZoom": {
+    "in": "Zoom in",
+    "out": "Zoom out",
+    "reset": "Reset zoom"
+  },
+  "pages": {
+    "previous": "Previous page",
+    "next": "Next page"
+  },
+  "pane": {
+    "empty": "This book has no text to display yet."
+  }
+}

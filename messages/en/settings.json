@@ -1,0 +1,103 @@
+{
+  "page": {
+    "title": "Settings",
+    "appearance": {
+      "title": "Appearance",
+      "body": "The page colour you read on. It is kept in this browser."
+    },
+    "language": {
+      "title": "Language",
+      "body": "The language of the interface. It is kept in this browser."
+    },
+    "defaultVoice": {
+      "title": "Default voice",
+      "body": "The voice a new book starts in. Books you have already set up keep theirs, and you can still pick another for any book."
+    },
+    "readingView": {
+      "title": "Reading view",
+      "body": "How every book opens. A book you switch from its Aa menu keeps its own view. Pages turns a spread at a time on a wide screen and a page at a time on a phone."
+    },
+    "install": {
+      "title": "Install app",
+      "body": "Open {name} from your home screen or dock, in its own window."
+    },
+    "tour": {
+      "title": "Tour",
+      "body": "The short walk through the library and the reader that you saw when you first signed in."
+    },
+    "accountNote": "Your password, data, cloud storage and sign out are in <link>Account</link>."
+  },
+  "defaultVoice": {
+    "saved": "Saved. New books will start in this voice.",
+    "failed": "Could not save. Try again."
+  },
+  "view": {
+    "label": "Default view",
+    "options": {
+      "pages": {
+        "label": "Pages",
+        "hint": "Turned a page at a time"
+      },
+      "scroll": {
+        "label": "Scroll",
+        "hint": "One column, scrolled down the page"
+      }
+    },
+    "failed": "Could not save that. Your previous choice is back."
+  },
+  "onboarding": {
+    "title": "How would you like to read?",
+    "intro": "Every book opens this way. You can switch any book from its Aa menu, and change this in Settings.",
+    "phoneNote": "Pages needs a wider screen; on a phone, books always scroll.",
+    "failed": "Could not save that. Try again.",
+    "continue": "Continue"
+  },
+  "cloud": {
+    "title": "Cloud storage",
+    "intro": "What this account keeps in the cloud, out of the {quota} it is given.",
+    "empty": "No books are stored in the cloud.",
+    "row": {
+      "otherBrowser": "Some passages were generated in another browser.",
+      "needs": "Needs {needed} · {free} free.",
+      "busy": "This book is already moving or generating to the cloud.",
+      "notCloud": "This book’s audio is no longer in the cloud. Nothing was deleted.",
+      "deleteFailed": "The audio could not be deleted.",
+      "unreachable": "Could not reach the server. Nothing was deleted.",
+      "moving": "Moving to this device · {done} of {total}",
+      "confirm": "Delete this book’s cloud audio? This cannot be undone.",
+      "deleting": "Deleting…",
+      "deletePermanently": "Delete permanently",
+      "keep": "Keep it",
+      "movingShort": "Moving…",
+      "move": "Move to this device",
+      "deleteAudio": "Delete audio"
+    }
+  },
+  "data": {
+    "deleteFailed": "Could not delete the account. Nothing has been removed.",
+    "unreachable": "Could not reach the server. Nothing has been removed.",
+    "yourData": {
+      "title": "Your data",
+      "bodyEmail": "Everything this service holds about {email}: your library, the text of each book, and where you had got to. The audio is not included — it is in this browser, and “Export as M4B” on a book page is the way out for it.",
+      "bodyYou": "Everything this service holds about you: your library, the text of each book, and where you had got to. The audio is not included — it is in this browser, and “Export as M4B” on a book page is the way out for it.",
+      "download": "Download my data"
+    },
+    "delete": {
+      "title": "Delete account",
+      "body": "This deletes everything on the server: your books, their text and any audio stored in the cloud. Audio saved on this browser is cleared too; audio on your other devices stays there until you clear it. This cannot be undone — download your data first if you want to keep any of it.",
+      "confirmLabel": "Type “{word}” to confirm",
+      "button": "Delete my account"
+    },
+    "sheet": {
+      "title": "Delete your account?",
+      "doneTitle": "Account deleted",
+      "doneBody": "Your account and everything on the server is gone. Taking you to the sign-in page.",
+      "body": "This removes your books, their text, where you had got to and any audio stored in the cloud, and then the account itself. Audio saved in this browser is cleared too.",
+      "irreversible": "This cannot be undone.",
+      "goToSignIn": "Go to sign in",
+      "deleting": "Deleting…",
+      "delete": "Delete",
+      "notNow": "Not now"
+    }
+  }
+}

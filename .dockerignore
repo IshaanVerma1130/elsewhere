@@ -1,0 +1,12 @@
+node_modules
+.next
+.next-verify
+.git
+docs
+*.md
+storage
+logs
+public/vendor
+# `output: 'standalone'` copies .env into the build output, which would bake
+# your settings into the image. compose passes them at run time instead.
+.env*

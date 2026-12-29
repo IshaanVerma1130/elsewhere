@@ -1,0 +1,53 @@
+{
+  "language": {
+    "label": "Langue"
+  },
+  "headBack": {
+    "library": "Bibliothèque",
+    "back": "Retour",
+    "to": {
+      "library": "Retour à la bibliothèque",
+      "home": "Retour à l’accueil",
+      "book": "Retour au livre",
+      "store": "Retour à la boutique",
+      "settings": "Retour aux réglages",
+      "account": "Retour au compte",
+      "logs": "Retour aux journaux",
+      "sample": "Retour à l’extrait",
+      "last": "Retour à la dernière page"
+    }
+  },
+  "libraryStoreTabs": {
+    "label": "Livres",
+    "library": "Bibliothèque",
+    "store": "Boutique"
+  },
+  "sheet": {
+    "close": "Fermer"
+  },
+  "theme": {
+    "label": "Couleur de la page",
+    "grounds": {
+      "light": "Papier",
+      "newsprint": "Journal",
+      "warm": "Chaud",
+      "dark": "Encre",
+      "night": "Nuit",
+      "lamplight": "Lampe"
+    }
+  },
+  "signOut": {
+    "action": "Se déconnecter",
+    "title": "Se déconnecter de {name} ?",
+    "audioStays": "L’audio généré sur cet appareil reste dans ce navigateur. Il sera de nouveau accessible lorsque vous vous reconnecterez dans le même navigateur.",
+    "stillGenerating": "Un livre est encore en cours de génération. La déconnexion l’arrête d’abord. Tout ce qui a été fait jusqu’ici est conservé.",
+    "cancel": "Annuler",
+    "stopping": "Arrêt…",
+    "signingOut": "Déconnexion…",
+    "stopAndSignOut": "Arrêter et se déconnecter"
+  },
+  "profileMenu": {
+    "account": "Compte",
+    "settings": "Réglages"
+  }
+}

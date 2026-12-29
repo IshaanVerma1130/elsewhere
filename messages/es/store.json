@@ -1,0 +1,198 @@
+{
+  "search": {
+    "placeholder": "Buscar títulos y autores"
+  },
+  "genres": {
+    "novels": "Novelas",
+    "adventure": "Aventuras",
+    "children": "Infantil y juvenil",
+    "crime-mystery": "Novela negra y misterio",
+    "sci-fi-fantasy": "Ciencia ficción y fantasía",
+    "romance": "Romance",
+    "poetry": "Poesía",
+    "philosophy": "Filosofía y ética",
+    "historical-novels": "Novela histórica",
+    "short-stories": "Cuentos",
+    "humour": "Humor",
+    "classics": "Clásicos de la literatura",
+    "biographies": "Biografías",
+    "plays": "Teatro y drama",
+    "mythology": "Mitología y folclore",
+    "essays": "Ensayos, cartas y discursos",
+    "religion": "Religión y espiritualidad",
+    "travel": "Literatura de viajes",
+    "british-literature": "Literatura británica",
+    "american-literature": "Literatura estadounidense",
+    "french-literature": "Literatura francesa",
+    "german-literature": "Literatura alemana",
+    "russian-literature": "Literatura rusa",
+    "history-modern": "Historia moderna",
+    "history-american": "Historia de Estados Unidos",
+    "history-european": "Historia de Europa",
+    "history-british": "Historia de Gran Bretaña",
+    "history-ancient": "Historia antigua",
+    "history-medieval": "Historia medieval",
+    "history-warfare": "Historia militar",
+    "nature": "Naturaleza, jardinería y animales",
+    "art": "Arte",
+    "music": "Música",
+    "architecture": "Arquitectura",
+    "science-biology": "Biología",
+    "science-physics": "Física",
+    "engineering": "Ingeniería y tecnología",
+    "health": "Salud y medicina",
+    "psychology": "Psicología",
+    "politics": "Política",
+    "law": "Derecho y criminología",
+    "sociology": "Sociología",
+    "education": "Enseñanza y educación",
+    "archaeology": "Arqueología y antropología",
+    "how-to": "Manuales prácticos",
+    "cooking": "Cocina y bebidas",
+    "sports": "Deportes y aficiones",
+    "journals": "Diarios",
+    "reference": "Obras de consulta",
+    "mathematics": "Matemáticas",
+    "chemistry": "Química",
+    "economics": "Economía",
+    "business": "Negocios & gestión",
+    "history-early-modern": "Historia moderna temprana",
+    "history-royalty": "Realeza",
+    "journalism": "Periodismo, medios & escritura",
+    "language": "Lengua & comunicación",
+    "fashion": "Moda",
+    "nutrition": "Nutrición",
+    "old-age": "Vejez",
+    "environment": "Medio ambiente"
+  },
+  "languages": {
+    "en": "Inglés",
+    "fr": "Francés",
+    "de": "Alemán",
+    "es": "Español",
+    "it": "Italiano",
+    "pt": "Portugués",
+    "nl": "Neerlandés",
+    "fi": "Finés",
+    "la": "Latín"
+  },
+  "sorts": {
+    "popular": "Más leídos",
+    "newest": "Añadidos recientemente",
+    "oldest": "Añadidos hace más tiempo"
+  },
+  "filters": {
+    "title": "Filtros",
+    "titleWithCount": "Filtros · {count}",
+    "clearAll": "Quitar todos",
+    "genre": "Género",
+    "allGenres": "Todos los géneros",
+    "fewerGenres": "Menos géneros",
+    "moreGenres": "Más géneros",
+    "subject": "Tema: {subject}",
+    "clearSubject": "Quitar el tema {subject}",
+    "language": "Idioma",
+    "anyLanguage": "Cualquier idioma",
+    "sort": "Orden",
+    "era": "Época del autor",
+    "eraPicks": {
+      "ancient": "Antigua",
+      "medieval": "Medieval",
+      "from1500": "1500–1800",
+      "from1800": "Siglo XIX",
+      "from1900": "Siglo XX"
+    },
+    "from": "Desde",
+    "to": "Hasta",
+    "fromEra": "Desde la época",
+    "toEra": "Hasta la época",
+    "year": "Año",
+    "ad": "d. C.",
+    "bc": "a. C.",
+    "apply": "Aplicar",
+    "yearRange": "Usa un año entre 3000 a. C. y 2100.",
+    "fromAfterTo": "“Desde” es posterior a “Hasta”.",
+    "yearBc": "{year} a. C.",
+    "authorsTo": "Autores hasta {year}",
+    "authorsFrom": "Autores desde {year}",
+    "authorsBetween": "Autores {from}–{to}",
+    "searchChip": "“{query}”"
+  },
+  "results": {
+    "count": "{count, plural, one {# libro} other {# libros}}",
+    "removeFilter": "Quitar filtro: {label}",
+    "noMatchQuery": "Ningún libro coincide con “{query}”.",
+    "noMatch": "Ningún libro coincide con estos filtros.",
+    "loading": "Cargando…",
+    "loadFailed": "No se pudieron cargar más. Inténtalo de nuevo.",
+    "loadMore": "Cargar más"
+  },
+  "cover": {
+    "label": "{title}{hasAuthor, select, yes {, {author}} other {}}{inLibrary, select, yes { — En tu biblioteca} other {}}",
+    "inLibrary": "En tu biblioteca",
+    "unknownAuthor": "Autor desconocido"
+  },
+  "unavailable": {
+    "message": "La Tienda no está disponible en este momento. Tu biblioteca no se ve afectada.",
+    "retry": "Intentar de nuevo"
+  },
+  "gutenbergDown": {
+    "message": "Project Gutenberg, de donde vienen estos libros, no responde en este momento. Por ahora no se pueden añadir libros a tu biblioteca y puede que no se vean las portadas. Todo lo que ya está en tu biblioteca sigue funcionando."
+  },
+  "shelf": {
+    "failed": "No se pudo cargar este estante.",
+    "seeAll": "Ver todo"
+  },
+  "wantToRead": {
+    "label": "Quiero leer",
+    "saved": "Guardado en Quiero leer",
+    "saveFailed": "No se pudo guardar. Inténtalo de nuevo.",
+    "removeFailed": "No se pudo quitar. Inténtalo de nuevo."
+  },
+  "chrome": {
+    "finding": "Buscando libros…"
+  },
+  "addButton": {
+    "inLibrary": "En tu biblioteca · Abrir",
+    "addingTitle": "Añadiendo {title}",
+    "adding": "Añadiendo…",
+    "addingPercent": "Añadiendo… {percent}%",
+    "resume": "Reanudar la adición",
+    "tryAgain": "Intentar de nuevo",
+    "failed": "No se pudo añadir.",
+    "add": "Añadir a la biblioteca"
+  },
+  "page": {
+    "title": "Tienda",
+    "heading": "Libros gratis de Project Gutenberg"
+  },
+  "meta": {
+    "title": "Libros gratis de Project Gutenberg",
+    "description": "Explora decenas de miles de libros gratuitos de dominio público de Project Gutenberg, y léelos o escúchalos en tu navegador."
+  },
+  "shelves": {
+    "newest": "Añadidos recientemente a Project Gutenberg"
+  },
+  "bookMeta": {
+    "titleBy": "Lee {title} de {author} en línea gratis",
+    "title": "Lee {title} en línea gratis",
+    "descriptionBy": "{title} de {author}, gratis desde Project Gutenberg. Léelo en tu navegador, o escúchalo con lectura en voz alta que sigue el texto.",
+    "description": "{title}, gratis desde Project Gutenberg. Léelo en tu navegador, o escúchalo con lectura en voz alta que sigue el texto."
+  },
+  "bookPage": {
+    "translatedBy": "Traducido por {names}",
+    "stats": "{languages} · {downloads, plural, one {<n>#</n> descarga} other {<n>#</n> descargas}}",
+    "about": "Acerca de este libro",
+    "genres": "Géneros",
+    "subjects": "Temas",
+    "moreBy": "Más de {author}",
+    "moreIn": "Más en {genre}",
+    "gutenbergLink": "Ver en Project Gutenberg"
+  },
+  "readingLists": {
+    "title": "Listas de lectura",
+    "description": "Las listas de lectura de Project Gutenberg: estantes de libros sobre un tema, de animales y crimen a guerras y ciencia.",
+    "lead": "Las listas de lectura de Project Gutenberg, agrupadas por tema. Elige un estante para ver sus libros en la tienda.",
+    "link": "Listas de lectura"
+  }
+}

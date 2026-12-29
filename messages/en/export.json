@@ -1,0 +1,40 @@
+{
+  "notesFormat": "Notes format",
+  "needAudio": "Generate audio first",
+  "needNotes": "No notes yet",
+  "option": {
+    "m4b": {
+      "title": "M4B audiobook",
+      "detail": "One file, with chapter markers."
+    },
+    "notes": {
+      "title": "Notes",
+      "detail": "Every highlight and note, in reading order."
+    },
+    "both": {
+      "title": "Both",
+      "detail": "Two downloads: the notes, then the audiobook."
+    }
+  },
+  "marks": "{count, plural, one {# mark} other {# marks}}",
+  "exportNotes": "Export notes",
+  "exportBoth": "Export both",
+  "exportM4b": "Export M4B",
+  "preparingM4b": "Preparing the M4B — <n>{pct}%</n>",
+  "partialBook": "Only part of this book has audio on this device. The M4B will have just that part.",
+  "downloadAnyway": "Download it anyway",
+  "cancel": "Cancel",
+  "downloadM4b": "Download M4B",
+  "preparingNotes": "Preparing notes…",
+  "downloadNotes": "Download my notes",
+  "notesFailed": "The notes could not be saved. Try again.",
+  "notesFailedMarkdown": "The notes could not be saved. Try again, or choose Markdown.",
+  "whatToExport": "What to export",
+  "notesAs": "Notes as",
+  "collecting": "Collecting audio — <n>{done}</n> of <n>{total}</n>",
+  "chunksPartial": "<n>{have}</n> of <n>{total}</n> chunks have audio on this device. The rest will be skipped.",
+  "exportAnyway": "Export anyway",
+  "nothingYet": "Generate audio, or mark a passage, and it can be exported here.",
+  "noAudioHere": "No audio is available on this device yet.",
+  "exportFailed": "Export failed. See the log for details."
+}

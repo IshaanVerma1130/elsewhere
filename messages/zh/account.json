@@ -1,0 +1,23 @@
+{
+  "page": {
+    "title": "账户"
+  },
+  "password": {
+    "title": "密码",
+    "body": "更改密码后，你在其他地方的登录都会失效。",
+    "current": "当前密码",
+    "next": "新密码",
+    "submit": "更改密码",
+    "working": "正在更改…",
+    "result": {
+      "ok": "密码已更改。",
+      "wrongPassword": "当前密码不正确。",
+      "passwordLength": "密码至少需要 {min} 个字符。",
+      "rateLimited": "尝试次数过多。请等几分钟后再试。"
+    }
+  },
+  "session": {
+    "title": "会话",
+    "body": "在此设备上生成的音频会在你退出登录后保留在此浏览器中。你在同一浏览器中重新登录后，即可再次访问。"
+  }
+}
