@@ -11,7 +11,7 @@
  * worse than no page at all - a DMCA agent who cannot be reached forfeits
  * the safe harbour the page is there to claim.
  *
- * Read by server components only. The three values are not NEXT_PUBLIC_, so
+ * Read by server components only. These values are not NEXT_PUBLIC_, so
  * in a client component they would always be the placeholders.
  */
 export function legalFrom(env: Record<string, string | undefined>) {
@@ -31,7 +31,7 @@ export function legalFrom(env: Record<string, string | undefined>) {
     email: "contact@listenelsewhere.com",
 
     /** Where disputes are heard, e.g. "the courts of England and Wales". */
-    jurisdiction: "India",
+    jurisdiction: env.LEGAL_JURISDICTION?.trim() || "[JURISDICTION]",
 
     /** Postal address for legal notices, one entry per line. Shown on the DMCA and privacy pages. */
     address: address.length > 0 ? address : ["[POSTAL ADDRESS]"],
@@ -39,9 +39,8 @@ export function legalFrom(env: Record<string, string | undefined>) {
     /** The U.S. Copyright Office's number for the designated agent. Renew it every three years. */
     dmcaRegistration: env.LEGAL_DMCA_REGISTRATION?.trim() || "[DMCA REGISTRATION]",
 
-    /** The real arrangement: a rented server, with Cloudflare in front of it for DNS, TLS and caching. */
-    hosting:
-      "The service runs on a server rented from Contabo, in the European Union, and Cloudflare sits in front of it for DNS, TLS and caching. Both necessarily process data in transit, and Contabo at rest, on our behalf.",
+    /** Who holds and carries the data, in full sentences. The privacy policy prints it as written. */
+    hosting: env.LEGAL_HOSTING?.trim() || "[HOSTING ARRANGEMENT]",
 
     /** Bumped by hand when a page materially changes. */
     updated: "24 November 2026",

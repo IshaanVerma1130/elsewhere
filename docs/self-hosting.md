@@ -290,6 +290,8 @@ ENCRYPTION_KEY=           # openssl rand -hex 32
 LEGAL_OPERATOR=
 LEGAL_ADDRESS=
 LEGAL_DMCA_REGISTRATION=
+LEGAL_JURISDICTION=       # whose law and courts apply
+LEGAL_HOSTING=            # full sentences: who hosts the service, and where
 
 # Who may sign in. FAILS CLOSED: unless this is true (case and spaces ignored), nobody can.
 # The old ALLOWED_EMAILS allowlist is gone; this is the only switch.
@@ -476,7 +478,7 @@ is still outstanding.
 
 | Gap | Effort | Why it matters |
 |---|---|---|
-| **Legal facts** | 30 min + a lawyer's read | Set `LEGAL_OPERATOR`, `LEGAL_ADDRESS` and `LEGAL_DMCA_REGISTRATION`, and change the contact email, jurisdiction and hosting line in `lib/legal.ts` to yours. `npm run launch:check` refuses while a placeholder is left. The pricing, terms, privacy and refund pages are what Paddle's domain review reads |
+| **Legal facts** | 30 min + a lawyer's read | Set the five `LEGAL_*` variables, and change the contact email in `lib/legal.ts` to yours. `npm run launch:check` refuses while a placeholder is left. The pricing, terms, privacy and refund pages are what Paddle's domain review reads |
 | **DMCA agent registration** | 30 min, $6 | Safe harbour does not exist without it |
 | **Rate limiting** | done | Per-IP, Postgres-backed (`lib/ratelimit`), applied through `withRoute`'s `limit` option and sized per class in `lib/ratelimit/classes.ts`. The generation loop is deliberately exempt — a 429 there parks a run. It fails **open** if its own query fails |
 | **Error reporting** | 5 min | Wired (`instrumentation.ts`, `lib/api/with-route.ts` + Sentry). Set `SENTRY_DSN` and `NEXT_PUBLIC_SENTRY_DSN` to turn it on; unset, the SDK is never even imported and the log ring is the only record. Every API route error is reported and flushed before the response returns. Request bodies, cookies, auth headers, PII and stack-frame locals are stripped before send — see `lib/observability/scrub.ts` |

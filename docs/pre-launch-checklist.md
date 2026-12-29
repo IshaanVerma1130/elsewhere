@@ -386,11 +386,9 @@ facts in `lib/legal.ts`, which `npm run launch:check` refuses to pass
 while they hold placeholders. You will be hosting other people's book
 text.
 
-- [ ] Operator name, contact inbox and jurisdiction filled in
-      `lib/legal.ts`, and the inbox is one you actually read.
-- [x] **The hosting line in `lib/legal.ts` names the real region.** It
-      names **Contabo** and **Cloudflare**, and the region, the European
-      Union, was confirmed by the operator on 2026-09-29.
+- [ ] The five `LEGAL_*` variables filled in, the contact email in
+      `lib/legal.ts` changed, and the inbox is one you actually read.
+- [ ] **`LEGAL_HOSTING` names the real host and region.**
 - [ ] Privacy policy that matches what the app actually does — narration
       is made in the reader's browser; audio is stored there by default,
       or on the server (in the region above) when the reader chooses the
@@ -433,12 +431,12 @@ text.
       Generation runs in their browsers, so the server sees `prepare`
       calls and small writes, not inference — confirm that holds by
       watching `docker stats` while a few people generate.
-- [ ] Contabo's "unmetered under fair use" is not a problem at this
+- [ ] The host's "unmetered under fair use" is not a problem at this
       scale. The voice model never touches your origin, but cloud-stored
       audio does — `/api/audio/[key]` streams it from disk for any book
       a reader moved to the cloud, so a book with many readers on the
       cloud path adds real, if modest, egress. Know where to see traffic
-      in Contabo's panel if a book ever goes viral.
+      in the host's panel if a book ever goes viral.
 
 ---
 

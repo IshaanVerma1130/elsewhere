@@ -92,8 +92,7 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>In our cloud storage</strong>, if you move a book to the cloud instead. Its audio
-          is then stored in our file storage, on our server in the European Union (rented from
-          Contabo) or in Cloudflare R2 in the European Union, up to 1 GB per account on the free plan and
+          is then stored in our file storage, on our server in the European Union or in Cloudflare R2 in the European Union, up to 1 GB per account on the free plan and
           more for Members. It is deleted when you delete the book, delete your account, or move
           that book&rsquo;s audio back to a device. If a Member subscription ends, books
           beyond your 5 newest, with their text and images, and then the cloud audio of kept

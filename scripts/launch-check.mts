@@ -34,7 +34,7 @@ const unfilled = unfilledLegal(legalFrom(process.env))
 if (unfilled.length > 0) {
   problems.push(
     `the legal pages still have placeholders: ${unfilled.join(', ')}. ` +
-      'Set LEGAL_OPERATOR, LEGAL_ADDRESS and LEGAL_DMCA_REGISTRATION.',
+      'Set the LEGAL_* variables (.env.example lists them).',
   )
 }
 

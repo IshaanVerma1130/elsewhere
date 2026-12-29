@@ -148,10 +148,10 @@ the container not yet replaced serves the previous release throughout.
 
 ### Unreleased (on `main`, not yet tagged)
 
-- **How a deployment runs: set three variables before deploying.** The
-  operator's name, postal address and DMCA number left `lib/legal.ts` for
-  `LEGAL_OPERATOR`, `LEGAL_ADDRESS` (lines separated by `|`) and
-  `LEGAL_DMCA_REGISTRATION` in `.env`. Without them `/privacy`, `/terms` and
+- **How a deployment runs: set five variables before deploying.** The
+  operator's facts left `lib/legal.ts` for `.env`: `LEGAL_OPERATOR`,
+  `LEGAL_ADDRESS` (lines separated by `|`), `LEGAL_DMCA_REGISTRATION`,
+  `LEGAL_JURISDICTION` and `LEGAL_HOSTING`. Without them `/privacy`, `/terms` and
   `/dmca` show placeholders. An older release ignores them and shows its own
   built-in values, so switching back is safe.
 - The retired `deploy-pi.yml` workflow is gone.

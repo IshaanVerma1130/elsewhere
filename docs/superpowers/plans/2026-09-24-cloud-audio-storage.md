@@ -2601,7 +2601,7 @@ Branch: `docs/cloud-storage`
 - Modify: `docs/pre-launch-checklist.md`, `docs/going-public.md`
 
 - [ ] **Step 1: Privacy.** Replace any statement that audio never leaves the reader's device with: audio is stored where the reader chooses — in their browser, or on the service's server in the EU (Contabo) when they choose the cloud, up to 1 GB, deleted when they delete the book or move it back to their device. Book images are stored on the server.
-- [ ] **Step 2: `lib/legal.ts` hosting line** names Contabo (server and storage) and Cloudflare (network), and the region chosen.
+- [ ] **Step 2: `lib/legal.ts` hosting line** names the host (server and storage) and Cloudflare (network), and the region chosen.
 - [ ] **Step 3: README.**
   - §4 env: `LOCAL_STORAGE_DIR` required; `AUDIO_STORAGE` / `NEXT_PUBLIC_AUDIO_STORAGE` removed; `LIMIT_CLOUD_AUDIO_BYTES`, `LIMIT_DISK_FLOOR_BYTES` documented with defaults.
   - §7 backups: offsite copies include `LOCAL_STORAGE_DIR/images` (images cannot be recreated: the EPUB is not kept); `renditions/` is excluded (regenerable).

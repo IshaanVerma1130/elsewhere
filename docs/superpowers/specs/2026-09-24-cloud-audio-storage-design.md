@@ -6,7 +6,7 @@ this document.
 ## Why
 
 Audio lives only in the browser that generated it (decided 2026-09-17, when
-the app had no server able to hold it). Production is now a Contabo VPS with
+the app had no server able to hold it). Production is now a VPS with
 100 GB of disk, so a reader can generate on a laptop and **listen anywhere**
 if the audio is on the server. Separately, extracted EPUB images are stored
 as `bytea` in Postgres; measured on the development database they are 66 MB

@@ -28,11 +28,19 @@ describe('the pages that have to exist before this is public', () => {
     // The check used to grep lib/legal.ts for '[LIKE THIS]' in single quotes
     // while the file used double ones, so it could never fail. A deployment
     // that forgets these would publish a DMCA page naming nobody.
-    expect(unfilledLegal(legalFrom({}))).toEqual(['[OPERATOR NAME]', '[POSTAL ADDRESS]', '[DMCA REGISTRATION]'])
+    expect(unfilledLegal(legalFrom({}))).toEqual([
+      '[OPERATOR NAME]',
+      '[JURISDICTION]',
+      '[POSTAL ADDRESS]',
+      '[DMCA REGISTRATION]',
+      '[HOSTING ARRANGEMENT]',
+    ])
     const filled = legalFrom({
       LEGAL_OPERATOR: 'Example Ltd',
       LEGAL_ADDRESS: '1 Example Street | London',
       LEGAL_DMCA_REGISTRATION: 'DMCA-0000000',
+      LEGAL_JURISDICTION: 'England and Wales',
+      LEGAL_HOSTING: 'The service runs on a rented server.',
     })
     expect(unfilledLegal(filled)).toEqual([])
     expect(filled.address).toEqual(['1 Example Street', 'London'])
